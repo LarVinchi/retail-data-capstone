@@ -1,0 +1,3001 @@
+customer_id,customer_name,customer_type,country,signup_date,churn_flag
+1,Neal Group,Retail,Kenya,2024-03-12,0
+2,Anderson-Howell,Wholesale,Nigeria,2022-08-31,0
+3,Spencer-Carpenter,Wholesale,Nigeria,2022-08-15,0
+4,Adams Group,Retail,South Africa,2024-05-06,0
+5,"Bennett, Vincent and Watts",Retail,Kenya,2023-09-03,0
+6,Berger and Sons,Retail,Ghana,2023-09-01,0
+7,Stevens-Hurley,Retail,South Africa,2025-07-16,0
+8,"Woods, Velasquez and Hall",Wholesale,Kenya,2023-06-07,0
+9,Barker Ltd,Retail,Kenya,2024-05-27,0
+10,"Ramirez, Ross and Barry",Wholesale,Ghana,2024-01-28,1
+11,"Cline, Gonzalez and Johnson",Retail,South Africa,2022-06-24,0
+12,Johnson PLC,Wholesale,Kenya,2023-12-21,0
+13,"Baxter, Ward and Guerrero",Wholesale,Kenya,2024-05-31,0
+14,Nguyen Group,Retail,Kenya,2022-10-29,0
+15,Dunlap Inc,Retail,Ghana,2021-12-19,0
+16,Moore LLC,Retail,South Africa,2023-04-16,0
+17,Owen-Rodriguez,Retail,South Africa,2025-08-18,0
+18,Davenport-Adams,Retail,South Africa,2023-02-10,1
+19,"Velez, Roberson and Mills",Retail,South Africa,2022-11-08,0
+20,"Boyd, Reynolds and Spears",Retail,Nigeria,2025-09-26,0
+21,Reid-Smith,Retail,Nigeria,2025-09-03,1
+22,White LLC,Retail,South Africa,2022-07-02,0
+23,"Brown, Martinez and Taylor",Retail,Ghana,2024-04-26,1
+24,Chavez and Sons,Retail,Nigeria,2024-01-27,0
+25,"Johnson, Rivera and Lewis",Retail,Kenya,2024-09-28,0
+26,"Hart, Wood and Curry",Wholesale,Nigeria,2023-06-18,0
+27,Walton PLC,Retail,Kenya,2025-08-03,0
+28,Wilson-Torres,Retail,South Africa,2023-03-13,1
+29,Blankenship-Barrett,Retail,Nigeria,2024-03-10,0
+30,Owen-Hill,Retail,Ghana,2024-12-21,0
+31,Ferguson-Ruiz,Retail,Nigeria,2022-08-27,0
+32,Richards-Watts,Retail,Nigeria,2023-09-16,0
+33,Jones-Simon,Retail,Nigeria,2025-04-03,0
+34,Gonzalez-Nguyen,Wholesale,South Africa,2022-08-15,0
+35,"Thornton, Yates and Garner",Wholesale,Ghana,2023-05-28,0
+36,Gonzalez Group,Wholesale,Nigeria,2022-05-25,0
+37,"Thomas, Johnson and Jones",Retail,Ghana,2022-11-07,0
+38,Hale and Sons,Retail,South Africa,2024-01-06,0
+39,"Buck, Myers and Arnold",Retail,Kenya,2025-04-08,0
+40,Vaughn PLC,Retail,Nigeria,2025-05-23,0
+41,Reyes-Bennett,Retail,Ghana,2023-12-20,0
+42,Durham Ltd,Retail,Ghana,2025-03-05,0
+43,Alvarez-Gutierrez,Retail,South Africa,2024-08-04,0
+44,Russell Ltd,Wholesale,Nigeria,2023-03-06,0
+45,Gray Group,Retail,Kenya,2025-04-15,0
+46,Cooper PLC,Retail,Ghana,2022-01-05,0
+47,Sexton LLC,Retail,Nigeria,2024-03-15,0
+48,Todd-Coleman,Retail,Kenya,2023-05-08,0
+49,Rivera-Thompson,Retail,Ghana,2024-07-29,0
+50,"Hernandez, Smith and Davis",Retail,Ghana,2024-09-18,0
+51,Johnson-Horne,Wholesale,Kenya,2025-01-19,1
+52,"Hester, Tran and Lopez",Wholesale,Kenya,2025-07-24,0
+53,"Hernandez, Marks and Mcdonald",Wholesale,South Africa,2023-12-12,0
+54,"King, Lowe and Davis",Wholesale,Nigeria,2024-03-24,1
+55,Ortiz and Sons,Retail,Nigeria,2025-01-17,0
+56,Smith and Sons,Wholesale,South Africa,2025-08-30,0
+57,"Perez, Bailey and Henry",Retail,Ghana,2022-08-17,0
+58,Rice-Mclean,Retail,Kenya,2024-06-26,0
+59,Brown-Jordan,Retail,Kenya,2022-09-13,1
+60,"Perkins, Graham and Munoz",Retail,Kenya,2023-09-30,1
+61,Johnson-Krause,Retail,Ghana,2024-03-02,0
+62,Wheeler-Johnson,Retail,Kenya,2023-04-18,0
+63,Watkins LLC,Wholesale,Kenya,2024-10-26,1
+64,Macdonald Inc,Retail,South Africa,2024-05-04,0
+65,"Payne, Bautista and Everett",Retail,Ghana,2022-04-19,0
+66,Obrien LLC,Retail,Nigeria,2025-07-01,1
+67,Hoover and Sons,Retail,South Africa,2022-09-13,0
+68,Kaufman-Perry,Wholesale,South Africa,2024-11-28,0
+69,Smith Inc,Retail,Nigeria,2023-11-13,0
+70,"Barrett, Hunter and Howell",Wholesale,South Africa,2023-04-24,1
+71,Rogers-Young,Wholesale,Ghana,2022-02-02,0
+72,"Rogers, Carlson and Hamilton",Retail,Kenya,2024-04-29,0
+73,"Townsend, Morris and Clay",Retail,Ghana,2024-06-30,0
+74,Lamb-Alvarez,Wholesale,Nigeria,2025-05-28,0
+75,"Freeman, Reynolds and Henderson",Wholesale,Nigeria,2022-02-05,0
+76,Wilson PLC,Wholesale,South Africa,2025-01-13,0
+77,Houston Ltd,Wholesale,Ghana,2022-01-18,0
+78,Ritter-Skinner,Retail,Ghana,2025-10-25,0
+79,"Washington, Jensen and Brennan",Retail,Nigeria,2022-11-02,1
+80,"Jacobson, Morris and Huff",Retail,Ghana,2025-07-28,0
+81,"Miller, Gonzalez and Rogers",Wholesale,Nigeria,2023-12-25,1
+82,Johnson Inc,Retail,Ghana,2025-10-22,0
+83,"Johnson, Hardy and Spencer",Retail,Ghana,2022-03-08,0
+84,Armstrong-Hayes,Retail,Ghana,2025-09-17,0
+85,Martin Group,Retail,Nigeria,2023-09-24,0
+86,Dalton-Jensen,Retail,South Africa,2024-08-31,1
+87,Vance-Clark,Wholesale,Ghana,2023-12-03,0
+88,Hughes Ltd,Retail,Nigeria,2024-02-09,0
+89,"Perez, Swanson and Anderson",Wholesale,Nigeria,2025-11-15,0
+90,Moore-Cooke,Retail,Ghana,2023-06-24,0
+91,Davis LLC,Retail,Ghana,2022-06-13,0
+92,"Nash, Booker and Hensley",Wholesale,South Africa,2024-12-17,0
+93,"Bonilla, Watts and Manning",Wholesale,Nigeria,2025-10-27,0
+94,Roberts-Lewis,Retail,Nigeria,2024-09-06,0
+95,George PLC,Wholesale,Kenya,2022-08-14,0
+96,Fox-Morgan,Retail,Nigeria,2023-06-04,0
+97,Lopez-Leonard,Retail,South Africa,2024-07-03,0
+98,Kelly-Davidson,Retail,Kenya,2024-08-27,0
+99,"Reynolds, Williams and Page",Retail,Kenya,2024-04-15,0
+100,"Horn, Macdonald and Shannon",Retail,Kenya,2023-10-19,0
+101,Price LLC,Retail,Ghana,2022-03-04,0
+102,"Berry, Taylor and Sutton",Retail,Ghana,2025-08-23,0
+103,"Chen, Solomon and Benton",Retail,Nigeria,2025-03-14,1
+104,Rios Ltd,Retail,Kenya,2024-07-08,0
+105,Murphy-Ruiz,Wholesale,South Africa,2022-11-10,0
+106,Griffith-Hamilton,Retail,Ghana,2022-01-29,1
+107,"Morris, Castillo and Armstrong",Retail,South Africa,2022-04-06,0
+108,"Williams, Scott and Wallace",Wholesale,South Africa,2023-05-03,0
+109,"Montgomery, Taylor and Perez",Retail,Ghana,2022-10-09,1
+110,Mccoy Inc,Retail,Ghana,2022-08-27,0
+111,"Rojas, Mayo and Hodges",Retail,Ghana,2025-03-03,0
+112,Humphrey-Jones,Retail,Ghana,2022-11-09,0
+113,Foster-Green,Wholesale,Kenya,2022-11-12,0
+114,"Porter, Rowe and Perez",Wholesale,Kenya,2022-08-09,0
+115,"Avila, Lee and Bennett",Retail,Kenya,2023-12-28,0
+116,"Parker, Mitchell and Hood",Wholesale,Kenya,2024-01-18,0
+117,Jenkins Inc,Wholesale,Nigeria,2022-11-06,0
+118,Burgess-Ayala,Retail,Kenya,2023-06-18,1
+119,Oneill Group,Wholesale,Ghana,2023-11-23,0
+120,Torres LLC,Retail,South Africa,2025-11-11,1
+121,"Morton, Mclaughlin and Lopez",Wholesale,Kenya,2023-11-02,1
+122,"Bush, Bartlett and Jones",Wholesale,Nigeria,2025-03-09,0
+123,Webb-Newman,Retail,Ghana,2024-06-05,0
+124,Brown Group,Retail,South Africa,2024-07-14,0
+125,Newman-Farley,Retail,South Africa,2025-05-26,1
+126,Stafford PLC,Retail,Kenya,2023-05-26,0
+127,Williams-Brown,Wholesale,South Africa,2024-12-02,0
+128,"Williams, Moore and Adams",Wholesale,Kenya,2022-08-27,0
+129,Wright Ltd,Retail,Kenya,2024-11-12,0
+130,Sawyer-Mcdonald,Retail,Ghana,2025-01-25,0
+131,Wilson PLC,Retail,Ghana,2024-08-27,0
+132,"Clark, Warner and Myers",Retail,Nigeria,2022-02-22,0
+133,Hall PLC,Retail,Ghana,2022-08-31,0
+134,Cohen-Parks,Retail,Ghana,2023-08-04,1
+135,Bush-Dodson,Wholesale,Kenya,2022-02-04,0
+136,Smith-Castro,Retail,Ghana,2025-04-23,1
+137,Johns-Davis,Retail,Kenya,2022-10-13,0
+138,Duran-Johnson,Wholesale,Kenya,2022-10-17,0
+139,Scott LLC,Retail,Ghana,2023-02-26,0
+140,Manning and Sons,Wholesale,Nigeria,2025-02-07,0
+141,Morris-Flowers,Wholesale,Nigeria,2023-07-20,1
+142,Fuentes PLC,Retail,South Africa,2024-12-20,0
+143,"Joyce, Black and Hart",Retail,South Africa,2025-01-20,1
+144,Harris-Bruce,Retail,Ghana,2024-06-11,0
+145,Cole Group,Retail,Nigeria,2022-08-17,0
+146,Hahn Inc,Retail,Kenya,2024-03-16,0
+147,"Parker, Jones and Mullins",Retail,South Africa,2022-10-31,0
+148,"Smith, Richardson and Diaz",Retail,Kenya,2025-01-11,0
+149,"Wood, Bruce and Nelson",Retail,South Africa,2025-02-23,1
+150,"Russell, Wright and Ferguson",Retail,Ghana,2024-03-31,0
+151,Torres and Sons,Wholesale,Nigeria,2024-02-19,0
+152,Young PLC,Retail,South Africa,2025-01-02,0
+153,"Martinez, Schmitt and Davis",Retail,Nigeria,2023-06-15,0
+154,Burke Inc,Retail,Kenya,2022-06-25,0
+155,"Moore, Howard and Thompson",Wholesale,Ghana,2025-11-03,0
+156,"Vance, Cook and Martinez",Retail,Nigeria,2025-08-09,0
+157,Gonzalez Inc,Retail,Ghana,2025-05-13,0
+158,Ford-Juarez,Wholesale,Nigeria,2024-02-19,0
+159,Williams-Mcdonald,Retail,Kenya,2023-06-10,0
+160,Bradley-Johnson,Wholesale,Kenya,2023-05-11,0
+161,"Williams, Fitzpatrick and Ross",Retail,Ghana,2025-10-02,0
+162,Dudley and Sons,Retail,Kenya,2022-09-19,0
+163,"Sanders, Ray and Martin",Retail,South Africa,2024-08-08,0
+164,"Galvan, Rivera and Taylor",Retail,Nigeria,2025-08-24,0
+165,Davis-Lane,Retail,Kenya,2025-04-14,0
+166,Yang-Logan,Wholesale,South Africa,2023-04-15,0
+167,"Hall, Russell and Mitchell",Retail,Ghana,2024-09-18,0
+168,Walters and Sons,Retail,South Africa,2021-12-16,0
+169,Henry Inc,Retail,Ghana,2022-10-30,0
+170,"Perez, Russo and Cox",Retail,Ghana,2022-04-06,0
+171,"Orr, Jones and Whitaker",Retail,Nigeria,2024-05-30,0
+172,Smith-Hill,Retail,Nigeria,2024-07-04,1
+173,"Phillips, Rhodes and Brennan",Retail,South Africa,2023-05-18,0
+174,Howard-Hamilton,Retail,Nigeria,2022-12-25,0
+175,Hunt-Carpenter,Retail,Nigeria,2022-11-16,0
+176,"Reyes, Barr and Cooper",Retail,Nigeria,2022-11-10,1
+177,Conway-Joseph,Retail,South Africa,2025-05-21,0
+178,Brooks-Johnson,Retail,Kenya,2025-09-29,1
+179,Schneider and Sons,Wholesale,Nigeria,2024-12-05,0
+180,Hanson LLC,Retail,Nigeria,2024-06-09,0
+181,Harris-Chandler,Retail,South Africa,2022-05-13,0
+182,Crane-Paul,Retail,Kenya,2022-04-27,0
+183,Wells-Chen,Wholesale,Nigeria,2024-04-17,1
+184,French-Salinas,Wholesale,Ghana,2025-07-31,0
+185,Johnson Inc,Retail,South Africa,2025-03-19,0
+186,Robinson Inc,Retail,Nigeria,2023-06-21,0
+187,"Smith, Todd and Anderson",Wholesale,Nigeria,2024-04-23,0
+188,Simpson LLC,Retail,Ghana,2022-04-24,0
+189,Spencer Inc,Retail,Ghana,2024-06-29,0
+190,Thompson-Elliott,Retail,South Africa,2023-06-15,1
+191,Shaw-Knight,Retail,South Africa,2024-12-12,0
+192,"Clark, Henderson and Jones",Wholesale,Ghana,2025-07-17,0
+193,Smith-Peterson,Wholesale,South Africa,2022-04-24,0
+194,Taylor PLC,Retail,Ghana,2025-01-22,0
+195,"Singh, Barnes and Zimmerman",Retail,Nigeria,2024-10-19,0
+196,Silva Inc,Retail,Ghana,2023-12-24,1
+197,Ward-Bush,Wholesale,Ghana,2025-09-12,0
+198,Williams Group,Wholesale,Kenya,2024-10-30,0
+199,Garner Inc,Wholesale,Ghana,2024-11-16,0
+200,Preston Inc,Wholesale,Ghana,2025-04-18,1
+201,Wagner-Allen,Retail,Kenya,2022-02-05,0
+202,Bentley Inc,Retail,South Africa,2025-04-20,0
+203,Rhodes and Sons,Retail,Kenya,2023-04-13,0
+204,"Vasquez, Dennis and Webb",Wholesale,Nigeria,2023-01-10,0
+205,Jackson-Sanchez,Retail,Kenya,2025-03-15,0
+206,"Schultz, Perez and Hayes",Retail,Nigeria,2023-10-29,0
+207,"Riley, Martin and Anderson",Retail,South Africa,2024-01-25,0
+208,Brown-Roberson,Retail,Kenya,2025-01-20,0
+209,Smith LLC,Retail,Kenya,2025-04-02,0
+210,"Butler, Blackwell and Hunt",Retail,South Africa,2022-02-13,0
+211,Cruz PLC,Retail,Nigeria,2023-11-07,0
+212,Allen LLC,Retail,Kenya,2024-11-05,0
+213,"Jones, Wise and Sexton",Retail,Nigeria,2024-04-20,0
+214,David LLC,Retail,Kenya,2024-08-03,0
+215,"Tucker, Dunlap and Turner",Wholesale,Ghana,2025-06-12,0
+216,Davis-Johnson,Retail,Kenya,2023-09-15,0
+217,Massey-Hicks,Retail,South Africa,2023-07-22,0
+218,Smith PLC,Wholesale,South Africa,2023-09-23,1
+219,Kelly-Romero,Retail,Nigeria,2025-07-11,0
+220,Roberts Group,Wholesale,Kenya,2024-05-25,1
+221,Griffin PLC,Retail,Nigeria,2022-08-01,0
+222,Smith LLC,Retail,Nigeria,2022-10-19,0
+223,"Brown, Lynch and Alexander",Retail,Ghana,2024-05-14,0
+224,Dunn-Beard,Retail,Ghana,2025-10-10,0
+225,"Gates, Wise and Montgomery",Retail,South Africa,2023-08-01,0
+226,Hawkins-Simpson,Retail,Nigeria,2024-01-19,0
+227,"Padilla, Spence and Anderson",Wholesale,South Africa,2022-05-05,1
+228,Walker-Johnson,Retail,Kenya,2023-01-07,0
+229,Evans-Huerta,Wholesale,Nigeria,2023-09-01,0
+230,Martin PLC,Retail,Nigeria,2023-03-05,0
+231,Beck PLC,Wholesale,Kenya,2025-04-20,0
+232,"Morgan, Moon and Dunn",Retail,Kenya,2025-04-18,0
+233,"White, Christian and Ellis",Retail,South Africa,2023-09-30,0
+234,Davis LLC,Retail,South Africa,2022-01-06,1
+235,Brennan Ltd,Retail,Kenya,2021-12-22,0
+236,"Barton, Morgan and Rodriguez",Wholesale,South Africa,2022-12-18,0
+237,"Francis, Quinn and Hamilton",Retail,Kenya,2025-05-22,0
+238,Brennan Ltd,Retail,Nigeria,2024-04-15,0
+239,Moore-Smith,Retail,Nigeria,2023-07-13,0
+240,Barr-Hill,Retail,Ghana,2023-09-06,0
+241,"Harris, May and Le",Wholesale,Nigeria,2025-08-25,0
+242,Gibbs-Johnson,Wholesale,Kenya,2024-04-09,0
+243,"Reyes, Chambers and Bauer",Wholesale,South Africa,2023-05-14,0
+244,Woods-Lynch,Retail,Ghana,2023-10-11,1
+245,Johnson and Sons,Retail,South Africa,2023-01-22,0
+246,"Davies, Villanueva and Barnes",Wholesale,Kenya,2022-09-04,0
+247,Burgess-Oconnor,Retail,Nigeria,2024-02-05,0
+248,"Rodriguez, Perez and Farmer",Wholesale,Ghana,2023-04-15,0
+249,"Kline, Adams and Smith",Wholesale,Kenya,2024-04-06,0
+250,Garcia Ltd,Wholesale,Ghana,2024-02-18,0
+251,Harrison-Ibarra,Retail,Ghana,2022-08-15,0
+252,"Smith, Richards and Kelley",Retail,Nigeria,2024-10-04,0
+253,"Roberts, Myers and Howe",Wholesale,Kenya,2025-03-24,0
+254,Goodman Group,Retail,South Africa,2022-11-04,0
+255,Gordon LLC,Retail,Ghana,2025-04-28,1
+256,Williams-Brown,Retail,Ghana,2025-11-06,1
+257,White-Lee,Wholesale,South Africa,2024-03-18,0
+258,"Avery, Murray and Mills",Retail,Kenya,2022-10-07,0
+259,Pruitt-Rodriguez,Retail,Ghana,2022-10-27,0
+260,Peterson-Lee,Retail,Ghana,2024-02-28,1
+261,"Wall, Williams and Carlson",Retail,Ghana,2024-09-27,0
+262,Mccann-Washington,Wholesale,Kenya,2023-05-24,1
+263,Sanchez-Palmer,Retail,Kenya,2023-10-20,0
+264,Harrell PLC,Retail,South Africa,2022-07-01,0
+265,"Moss, Hicks and Brandt",Wholesale,Kenya,2025-06-06,0
+266,Hicks Ltd,Wholesale,Kenya,2022-07-30,1
+267,Graham and Sons,Retail,Nigeria,2023-04-30,1
+268,"Franklin, Johnston and Mejia",Wholesale,South Africa,2025-08-13,0
+269,Robinson-Escobar,Retail,Ghana,2025-01-20,0
+270,Hardin-Jones,Retail,Kenya,2025-06-07,0
+271,Mckenzie-Smith,Wholesale,Ghana,2024-01-17,0
+272,Smith-Wilson,Wholesale,Ghana,2025-07-07,0
+273,"Mosley, Perez and Morales",Wholesale,Nigeria,2023-06-21,0
+274,"Jones, Mccarthy and Schneider",Wholesale,Kenya,2025-08-10,0
+275,Thomas LLC,Retail,South Africa,2022-07-18,0
+276,Carter and Sons,Retail,Kenya,2025-03-07,0
+277,"Wilson, Hernandez and Cruz",Wholesale,Ghana,2025-07-31,0
+278,Garner-Bowen,Retail,South Africa,2024-07-15,0
+279,Carpenter Inc,Wholesale,Kenya,2022-10-23,0
+280,Gonzalez PLC,Wholesale,Ghana,2022-08-09,0
+281,Watson-Tucker,Wholesale,Ghana,2022-05-28,0
+282,Hernandez LLC,Retail,Nigeria,2022-12-22,0
+283,"Williams, Jarvis and Harrison",Retail,Nigeria,2024-02-23,0
+284,Herring-Brown,Retail,Nigeria,2022-04-16,0
+285,Watkins LLC,Retail,Ghana,2024-02-03,0
+286,Perkins Ltd,Retail,Kenya,2023-10-08,0
+287,Matthews-Ward,Retail,Nigeria,2024-07-19,1
+288,Smith Group,Retail,Kenya,2022-03-27,1
+289,Smith-Knapp,Retail,Nigeria,2022-10-12,0
+290,Obrien Group,Retail,South Africa,2024-11-05,0
+291,Thomas-Vasquez,Retail,South Africa,2024-07-01,0
+292,Bolton Inc,Retail,Nigeria,2023-04-19,1
+293,Brown LLC,Wholesale,Ghana,2024-10-02,0
+294,Walker-Powell,Retail,Nigeria,2024-05-18,0
+295,Smith-Vargas,Retail,Nigeria,2024-02-23,0
+296,"Gardner, Rosario and Morales",Retail,Ghana,2023-12-23,0
+297,Alvarez-Gomez,Wholesale,South Africa,2024-09-15,0
+298,"Black, Valentine and Payne",Retail,Kenya,2023-12-13,0
+299,Gomez-Carr,Retail,Nigeria,2021-12-24,0
+300,"Williams, Perez and Morris",Retail,Ghana,2022-02-13,0
+301,Andrews-Dennis,Retail,Nigeria,2025-06-01,0
+302,"Sullivan, Ford and Gomez",Retail,Ghana,2023-10-23,0
+303,Myers-Cole,Retail,Kenya,2022-06-11,1
+304,Hurst-Brown,Retail,Kenya,2022-07-05,0
+305,"Frederick, Anderson and Higgins",Wholesale,South Africa,2024-04-26,0
+306,"Gates, Hodge and Brown",Wholesale,Ghana,2023-01-19,0
+307,Hebert Inc,Retail,Ghana,2022-10-28,0
+308,Hernandez-Alvarado,Retail,South Africa,2023-09-23,1
+309,Taylor LLC,Wholesale,South Africa,2023-06-05,0
+310,Logan Inc,Retail,Ghana,2022-06-10,1
+311,Whitehead Group,Retail,South Africa,2023-11-07,0
+312,"Gibson, Alvarez and Lawson",Retail,Kenya,2022-05-22,1
+313,Jones LLC,Retail,Nigeria,2024-09-07,0
+314,Elliott Inc,Wholesale,Kenya,2023-06-23,0
+315,Cordova Inc,Wholesale,South Africa,2024-07-07,0
+316,Lin Ltd,Retail,Ghana,2023-01-05,1
+317,Torres Inc,Retail,Ghana,2022-10-06,1
+318,Ellis-Curtis,Retail,Kenya,2023-06-23,0
+319,Cohen LLC,Retail,Ghana,2024-03-26,1
+320,"Jones, Wilson and Carlson",Retail,South Africa,2022-06-04,0
+321,"Gibson, Floyd and Mullins",Retail,Kenya,2023-01-16,0
+322,Lewis-Martinez,Wholesale,Ghana,2025-10-03,0
+323,"Jackson, Butler and Mullins",Retail,Nigeria,2023-09-18,0
+324,Adams and Sons,Retail,Nigeria,2023-05-05,0
+325,"Sullivan, Garcia and Paul",Wholesale,South Africa,2023-04-12,0
+326,"Huff, Bush and Hughes",Wholesale,Ghana,2024-05-20,0
+327,"Woods, Sims and Wolfe",Retail,South Africa,2022-12-20,0
+328,Ramirez-Trujillo,Retail,Kenya,2024-02-16,0
+329,Miller-Casey,Retail,Nigeria,2024-04-28,0
+330,"Anderson, Bishop and Bell",Retail,Kenya,2024-06-17,0
+331,"Keith, Lee and Arnold",Retail,Ghana,2022-10-26,0
+332,Arroyo-Clay,Wholesale,South Africa,2023-06-23,0
+333,Chapman-Townsend,Retail,South Africa,2023-08-08,0
+334,Hernandez-Curry,Retail,South Africa,2022-01-27,0
+335,Rodriguez-Smith,Retail,Kenya,2024-08-19,0
+336,Watson LLC,Retail,Nigeria,2024-12-14,0
+337,Chandler and Sons,Wholesale,Kenya,2024-03-13,0
+338,Russell-Rosario,Wholesale,Kenya,2024-04-03,0
+339,May-Howard,Retail,Ghana,2022-04-17,0
+340,"Boyer, Vasquez and Wiggins",Retail,Ghana,2023-05-26,0
+341,Mendoza-Meza,Retail,Ghana,2024-06-28,1
+342,Jones Inc,Retail,Nigeria,2022-01-23,1
+343,Jones-Cameron,Retail,Nigeria,2023-11-24,0
+344,"Pitts, Rodriguez and Cochran",Retail,Ghana,2022-05-09,0
+345,"Walsh, Calderon and Houston",Retail,Ghana,2025-05-21,0
+346,Palmer-Ortiz,Retail,Nigeria,2023-01-07,0
+347,Allen-Cochran,Retail,South Africa,2023-02-22,1
+348,Parker Ltd,Retail,Nigeria,2022-12-28,0
+349,Hunter-Carr,Retail,Nigeria,2024-06-20,0
+350,"Salazar, Hall and Ferguson",Retail,Nigeria,2022-02-02,0
+351,Mccarthy Group,Retail,Ghana,2024-03-04,1
+352,Smith Group,Wholesale,South Africa,2023-06-07,0
+353,"Smith, Hawkins and Murray",Retail,Nigeria,2024-09-08,0
+354,Terry-Nguyen,Retail,Ghana,2025-06-29,0
+355,"Cross, Lopez and Aguirre",Retail,Kenya,2024-08-29,0
+356,Webb Group,Retail,Kenya,2025-06-23,0
+357,Pierce-Rivera,Retail,Nigeria,2022-08-23,0
+358,"Anderson, Valencia and Ali",Retail,Kenya,2024-10-20,1
+359,Green Group,Wholesale,South Africa,2025-03-29,1
+360,Velasquez-Cline,Retail,Kenya,2024-05-05,1
+361,Reeves-Palmer,Retail,Kenya,2023-10-30,0
+362,"Logan, Sandoval and Jones",Retail,South Africa,2024-04-28,0
+363,Wade and Sons,Retail,Nigeria,2023-08-02,0
+364,"Lee, White and Harmon",Retail,Nigeria,2025-01-12,0
+365,Griffith-Foster,Wholesale,South Africa,2024-01-31,0
+366,Fletcher-Chandler,Retail,South Africa,2022-10-12,0
+367,Mcclure Ltd,Wholesale,South Africa,2024-10-04,0
+368,Rodriguez-Brown,Wholesale,Kenya,2022-11-03,0
+369,Ramirez-Black,Retail,South Africa,2024-08-21,0
+370,Vazquez-Hall,Retail,Ghana,2024-07-25,0
+371,"Villanueva, Hughes and Clayton",Retail,Kenya,2023-10-10,0
+372,Underwood-Miller,Retail,Nigeria,2024-09-10,0
+373,"Copeland, Hall and Jones",Retail,Nigeria,2025-11-01,0
+374,"Cooley, Brown and Mccoy",Retail,Nigeria,2022-12-25,0
+375,Ramos Group,Retail,Kenya,2023-04-25,0
+376,Richardson-Harper,Retail,Ghana,2023-10-17,0
+377,"Ellison, Williams and Rivera",Wholesale,South Africa,2024-10-24,0
+378,Harris-Ford,Retail,South Africa,2022-01-23,0
+379,Nelson and Sons,Wholesale,Nigeria,2025-07-13,0
+380,Smith and Sons,Retail,Nigeria,2025-03-10,0
+381,Knapp-Hernandez,Retail,Kenya,2023-05-06,0
+382,Clark-Anderson,Retail,Ghana,2025-08-06,0
+383,Odonnell and Sons,Retail,South Africa,2023-10-13,0
+384,Fuentes Inc,Wholesale,Kenya,2025-09-23,0
+385,"Sanders, Reed and Peterson",Wholesale,South Africa,2024-01-17,0
+386,Johnson-Martinez,Wholesale,Nigeria,2022-03-20,1
+387,"Williamson, Hunt and Armstrong",Retail,South Africa,2022-08-02,0
+388,Johnson-Rodriguez,Retail,Ghana,2024-04-30,0
+389,Stevens PLC,Wholesale,Ghana,2022-11-01,0
+390,"Thomas, Collins and Whitehead",Wholesale,Nigeria,2022-01-29,0
+391,Nelson-Garcia,Wholesale,Ghana,2025-09-09,0
+392,Monroe-Johnson,Retail,Ghana,2024-03-27,0
+393,Heath-Erickson,Retail,Kenya,2022-04-15,0
+394,Hawkins PLC,Wholesale,South Africa,2022-07-24,0
+395,Jackson-Morris,Retail,Nigeria,2024-07-05,0
+396,"Macias, Burton and Ware",Wholesale,Nigeria,2024-02-06,0
+397,Smith-Yates,Wholesale,Nigeria,2022-04-05,0
+398,Anderson-Hill,Retail,Nigeria,2025-02-06,0
+399,"Hernandez, Castro and Martin",Wholesale,Nigeria,2021-12-18,0
+400,Jones and Sons,Wholesale,Ghana,2023-06-27,1
+401,Collins LLC,Retail,Kenya,2023-06-23,0
+402,Garcia Inc,Wholesale,Nigeria,2022-01-22,0
+403,Santiago LLC,Retail,Kenya,2024-12-14,0
+404,Snyder-Coleman,Wholesale,Kenya,2025-03-27,0
+405,Evans-Rosario,Retail,Ghana,2022-01-22,1
+406,"Powell, Stone and Sutton",Wholesale,Nigeria,2023-07-29,0
+407,Murray Inc,Retail,Ghana,2022-03-12,1
+408,Thompson LLC,Retail,Nigeria,2024-12-31,0
+409,Wright-Gonzales,Wholesale,Ghana,2023-01-01,0
+410,Wade-Brown,Retail,Kenya,2025-09-18,0
+411,Odonnell-Hudson,Retail,Nigeria,2023-07-28,1
+412,"White, Wu and Nelson",Wholesale,South Africa,2022-11-12,0
+413,Weiss PLC,Wholesale,Kenya,2022-12-04,0
+414,Thompson-Hammond,Retail,South Africa,2022-06-07,0
+415,Baker-Castro,Retail,Kenya,2023-12-22,0
+416,"Wilson, Jones and Powers",Retail,Ghana,2023-05-09,1
+417,Golden-Henderson,Retail,Nigeria,2025-07-20,0
+418,"Callahan, Wallace and Parker",Retail,Kenya,2022-03-05,0
+419,Terry and Sons,Retail,Ghana,2025-07-23,0
+420,"David, Frank and Jefferson",Wholesale,Nigeria,2023-11-16,0
+421,Conway Group,Wholesale,Nigeria,2023-07-11,1
+422,Becker Group,Wholesale,Kenya,2022-07-22,0
+423,Taylor Inc,Retail,Nigeria,2024-07-09,0
+424,"Cabrera, Taylor and Williams",Retail,Kenya,2022-12-01,1
+425,Huerta Inc,Retail,Nigeria,2022-09-06,0
+426,"Potter, Mcpherson and Smith",Retail,South Africa,2023-01-27,0
+427,Irwin Group,Retail,Ghana,2022-05-08,0
+428,"Alvarado, Parks and Cox",Wholesale,South Africa,2023-09-26,0
+429,Neal and Sons,Retail,Kenya,2023-06-03,0
+430,Miranda-Hernandez,Retail,South Africa,2022-03-05,1
+431,Wagner Ltd,Retail,Kenya,2022-12-23,0
+432,Saunders-Hamilton,Wholesale,Nigeria,2024-05-26,0
+433,Williams-Brooks,Retail,Nigeria,2025-09-19,1
+434,Martin PLC,Retail,Kenya,2022-06-17,0
+435,Molina-Morales,Retail,South Africa,2022-06-26,0
+436,"Davis, Stevens and Fernandez",Wholesale,Nigeria,2023-12-18,0
+437,"Douglas, Ross and Bennett",Retail,Ghana,2022-03-20,1
+438,Smith-Ramirez,Wholesale,Nigeria,2024-09-09,0
+439,Jackson LLC,Wholesale,Ghana,2022-09-14,0
+440,"Monroe, Robinson and Wagner",Retail,South Africa,2025-01-31,0
+441,"Herrera, Cain and Rodriguez",Retail,Ghana,2023-07-29,0
+442,"Wang, Herman and Clark",Wholesale,Ghana,2022-04-20,0
+443,"Burton, Clarke and Shaw",Retail,Ghana,2024-10-16,0
+444,Reynolds-Pennington,Retail,Ghana,2023-08-11,0
+445,Cooper and Sons,Wholesale,Nigeria,2023-10-09,0
+446,Williams Inc,Wholesale,Ghana,2022-01-30,1
+447,Barnett Inc,Wholesale,Nigeria,2023-10-16,0
+448,"White, Strong and Turner",Wholesale,Ghana,2023-07-24,0
+449,Duke Group,Retail,Kenya,2024-10-27,0
+450,"Holt, Ray and Garrett",Retail,South Africa,2022-05-22,0
+451,Coleman-White,Wholesale,Ghana,2025-01-15,0
+452,"Davis, Mccarty and Rodriguez",Retail,Kenya,2025-10-11,0
+453,"Humphrey, Matthews and Collins",Retail,Ghana,2023-02-14,0
+454,"Marshall, Cooper and Bradley",Wholesale,Ghana,2024-05-06,0
+455,Wood-Rogers,Retail,Ghana,2025-02-14,0
+456,White LLC,Retail,Kenya,2025-01-19,0
+457,Thompson-Calderon,Retail,South Africa,2024-04-28,0
+458,"Weaver, Rodriguez and Heath",Retail,Kenya,2023-09-02,0
+459,Thomas-Gregory,Retail,South Africa,2022-06-09,0
+460,Cordova Ltd,Retail,Ghana,2022-12-28,0
+461,Jones-Martinez,Retail,Nigeria,2023-02-07,0
+462,"Meyer, Avila and Smith",Retail,Ghana,2024-04-28,0
+463,Lee-Harris,Wholesale,South Africa,2022-05-29,0
+464,"Lyons, Barnes and Mcdaniel",Retail,Kenya,2024-09-17,0
+465,"Hines, Fisher and Fletcher",Wholesale,Ghana,2024-04-01,0
+466,"Ortiz, Kim and Evans",Retail,Kenya,2023-04-25,0
+467,Harvey and Sons,Retail,Kenya,2022-07-26,1
+468,"Young, Vasquez and Alvarez",Wholesale,Kenya,2024-01-30,0
+469,Howard-Rodriguez,Retail,Ghana,2025-11-07,1
+470,Lewis-Thompson,Wholesale,Kenya,2024-09-24,0
+471,"Stewart, Wood and Booker",Retail,Kenya,2024-09-09,0
+472,"Wiggins, Moore and Smith",Wholesale,Ghana,2023-11-30,1
+473,Huber-Fisher,Retail,Kenya,2023-10-06,0
+474,Adams-Price,Wholesale,Ghana,2024-12-17,0
+475,Green PLC,Retail,South Africa,2022-01-31,0
+476,"Stanton, Trevino and Turner",Wholesale,South Africa,2025-06-17,0
+477,Price and Sons,Retail,South Africa,2022-07-11,0
+478,Rivera PLC,Retail,Kenya,2025-11-08,0
+479,Hoffman-Boyle,Wholesale,Nigeria,2022-05-05,0
+480,Roberts and Sons,Retail,Nigeria,2023-03-10,0
+481,Arroyo-Fernandez,Retail,Kenya,2024-09-16,1
+482,Castillo and Sons,Retail,Nigeria,2025-10-15,0
+483,Johnson-Fuller,Retail,Ghana,2022-05-25,0
+484,Hanson LLC,Retail,Nigeria,2022-03-25,0
+485,Johnson Inc,Retail,Kenya,2023-10-03,0
+486,Anderson-Allen,Wholesale,Kenya,2022-10-28,0
+487,Cook Inc,Retail,Ghana,2023-03-26,0
+488,Blackwell-Warren,Retail,South Africa,2024-02-25,0
+489,Scott LLC,Wholesale,Kenya,2022-10-22,0
+490,Jensen-Stewart,Wholesale,Ghana,2022-09-15,0
+491,Payne-Martinez,Retail,Nigeria,2024-05-27,1
+492,Hernandez Inc,Retail,Nigeria,2025-06-09,0
+493,Crawford Ltd,Retail,Ghana,2024-03-25,0
+494,Haas-Mitchell,Retail,Ghana,2025-08-03,0
+495,"Long, Wright and Wolfe",Retail,Kenya,2022-07-15,0
+496,Moore-Burns,Retail,Nigeria,2023-11-06,1
+497,Odom LLC,Retail,Ghana,2024-08-01,0
+498,Williams-Frederick,Retail,Nigeria,2024-10-27,0
+499,Cole Group,Wholesale,Ghana,2025-05-10,0
+500,Jackson-Phelps,Wholesale,Nigeria,2024-08-30,0
+501,Flowers-Jones,Retail,South Africa,2025-07-17,0
+502,Hall PLC,Retail,Kenya,2025-08-06,0
+503,"Alvarez, Ibarra and Sanders",Retail,Nigeria,2022-01-28,1
+504,"Hernandez, Rivera and Silva",Wholesale,South Africa,2025-09-04,0
+505,Stone-Cabrera,Retail,Nigeria,2024-05-22,1
+506,Russell LLC,Retail,Nigeria,2022-06-05,0
+507,"Leblanc, Guerra and Burns",Wholesale,South Africa,2023-02-28,0
+508,Manning Group,Wholesale,Nigeria,2024-09-02,0
+509,Washington PLC,Wholesale,Nigeria,2022-12-29,0
+510,"Johnson, Frederick and Burnett",Wholesale,Kenya,2024-11-27,0
+511,Wilson-Sullivan,Retail,South Africa,2022-09-19,0
+512,Martinez-Tapia,Retail,South Africa,2024-08-03,0
+513,"Taylor, Cook and Alvarez",Wholesale,Ghana,2022-01-10,0
+514,Yang PLC,Wholesale,Nigeria,2022-01-11,0
+515,"Lopez, Archer and Phillips",Retail,Kenya,2023-12-24,0
+516,"Torres, Parker and Humphrey",Retail,Nigeria,2024-02-02,0
+517,Nguyen-Sanders,Retail,Nigeria,2024-04-22,0
+518,Reese LLC,Wholesale,Ghana,2025-04-29,0
+519,Dillon-Cain,Wholesale,Nigeria,2024-02-11,0
+520,Smith-Stevens,Retail,Kenya,2023-02-05,1
+521,Howard PLC,Retail,Kenya,2022-10-07,0
+522,Stewart Group,Retail,Ghana,2023-04-01,0
+523,Davidson-Smith,Wholesale,Nigeria,2021-12-27,1
+524,Lopez-Allen,Wholesale,Kenya,2023-10-12,0
+525,Smith and Sons,Wholesale,Nigeria,2025-02-08,1
+526,Reed and Sons,Retail,Nigeria,2022-10-21,0
+527,Flores-Wallace,Retail,Nigeria,2025-07-27,0
+528,"Cunningham, Solis and Raymond",Retail,Ghana,2025-05-26,0
+529,Gray LLC,Retail,Nigeria,2023-08-20,0
+530,Lynch-Gibson,Wholesale,Kenya,2024-12-03,0
+531,Merritt Inc,Wholesale,Nigeria,2022-06-18,0
+532,Smith-Perry,Wholesale,Kenya,2023-10-19,0
+533,Newton-Bradley,Wholesale,Nigeria,2024-01-18,0
+534,Patrick PLC,Retail,Kenya,2024-04-16,0
+535,Williams-James,Wholesale,Kenya,2025-04-10,0
+536,Francis PLC,Wholesale,Nigeria,2024-12-13,0
+537,"Miller, Johnson and Potter",Wholesale,Nigeria,2024-03-20,0
+538,Turner-Johnson,Retail,Kenya,2023-07-01,1
+539,Campbell and Sons,Retail,South Africa,2025-08-15,0
+540,"Roberts, Torres and Myers",Retail,Ghana,2022-07-24,1
+541,Shaw Group,Wholesale,South Africa,2023-04-14,0
+542,Salazar-Greene,Retail,South Africa,2025-02-13,0
+543,Dennis Group,Retail,Nigeria,2025-06-04,0
+544,Wells Inc,Retail,Ghana,2023-09-07,0
+545,"Smith, Hogan and Curtis",Retail,South Africa,2022-04-26,0
+546,"Gonzales, Roberts and Molina",Retail,Nigeria,2024-08-16,0
+547,Smith-Mueller,Retail,South Africa,2024-01-15,0
+548,Leach Inc,Retail,South Africa,2024-02-27,0
+549,Fernandez Inc,Retail,Nigeria,2023-11-30,0
+550,"Macias, Whitehead and Rivera",Wholesale,Nigeria,2022-10-31,0
+551,Mann-Thomas,Retail,Nigeria,2025-06-06,0
+552,"Barton, Irwin and Thompson",Wholesale,Ghana,2022-07-30,0
+553,Yoder and Sons,Retail,South Africa,2022-04-15,0
+554,Levine-Cooper,Retail,Nigeria,2023-07-28,0
+555,Mendez-Stevenson,Wholesale,Kenya,2023-11-27,0
+556,Martinez and Sons,Retail,South Africa,2025-09-24,0
+557,Friedman-Diaz,Retail,Kenya,2025-10-01,0
+558,Hernandez Ltd,Retail,Ghana,2024-03-29,0
+559,Miller-Campbell,Wholesale,Nigeria,2023-02-27,0
+560,Davis-Ellis,Retail,Kenya,2025-08-17,0
+561,Wilkinson-Leach,Wholesale,Ghana,2023-05-23,1
+562,"Robertson, Miller and Jennings",Retail,Nigeria,2022-11-06,1
+563,Mckinney-Ramsey,Retail,Kenya,2022-01-13,0
+564,"Sullivan, Riggs and Callahan",Retail,Kenya,2025-04-17,0
+565,Thompson-Fernandez,Retail,Ghana,2025-05-02,0
+566,Anderson-Tran,Retail,Nigeria,2022-10-14,0
+567,"Brown, Ball and Rodriguez",Retail,Nigeria,2022-10-08,0
+568,"Williams, Munoz and Sweeney",Retail,Kenya,2022-06-08,0
+569,Maxwell Ltd,Wholesale,Kenya,2025-05-23,1
+570,Jones-Jackson,Retail,Kenya,2025-02-25,0
+571,Taylor-Harris,Retail,Nigeria,2023-07-07,0
+572,Decker-Brewer,Wholesale,Ghana,2023-11-13,0
+573,Flores-Ward,Retail,Ghana,2024-04-27,0
+574,"Mcdaniel, Brandt and Miranda",Retail,Nigeria,2023-02-04,0
+575,Saunders Group,Wholesale,South Africa,2023-09-01,1
+576,Ward Inc,Wholesale,Ghana,2025-01-02,0
+577,"Petty, Ballard and Thomas",Retail,Kenya,2024-10-02,0
+578,"Cummings, Nunez and Finley",Wholesale,South Africa,2024-06-29,0
+579,"Johnson, Drake and Long",Retail,South Africa,2024-09-01,0
+580,Anderson-Brown,Retail,Ghana,2024-01-10,0
+581,"Miller, Burgess and Gutierrez",Retail,South Africa,2024-04-23,0
+582,Martinez-Brown,Wholesale,South Africa,2025-03-14,0
+583,Bradley-Edwards,Retail,Ghana,2024-01-13,0
+584,"Mcdonald, Allen and Cruz",Retail,Ghana,2022-08-20,0
+585,Baker LLC,Retail,South Africa,2023-09-12,0
+586,Cooper-Hess,Retail,Kenya,2024-11-06,0
+587,"Ward, Kelley and Burgess",Retail,Nigeria,2023-05-26,0
+588,Rodgers-Goodwin,Retail,South Africa,2022-06-09,0
+589,"Hendrix, Arias and Mendoza",Retail,South Africa,2023-09-10,0
+590,"Clark, Wood and Morales",Retail,Kenya,2022-12-20,0
+591,Schwartz-Robinson,Retail,South Africa,2023-08-12,0
+592,"Gibson, Carter and Weaver",Retail,South Africa,2024-07-27,0
+593,"Carson, Willis and Hall",Retail,Nigeria,2023-10-17,0
+594,Hendrix PLC,Retail,Nigeria,2023-09-09,0
+595,Johnson-Garcia,Wholesale,Nigeria,2024-09-12,0
+596,Mendoza-Thompson,Retail,Ghana,2024-10-04,0
+597,Tran-James,Retail,Ghana,2022-02-10,0
+598,Willis Ltd,Retail,Nigeria,2023-02-23,0
+599,Johnson-Bates,Retail,Nigeria,2023-05-05,0
+600,Delgado and Sons,Retail,Ghana,2024-11-20,0
+601,"Alvarez, Cross and Young",Retail,Kenya,2022-06-16,0
+602,Price LLC,Retail,South Africa,2025-02-02,0
+603,"Kim, Bentley and Peterson",Retail,South Africa,2025-06-15,0
+604,Reed LLC,Retail,Nigeria,2023-09-05,0
+605,Rhodes-Perkins,Retail,Kenya,2023-07-13,0
+606,Conway-Mccarthy,Retail,Ghana,2024-06-01,0
+607,Reese-Cooper,Retail,Nigeria,2025-02-15,0
+608,Fleming-Merritt,Retail,Kenya,2023-03-24,0
+609,Page Ltd,Retail,Kenya,2025-03-26,0
+610,Anderson-Logan,Retail,Kenya,2023-06-22,1
+611,Clark Inc,Retail,Ghana,2025-06-27,1
+612,"Thomas, George and Ellis",Wholesale,Ghana,2023-08-11,1
+613,Small PLC,Retail,South Africa,2025-08-15,0
+614,"Holland, Harper and Velasquez",Retail,South Africa,2025-04-08,0
+615,"Gray, Hampton and Garcia",Wholesale,Kenya,2025-01-09,0
+616,White Inc,Wholesale,Kenya,2025-06-11,0
+617,Smith Group,Retail,Ghana,2024-02-28,0
+618,Benton-White,Retail,South Africa,2022-04-30,0
+619,Johnson-Wilson,Wholesale,Kenya,2023-11-11,0
+620,Elliott and Sons,Wholesale,South Africa,2023-10-26,0
+621,Patterson-Jenkins,Retail,South Africa,2025-08-12,0
+622,Lawson-Lewis,Retail,Kenya,2024-09-29,1
+623,"Jones, Larson and Gutierrez",Retail,Ghana,2023-11-20,0
+624,Montgomery-Hardy,Retail,Kenya,2024-01-11,0
+625,"Rodriguez, Davis and Salinas",Retail,Kenya,2022-11-21,1
+626,"Garcia, Hurley and Dillon",Retail,South Africa,2023-01-13,0
+627,Pruitt Group,Retail,Kenya,2025-06-22,0
+628,Jones and Sons,Wholesale,Ghana,2023-06-23,0
+629,Ayers LLC,Retail,Kenya,2023-12-16,0
+630,Heath-Crawford,Retail,Ghana,2024-08-21,1
+631,Beck Ltd,Wholesale,Ghana,2023-09-20,0
+632,Warren Ltd,Wholesale,South Africa,2025-01-30,0
+633,Murray Ltd,Retail,Nigeria,2024-01-27,0
+634,Fuller Group,Retail,Nigeria,2022-07-06,0
+635,Bullock Inc,Retail,South Africa,2022-03-27,1
+636,"Thornton, Burton and Vaughn",Retail,Kenya,2023-02-08,0
+637,Paul LLC,Retail,South Africa,2023-06-18,0
+638,Bennett Ltd,Retail,Ghana,2024-08-26,0
+639,"Ross, Calhoun and Howard",Retail,Nigeria,2023-07-11,0
+640,"Hernandez, Adams and Robinson",Retail,South Africa,2023-03-25,1
+641,Nelson Ltd,Retail,Kenya,2023-01-14,0
+642,Coleman Ltd,Retail,South Africa,2024-01-22,0
+643,"White, Williams and Rivera",Retail,Nigeria,2023-06-08,0
+644,Gibson Group,Retail,South Africa,2023-08-11,0
+645,Richard LLC,Retail,South Africa,2023-09-21,0
+646,Solomon-Bailey,Wholesale,Nigeria,2023-03-03,1
+647,Norris-Silva,Retail,Ghana,2022-10-13,0
+648,"Lucas, Ramos and Hernandez",Retail,Ghana,2022-10-11,1
+649,White Inc,Wholesale,Nigeria,2024-05-06,0
+650,Harris Ltd,Retail,South Africa,2023-10-23,0
+651,"Smith, Hunt and Herrera",Retail,Nigeria,2023-07-12,0
+652,Leach and Sons,Retail,Ghana,2022-03-31,0
+653,"Gross, Johnson and White",Retail,Kenya,2023-01-02,1
+654,Hill-Stevens,Wholesale,South Africa,2022-12-21,0
+655,Shepard Inc,Retail,Ghana,2025-06-23,0
+656,"Henry, Williamson and Schultz",Retail,South Africa,2022-07-28,0
+657,Thomas PLC,Retail,Nigeria,2024-02-28,0
+658,Foster Ltd,Retail,Kenya,2025-05-22,0
+659,Khan and Sons,Retail,Nigeria,2025-04-26,0
+660,"Lee, Cortez and Swanson",Retail,Kenya,2022-01-15,0
+661,Klein-Gomez,Retail,South Africa,2025-07-06,0
+662,Ross-Lang,Wholesale,South Africa,2025-08-17,0
+663,Russell LLC,Retail,Nigeria,2023-09-03,0
+664,"Jones, Andrade and Patrick",Retail,Kenya,2023-06-26,0
+665,Coleman LLC,Retail,Kenya,2025-01-25,0
+666,Booker LLC,Retail,South Africa,2025-02-23,1
+667,Conner Group,Retail,Nigeria,2022-06-20,0
+668,Lin-Gonzalez,Retail,Kenya,2023-01-05,0
+669,"Reid, Sandoval and Jones",Retail,South Africa,2023-06-22,0
+670,Jacobs LLC,Retail,Ghana,2023-09-20,0
+671,"Knight, Rubio and Baker",Retail,Nigeria,2025-02-02,0
+672,Oconnell-Anderson,Wholesale,Ghana,2024-01-20,0
+673,Walsh LLC,Retail,Nigeria,2024-01-31,0
+674,"Newton, Lawson and Osborne",Retail,South Africa,2022-07-29,0
+675,"Harris, Richards and Mann",Retail,Kenya,2025-07-08,0
+676,Esparza-Jarvis,Wholesale,Kenya,2025-06-30,0
+677,Smith-Love,Retail,Kenya,2023-08-02,1
+678,Martin-Neal,Retail,Nigeria,2024-05-01,0
+679,"Valentine, Parks and Wright",Wholesale,South Africa,2022-11-08,0
+680,Drake-Burns,Wholesale,Ghana,2022-11-15,1
+681,Watson PLC,Wholesale,South Africa,2023-07-02,0
+682,"Vargas, Nelson and Phillips",Retail,Ghana,2024-10-02,0
+683,"Holloway, Bailey and Bond",Retail,Nigeria,2025-05-27,0
+684,Trujillo-Rivera,Retail,Nigeria,2025-03-24,1
+685,Taylor Group,Wholesale,Ghana,2024-09-21,0
+686,Noble-Reyes,Retail,Ghana,2022-05-14,1
+687,Macias-Riggs,Retail,Ghana,2023-11-03,0
+688,Galloway and Sons,Retail,South Africa,2025-10-14,0
+689,Harvey LLC,Wholesale,Ghana,2023-07-30,1
+690,"Downs, Sherman and Roberts",Retail,Nigeria,2023-11-03,0
+691,Santiago Inc,Retail,Nigeria,2025-04-20,0
+692,"Curry, Moyer and Greer",Retail,Kenya,2025-05-25,0
+693,Keller Group,Retail,Ghana,2025-01-24,0
+694,Peters-Singh,Retail,South Africa,2025-08-16,1
+695,"Gates, Novak and Ortiz",Retail,South Africa,2024-04-01,0
+696,"Fernandez, Yang and Patton",Retail,South Africa,2025-09-09,0
+697,Williams Ltd,Retail,Kenya,2022-02-13,0
+698,Moss-Berry,Retail,Nigeria,2022-12-13,0
+699,Haley and Sons,Retail,South Africa,2022-02-10,0
+700,Morales-Jones,Retail,Nigeria,2022-02-20,0
+701,Smith-Elliott,Retail,Kenya,2023-04-21,0
+702,Jones Inc,Retail,Ghana,2023-05-02,1
+703,"Estrada, Jones and Murphy",Retail,Ghana,2023-06-23,0
+704,Fuller Ltd,Retail,Ghana,2022-10-19,0
+705,Rodriguez PLC,Retail,South Africa,2025-03-12,1
+706,Anderson and Sons,Wholesale,Ghana,2025-11-05,0
+707,Pierce Group,Retail,South Africa,2025-11-14,0
+708,Johnson LLC,Wholesale,Kenya,2023-06-09,0
+709,Harper LLC,Retail,Kenya,2024-08-11,1
+710,Price PLC,Retail,South Africa,2023-04-05,0
+711,"Russo, Reyes and Landry",Wholesale,Nigeria,2022-03-14,1
+712,Long LLC,Retail,Ghana,2022-09-02,0
+713,"Rodgers, Mcdonald and Molina",Retail,Ghana,2025-11-15,0
+714,"Anderson, Jones and Lam",Retail,Ghana,2025-02-28,0
+715,"Santos, Sanchez and Gomez",Retail,South Africa,2025-03-02,0
+716,"Yang, Dixon and West",Wholesale,Kenya,2025-11-08,0
+717,Rose Ltd,Wholesale,Ghana,2023-06-17,0
+718,"Faulkner, Hale and Huynh",Wholesale,Kenya,2024-08-11,0
+719,Rice and Sons,Retail,Ghana,2022-11-24,0
+720,Hernandez and Sons,Wholesale,Ghana,2024-03-06,0
+721,Frost-Gutierrez,Wholesale,South Africa,2022-03-29,0
+722,"Mendez, Mckenzie and Hatfield",Retail,Nigeria,2023-10-30,0
+723,"Norris, Cunningham and Booth",Retail,South Africa,2024-05-20,0
+724,"Mathews, Manning and Roth",Wholesale,Ghana,2025-06-08,0
+725,"Ruiz, Figueroa and Barber",Retail,Ghana,2022-10-13,0
+726,Diaz-Singleton,Wholesale,Nigeria,2023-03-30,0
+727,Turner-Hernandez,Retail,Kenya,2024-04-12,0
+728,James Ltd,Wholesale,Kenya,2025-07-15,1
+729,"Nguyen, Glover and Watson",Retail,Ghana,2024-03-18,0
+730,"Powers, Johnson and Shah",Retail,Kenya,2021-12-26,0
+731,Lewis-Hansen,Retail,Ghana,2022-01-10,0
+732,"Young, Brown and Martin",Wholesale,Nigeria,2025-04-29,0
+733,Rodriguez Ltd,Retail,Nigeria,2025-04-09,0
+734,Smith-Smith,Retail,Ghana,2022-10-02,0
+735,Ruiz-Knapp,Retail,Nigeria,2024-06-23,0
+736,Bailey-Zuniga,Wholesale,South Africa,2024-02-06,0
+737,Morales Ltd,Retail,South Africa,2024-08-23,0
+738,"Hines, Jacobs and Bennett",Wholesale,Nigeria,2022-10-02,0
+739,"Branch, Ibarra and Kim",Retail,Ghana,2024-06-09,0
+740,Clark-Tucker,Retail,Ghana,2025-08-10,0
+741,Gonzalez LLC,Retail,Nigeria,2025-11-04,1
+742,"Arnold, Burns and Smith",Retail,Kenya,2024-12-30,0
+743,"King, Petty and Buchanan",Wholesale,South Africa,2022-06-17,0
+744,Flores-Hernandez,Retail,Kenya,2024-06-06,1
+745,Hubbard-Jackson,Retail,Ghana,2022-10-19,0
+746,Boone and Sons,Wholesale,Ghana,2022-11-10,0
+747,Chaney Group,Retail,Kenya,2025-07-04,0
+748,Mullen-Elliott,Retail,Nigeria,2023-07-11,1
+749,Williams-Curry,Wholesale,Kenya,2025-04-29,0
+750,"Wright, Pollard and Hess",Retail,Kenya,2025-02-26,0
+751,Williams Inc,Retail,South Africa,2025-08-22,0
+752,Williams Inc,Wholesale,South Africa,2024-01-14,1
+753,Campbell-Bennett,Retail,Kenya,2024-11-19,0
+754,Cox-Cox,Retail,Kenya,2024-01-19,0
+755,Greene Ltd,Retail,Ghana,2023-11-07,1
+756,Mitchell Inc,Wholesale,South Africa,2025-08-25,0
+757,Mahoney LLC,Retail,South Africa,2022-11-11,0
+758,"Hodges, Johnson and Arellano",Retail,Ghana,2023-10-04,0
+759,"Gross, Small and Guerra",Wholesale,Nigeria,2024-09-17,0
+760,Collins Inc,Wholesale,South Africa,2025-03-18,1
+761,Anderson-Lewis,Retail,South Africa,2023-03-25,0
+762,"Torres, Shields and Olsen",Retail,Nigeria,2024-02-14,0
+763,Long and Sons,Retail,South Africa,2022-10-03,0
+764,"Rodriguez, Brooks and Owens",Wholesale,South Africa,2022-03-21,0
+765,"Herrera, Olson and Gutierrez",Retail,Nigeria,2024-07-11,1
+766,Smith LLC,Retail,Nigeria,2025-02-01,0
+767,"Casey, Brown and Hall",Wholesale,Kenya,2024-01-04,0
+768,"Gregory, Larson and Smith",Wholesale,Ghana,2023-07-31,0
+769,Chapman Group,Retail,Ghana,2022-12-07,1
+770,Stanton and Sons,Wholesale,Nigeria,2023-01-31,0
+771,"Lopez, Hunt and Ellis",Retail,Nigeria,2022-01-25,0
+772,"Williams, Keller and Brennan",Wholesale,South Africa,2025-01-03,0
+773,Hernandez-Vargas,Retail,Kenya,2024-03-11,0
+774,Dyer-Smith,Retail,Kenya,2022-09-18,0
+775,Griffin and Sons,Wholesale,Nigeria,2025-11-09,0
+776,Floyd and Sons,Retail,South Africa,2022-09-19,0
+777,Taylor and Sons,Retail,South Africa,2025-10-30,0
+778,Hernandez-Sullivan,Wholesale,Ghana,2022-04-08,0
+779,"Black, Joyce and Wall",Wholesale,Ghana,2021-12-17,1
+780,"Scott, Vaughn and Hawkins",Retail,South Africa,2022-09-10,0
+781,Ho-Lucero,Retail,Ghana,2022-09-03,1
+782,Hutchinson-Jones,Retail,Nigeria,2022-07-29,0
+783,Frederick Inc,Retail,South Africa,2023-03-17,0
+784,Morgan Ltd,Retail,Ghana,2022-05-11,1
+785,Barnes-Stone,Retail,Kenya,2023-12-09,0
+786,Rodriguez Inc,Wholesale,South Africa,2024-10-07,0
+787,"Ramirez, Valencia and Davis",Retail,South Africa,2025-07-12,1
+788,"Moss, Stout and Flores",Retail,Kenya,2025-09-30,0
+789,"Grant, Flores and Moss",Retail,Nigeria,2022-01-12,0
+790,Nash-Dunlap,Wholesale,Kenya,2022-02-22,0
+791,Swanson-Jenkins,Retail,South Africa,2022-11-27,0
+792,Miranda and Sons,Retail,Nigeria,2023-07-27,0
+793,"Kidd, Ramos and Williams",Retail,Ghana,2025-06-19,0
+794,Baker-Wagner,Retail,Ghana,2024-02-08,0
+795,Fletcher and Sons,Retail,Ghana,2025-01-07,0
+796,Andrews-West,Wholesale,South Africa,2022-05-18,0
+797,Schmidt PLC,Wholesale,Kenya,2025-07-07,0
+798,Lee-Harris,Retail,Nigeria,2022-01-07,0
+799,Martinez PLC,Retail,Ghana,2023-06-20,0
+800,Miller-Hernandez,Wholesale,Nigeria,2024-09-06,0
+801,Smith and Sons,Wholesale,South Africa,2025-04-17,0
+802,"Clark, Miranda and Goodman",Retail,Ghana,2023-04-28,0
+803,Moore-Reynolds,Retail,South Africa,2024-07-07,0
+804,"Hill, Hall and Salazar",Retail,Kenya,2025-07-07,1
+805,"Fischer, Johnson and Robinson",Retail,South Africa,2022-08-12,0
+806,"Quinn, Nicholson and Combs",Wholesale,South Africa,2022-08-30,0
+807,"Cunningham, Gomez and Webster",Wholesale,Kenya,2022-07-05,0
+808,Lee Inc,Wholesale,Nigeria,2023-03-15,0
+809,Jackson Inc,Retail,Kenya,2025-09-01,1
+810,"Morgan, Adams and Casey",Retail,Kenya,2023-03-05,1
+811,Perez and Sons,Wholesale,South Africa,2022-03-13,0
+812,"Mcguire, Harrell and Yang",Wholesale,Nigeria,2025-09-19,0
+813,Robinson-Nolan,Retail,Ghana,2025-10-16,1
+814,Adams-Walker,Wholesale,Kenya,2024-04-15,1
+815,Farmer Inc,Wholesale,Nigeria,2025-11-03,0
+816,Lee PLC,Retail,Kenya,2022-03-01,0
+817,Noble-French,Retail,Kenya,2022-02-24,0
+818,Bryant-Johnson,Retail,Kenya,2023-10-06,1
+819,Ortega-James,Retail,Kenya,2022-02-22,0
+820,"Roberts, Zuniga and Medina",Retail,South Africa,2025-01-25,0
+821,Smith Ltd,Wholesale,Nigeria,2025-10-12,0
+822,"Robinson, Garcia and Jones",Retail,Nigeria,2024-09-04,0
+823,Brooks-Rodriguez,Retail,Nigeria,2024-12-23,0
+824,"Williams, Santana and Massey",Retail,Kenya,2022-07-06,1
+825,Rangel and Sons,Retail,South Africa,2022-12-11,0
+826,"Davis, Clark and Wagner",Wholesale,Kenya,2025-09-13,0
+827,"Wolfe, Wilson and Smith",Retail,Kenya,2023-11-23,0
+828,Pope and Sons,Retail,Nigeria,2024-09-25,0
+829,"Reynolds, Ross and Rivers",Wholesale,Kenya,2025-06-29,0
+830,Ramos-Roberts,Retail,Ghana,2024-08-27,0
+831,"Martinez, Ramirez and Burns",Retail,Kenya,2025-01-08,0
+832,"Wells, Baker and Wang",Retail,Ghana,2024-01-20,0
+833,Li-Hill,Retail,Kenya,2024-01-21,0
+834,Hodges-Anthony,Retail,South Africa,2022-11-15,0
+835,"Evans, Landry and Brown",Retail,South Africa,2023-02-28,1
+836,"Cordova, Gill and Robles",Retail,Nigeria,2025-05-01,1
+837,"Wagner, Frost and Williams",Wholesale,Kenya,2024-02-24,0
+838,Reed-Anderson,Retail,Ghana,2022-10-08,0
+839,Chapman Group,Retail,Ghana,2025-07-11,1
+840,Hammond Inc,Retail,Kenya,2025-09-17,0
+841,"Elliott, Jones and Castro",Retail,Ghana,2025-10-31,0
+842,Stewart-Baker,Retail,South Africa,2022-01-07,1
+843,Marks PLC,Retail,Ghana,2022-02-12,0
+844,Mathews and Sons,Wholesale,Nigeria,2025-10-20,0
+845,"Sims, Gentry and Gordon",Retail,South Africa,2024-06-01,1
+846,"Gutierrez, Bennett and Osborn",Retail,South Africa,2022-04-17,0
+847,Rodriguez-Tapia,Retail,South Africa,2024-11-12,0
+848,Rhodes-Paul,Wholesale,Kenya,2022-07-18,0
+849,Williams Ltd,Retail,Kenya,2022-03-03,0
+850,"Klein, Griffith and Lee",Retail,South Africa,2023-08-07,0
+851,"Williams, Bonilla and Burnett",Retail,Kenya,2022-06-07,0
+852,James-Hendricks,Wholesale,Ghana,2024-07-28,1
+853,Williams and Sons,Retail,Kenya,2023-01-28,0
+854,"Potter, Mckinney and Sloan",Wholesale,Kenya,2022-09-23,0
+855,"Ochoa, Vazquez and Douglas",Retail,South Africa,2023-12-10,0
+856,Phelps-Weeks,Retail,Nigeria,2023-08-15,0
+857,Flores-Palmer,Retail,Nigeria,2023-04-10,0
+858,"Ball, Wiggins and Ramirez",Retail,Nigeria,2022-01-12,1
+859,Martin-Pace,Retail,Ghana,2022-11-07,1
+860,"Murphy, Shaffer and Carpenter",Retail,Kenya,2022-01-03,0
+861,Casey Ltd,Wholesale,Nigeria,2022-06-25,0
+862,"Vazquez, Noble and Zimmerman",Retail,South Africa,2023-02-21,0
+863,"Nelson, Evans and Webster",Retail,Nigeria,2025-10-06,0
+864,"Holt, Smith and Vaughn",Retail,Nigeria,2025-10-19,0
+865,Pugh Group,Retail,Kenya,2021-12-20,0
+866,Hayes-Booth,Retail,Kenya,2023-08-27,1
+867,Garcia-Ortiz,Retail,Kenya,2024-09-07,0
+868,"Jones, Martinez and Lee",Retail,Ghana,2024-03-30,0
+869,Wilcox PLC,Wholesale,Ghana,2022-08-02,0
+870,Miller-Smith,Wholesale,Nigeria,2022-04-17,0
+871,"Garcia, Turner and Rivera",Retail,Kenya,2023-06-22,0
+872,"Hodges, Fisher and Montes",Retail,Nigeria,2022-06-13,0
+873,Phillips-Lester,Retail,South Africa,2025-11-06,0
+874,Taylor-Beard,Retail,South Africa,2025-04-11,0
+875,Wells Inc,Retail,Kenya,2024-12-16,0
+876,Murray-Simmons,Retail,Kenya,2025-10-10,0
+877,Duran Ltd,Wholesale,South Africa,2022-07-11,0
+878,Reynolds-Wood,Retail,Kenya,2022-10-04,0
+879,Lane Ltd,Retail,Ghana,2025-05-14,0
+880,Wang-Massey,Retail,Ghana,2025-09-25,0
+881,"Wright, Phillips and Wallace",Retail,Kenya,2024-05-21,0
+882,Davis-Crane,Retail,South Africa,2023-03-23,0
+883,Cline Inc,Retail,Nigeria,2023-07-05,0
+884,"White, Singh and Kim",Retail,Kenya,2023-07-26,0
+885,"Reed, Wise and Lara",Wholesale,Kenya,2025-02-14,0
+886,Johnson-Morrison,Retail,Nigeria,2023-03-28,0
+887,"Powell, Charles and Smith",Retail,Kenya,2024-03-15,0
+888,Zimmerman Ltd,Retail,Nigeria,2023-07-09,1
+889,Taylor-Orr,Retail,South Africa,2024-10-02,0
+890,Martin Inc,Retail,Ghana,2022-11-20,1
+891,Anderson-Nelson,Wholesale,South Africa,2022-09-19,0
+892,Castillo Inc,Wholesale,Ghana,2023-01-24,0
+893,Maldonado Ltd,Wholesale,Nigeria,2022-12-13,1
+894,"Mcdowell, Harris and Weber",Retail,Ghana,2023-06-28,0
+895,"Colon, Cook and Lopez",Retail,South Africa,2024-05-14,0
+896,Fletcher-Wood,Retail,Ghana,2022-07-23,0
+897,Guerrero PLC,Retail,Nigeria,2022-07-20,0
+898,"Vazquez, Jenkins and Young",Wholesale,Ghana,2024-10-26,0
+899,Sutton Ltd,Retail,Kenya,2023-10-23,0
+900,"Figueroa, Rose and Chase",Retail,South Africa,2025-06-16,1
+901,Griffin Group,Retail,Kenya,2024-05-20,0
+902,"Robertson, Travis and Flynn",Retail,Nigeria,2022-10-17,1
+903,Ramos-Taylor,Retail,Ghana,2022-10-09,1
+904,"Armstrong, Brooks and Taylor",Retail,Kenya,2024-04-02,0
+905,Logan-Brown,Retail,Kenya,2025-07-09,0
+906,Lawson Ltd,Wholesale,Ghana,2025-03-01,1
+907,Ramirez-Thomas,Wholesale,Ghana,2024-04-20,1
+908,"Rogers, Thompson and Morrison",Retail,South Africa,2024-05-14,0
+909,Cruz Ltd,Retail,Kenya,2024-09-04,0
+910,Walker Ltd,Retail,Kenya,2024-04-27,0
+911,Pope Ltd,Retail,Nigeria,2024-12-13,0
+912,Velasquez Inc,Retail,South Africa,2024-02-21,0
+913,"Richardson, White and Mendoza",Retail,Nigeria,2023-06-13,0
+914,Vargas PLC,Retail,Kenya,2023-11-27,0
+915,"Smith, Turner and Jones",Retail,Nigeria,2024-03-12,0
+916,Fischer Group,Retail,Kenya,2024-01-20,0
+917,Alexander Group,Retail,Kenya,2024-06-03,0
+918,Rojas Inc,Wholesale,Nigeria,2025-09-03,0
+919,Garcia PLC,Wholesale,Nigeria,2022-09-07,0
+920,Doyle Inc,Retail,Ghana,2023-08-08,0
+921,"Johnson, Reynolds and Rhodes",Wholesale,Ghana,2022-02-05,0
+922,Gray and Sons,Retail,Ghana,2024-04-21,0
+923,Gross PLC,Wholesale,Kenya,2025-10-20,1
+924,Ali-Carroll,Wholesale,Nigeria,2024-05-04,0
+925,Lopez-Roberts,Retail,South Africa,2022-09-01,0
+926,Williams-Collins,Retail,Kenya,2023-07-14,0
+927,Baird and Sons,Retail,South Africa,2025-05-14,1
+928,David Group,Retail,Nigeria,2024-06-06,0
+929,Carpenter and Sons,Retail,Kenya,2023-02-12,0
+930,Allen PLC,Retail,South Africa,2023-11-19,0
+931,Roberts-Irwin,Retail,South Africa,2023-06-18,0
+932,Mitchell-Sheppard,Wholesale,Ghana,2022-06-13,0
+933,Russell-Mcdowell,Wholesale,Ghana,2025-10-17,0
+934,"Farmer, Marks and Murray",Retail,Ghana,2023-01-25,0
+935,Ferrell-Johnson,Retail,Kenya,2022-12-27,0
+936,"Thomas, Nelson and Miller",Retail,Nigeria,2024-10-22,0
+937,Wood-Guzman,Retail,Nigeria,2025-09-08,0
+938,Perry-Robinson,Wholesale,Ghana,2023-08-03,0
+939,Wallace Inc,Retail,Ghana,2024-06-14,0
+940,"James, Monroe and Wang",Retail,Ghana,2022-07-14,0
+941,Flynn PLC,Retail,South Africa,2024-08-09,0
+942,Erickson Inc,Retail,Ghana,2022-08-09,0
+943,Cunningham-Casey,Retail,South Africa,2023-01-28,0
+944,Hurst Inc,Wholesale,Nigeria,2022-04-15,1
+945,Guerrero-Levy,Retail,Kenya,2024-10-03,0
+946,Smith LLC,Retail,Kenya,2024-04-09,0
+947,Frye PLC,Retail,Kenya,2023-03-29,0
+948,"Jackson, Anderson and Brooks",Wholesale,Kenya,2023-04-28,0
+949,Mitchell-Roth,Wholesale,South Africa,2023-11-02,0
+950,Morrison PLC,Retail,South Africa,2022-08-22,0
+951,Bell-Santos,Retail,Ghana,2024-12-09,0
+952,Chavez Ltd,Retail,South Africa,2025-10-02,0
+953,"Rivera, Rose and Wolfe",Retail,Ghana,2025-06-10,0
+954,Jimenez-Morrison,Wholesale,Ghana,2023-09-21,0
+955,Parks-Wood,Retail,Kenya,2023-02-06,0
+956,"Ali, Robinson and Woods",Retail,South Africa,2023-09-30,0
+957,Garcia-Graham,Retail,South Africa,2025-03-07,0
+958,Hale PLC,Retail,Ghana,2025-04-24,0
+959,"Hunter, Taylor and Rodgers",Retail,Ghana,2023-03-18,1
+960,"Wagner, Ward and Howard",Wholesale,Nigeria,2025-10-09,1
+961,"Luna, Marshall and Wheeler",Retail,Nigeria,2022-12-06,0
+962,Roberts and Sons,Retail,Ghana,2021-12-16,0
+963,Maynard and Sons,Retail,Nigeria,2025-01-06,0
+964,Richardson-Rivera,Retail,Nigeria,2022-06-22,0
+965,Zhang-Vang,Retail,Ghana,2022-08-06,0
+966,Garza-Weber,Retail,Ghana,2024-02-10,0
+967,"Ruiz, Mckay and Griffith",Wholesale,South Africa,2023-09-09,0
+968,"Pena, Perkins and Daniel",Retail,Ghana,2025-04-28,1
+969,Roberts-Schwartz,Retail,Ghana,2024-06-08,0
+970,Madden Group,Retail,Kenya,2024-10-21,0
+971,Sims Ltd,Retail,South Africa,2022-03-17,0
+972,Fleming PLC,Wholesale,South Africa,2024-09-07,0
+973,Johnston-Ferrell,Wholesale,South Africa,2023-10-23,0
+974,Wright-Hobbs,Retail,Kenya,2025-10-07,0
+975,Todd-Yang,Retail,Ghana,2024-07-21,0
+976,"Adams, Riley and Macdonald",Retail,South Africa,2022-05-03,0
+977,Golden-Walker,Retail,South Africa,2025-10-06,0
+978,Rangel-Rowland,Retail,Nigeria,2023-07-13,0
+979,Brown PLC,Retail,South Africa,2022-05-08,0
+980,Morgan Inc,Retail,Ghana,2025-05-18,0
+981,Castaneda PLC,Retail,Ghana,2025-09-14,0
+982,Walker Ltd,Wholesale,Nigeria,2025-03-31,0
+983,"Kramer, Smith and Moody",Retail,South Africa,2022-03-09,0
+984,Dixon-Benitez,Retail,South Africa,2023-05-23,0
+985,Mosley-Taylor,Wholesale,South Africa,2025-05-31,0
+986,"Turner, Prince and Howard",Retail,Kenya,2024-10-24,1
+987,Vazquez-Oneal,Retail,South Africa,2024-11-16,0
+988,"Suarez, Schmidt and Brooks",Retail,Ghana,2025-09-26,0
+989,Vasquez Group,Retail,Ghana,2025-05-13,0
+990,Fitzpatrick LLC,Wholesale,Kenya,2024-06-29,1
+991,Zamora Ltd,Wholesale,Kenya,2023-12-30,0
+992,"Schmitt, Roman and Lloyd",Retail,South Africa,2025-05-30,0
+993,Delgado LLC,Retail,Nigeria,2022-12-25,0
+994,"Lewis, Bender and Jackson",Retail,Kenya,2022-01-08,0
+995,"Sanchez, Anderson and Holland",Retail,Kenya,2024-02-13,0
+996,Miller and Sons,Retail,South Africa,2022-03-22,0
+997,"Serrano, Wilson and Mendez",Wholesale,South Africa,2023-12-31,0
+998,"Johnson, Gilbert and Vaughn",Retail,Kenya,2024-04-29,1
+999,Mueller-Long,Wholesale,Nigeria,2022-12-22,0
+1000,"Webster, Poole and Lopez",Retail,Kenya,2024-03-04,0
+1001,Wilcox and Sons,Retail,South Africa,2023-03-03,0
+1002,Newton-Klein,Retail,South Africa,2023-09-15,0
+1003,Johnson-Taylor,Wholesale,Kenya,2025-01-22,0
+1004,Preston PLC,Wholesale,Nigeria,2022-12-17,0
+1005,White-Mason,Wholesale,Kenya,2025-09-29,0
+1006,"Washington, Chapman and Flowers",Retail,Kenya,2024-09-06,0
+1007,Robbins-Roberts,Retail,South Africa,2022-12-18,0
+1008,"Weaver, York and Dixon",Wholesale,Nigeria,2022-10-17,0
+1009,Ballard-Lewis,Retail,Ghana,2025-04-07,0
+1010,"Stafford, Thompson and Ramsey",Retail,Nigeria,2025-01-22,0
+1011,Hernandez Inc,Retail,Kenya,2024-02-03,0
+1012,"Gordon, Kent and Weber",Wholesale,Kenya,2023-06-06,1
+1013,"Mitchell, Figueroa and Davis",Wholesale,Kenya,2023-12-23,1
+1014,"Gentry, Sanders and Ferguson",Retail,Nigeria,2025-10-06,0
+1015,Mclean-Acevedo,Wholesale,South Africa,2023-10-15,0
+1016,"Jacobs, Jones and Lamb",Wholesale,Kenya,2024-08-07,0
+1017,Sims-Oliver,Retail,Kenya,2024-12-08,0
+1018,Adams PLC,Retail,Nigeria,2022-11-16,0
+1019,"Hunter, Watson and Byrd",Wholesale,Ghana,2025-10-04,0
+1020,Lewis Ltd,Retail,Ghana,2024-04-19,0
+1021,Freeman Inc,Retail,South Africa,2025-11-15,0
+1022,White-Gould,Retail,South Africa,2023-08-30,0
+1023,Davis Group,Wholesale,Kenya,2023-09-10,0
+1024,Miller-Johnson,Wholesale,Nigeria,2024-04-12,0
+1025,Garcia and Sons,Wholesale,Kenya,2023-08-24,0
+1026,Sandoval-Brown,Retail,South Africa,2022-07-28,0
+1027,"King, Vasquez and Montgomery",Wholesale,Nigeria,2023-10-12,0
+1028,"Johnson, Hughes and Campbell",Wholesale,Nigeria,2024-10-18,0
+1029,Bender LLC,Retail,South Africa,2024-10-17,0
+1030,Hughes PLC,Wholesale,Ghana,2023-07-14,0
+1031,Patterson PLC,Retail,Ghana,2022-12-28,0
+1032,Ramsey Inc,Retail,Nigeria,2025-09-29,0
+1033,"Douglas, Weber and Blankenship",Retail,Kenya,2024-12-04,0
+1034,"Sanchez, Mercer and George",Retail,Ghana,2024-05-30,0
+1035,Graham-Schneider,Retail,Kenya,2022-10-05,0
+1036,Patterson-Rivera,Retail,Ghana,2024-03-31,0
+1037,"Stanley, Morales and Martin",Retail,Ghana,2024-12-11,0
+1038,Rogers-Davis,Wholesale,Kenya,2024-05-08,1
+1039,"Hernandez, Murphy and Scott",Retail,South Africa,2025-07-27,0
+1040,Villegas-Nelson,Retail,Ghana,2024-01-04,0
+1041,Edwards PLC,Retail,Ghana,2024-06-14,0
+1042,Garcia and Sons,Wholesale,Kenya,2023-07-23,0
+1043,Wood Ltd,Retail,South Africa,2023-05-30,1
+1044,House Ltd,Retail,Ghana,2024-01-10,0
+1045,Bush Inc,Wholesale,Ghana,2025-05-11,0
+1046,Lopez-Henderson,Retail,South Africa,2024-02-17,0
+1047,Shepherd Ltd,Retail,Ghana,2022-12-31,0
+1048,Thomas-Howe,Retail,South Africa,2025-08-22,0
+1049,Weber Ltd,Wholesale,South Africa,2023-11-13,0
+1050,"Howard, Wells and Elliott",Retail,Kenya,2023-07-04,0
+1051,Hendrix Ltd,Wholesale,Nigeria,2025-02-23,0
+1052,"Miller, Hensley and King",Retail,South Africa,2024-05-23,0
+1053,"Brown, Yates and Reilly",Wholesale,Kenya,2025-03-07,1
+1054,Wilkerson Inc,Wholesale,Nigeria,2025-04-10,0
+1055,Warren-Phillips,Wholesale,Ghana,2022-08-27,0
+1056,Bell LLC,Retail,Nigeria,2024-12-09,0
+1057,"Shelton, Jones and Johnson",Wholesale,South Africa,2022-09-13,0
+1058,Morgan-Gibson,Retail,South Africa,2022-02-04,0
+1059,"Stuart, Black and Moore",Retail,South Africa,2022-02-25,0
+1060,"Livingston, Figueroa and Ryan",Retail,South Africa,2023-08-20,0
+1061,"Henderson, Casey and Blackburn",Wholesale,South Africa,2025-09-10,0
+1062,Evans-Patel,Wholesale,Kenya,2023-05-23,1
+1063,Rios-Kelly,Wholesale,South Africa,2024-12-09,0
+1064,Morales-Sullivan,Retail,Kenya,2024-05-04,0
+1065,"King, Padilla and Nguyen",Retail,Ghana,2022-12-20,1
+1066,Martinez-Evans,Wholesale,South Africa,2023-09-04,0
+1067,"Carpenter, Tate and Lucero",Retail,South Africa,2024-08-07,0
+1068,Wilson-Rollins,Retail,Nigeria,2022-05-06,0
+1069,Russell Ltd,Retail,Ghana,2022-09-21,0
+1070,Nelson PLC,Retail,South Africa,2025-09-05,1
+1071,"Smith, Brown and Allen",Retail,South Africa,2024-07-08,1
+1072,Moran PLC,Retail,Ghana,2024-08-25,0
+1073,Rios-Patel,Retail,Kenya,2023-05-11,0
+1074,Juarez PLC,Retail,South Africa,2022-07-11,0
+1075,"Estrada, Owen and Goodwin",Wholesale,Nigeria,2022-11-03,0
+1076,Turner and Sons,Retail,South Africa,2025-01-10,0
+1077,Lee and Sons,Retail,Nigeria,2024-09-07,0
+1078,Stafford-Gonzalez,Retail,Nigeria,2022-09-04,1
+1079,"Campbell, Gaines and Fleming",Retail,South Africa,2025-10-19,1
+1080,Higgins-Munoz,Wholesale,South Africa,2024-05-13,0
+1081,"Henderson, Hodges and Lee",Wholesale,Nigeria,2022-03-13,0
+1082,"Charles, Brown and Meyer",Retail,Ghana,2025-07-09,0
+1083,Watts LLC,Retail,Ghana,2022-09-08,0
+1084,Ward-Hernandez,Wholesale,South Africa,2023-04-27,0
+1085,Riley-Cross,Wholesale,Kenya,2025-09-27,0
+1086,"Williams, Kennedy and Allen",Retail,Ghana,2025-09-05,0
+1087,"Thompson, Peterson and Joyce",Retail,South Africa,2024-06-04,0
+1088,"Murray, Day and Adams",Retail,Ghana,2022-03-05,0
+1089,Ayers Inc,Wholesale,Kenya,2023-10-21,1
+1090,Harrison Group,Retail,South Africa,2022-04-25,0
+1091,Perez-Garcia,Wholesale,Kenya,2022-05-29,0
+1092,Hall-Byrd,Retail,South Africa,2025-04-07,0
+1093,Garcia Ltd,Retail,Kenya,2024-04-21,0
+1094,Olsen LLC,Retail,Ghana,2023-07-31,1
+1095,Stewart and Sons,Retail,Ghana,2025-09-01,0
+1096,Francis Group,Retail,Kenya,2025-01-20,0
+1097,"Jones, White and Sherman",Retail,Kenya,2025-02-14,0
+1098,Ray PLC,Retail,Kenya,2025-05-05,0
+1099,Garcia Ltd,Wholesale,South Africa,2025-09-01,0
+1100,Collins-Martin,Retail,Ghana,2022-12-31,0
+1101,Aguilar-Thomas,Retail,South Africa,2023-06-14,0
+1102,"Fox, Cooper and Miller",Wholesale,Ghana,2022-05-24,0
+1103,Wilson-Bradley,Wholesale,Nigeria,2025-01-30,0
+1104,Wheeler-Arias,Wholesale,South Africa,2023-07-25,0
+1105,Cobb and Sons,Wholesale,Ghana,2023-09-18,0
+1106,Garrett Ltd,Retail,Ghana,2024-06-06,0
+1107,Bradley-Brown,Retail,South Africa,2024-01-20,1
+1108,Chapman-Jones,Wholesale,South Africa,2024-05-12,1
+1109,Payne-Lee,Retail,Ghana,2023-07-22,0
+1110,Davidson-Lewis,Retail,South Africa,2023-09-27,0
+1111,Anderson and Sons,Wholesale,Kenya,2025-06-17,0
+1112,Burgess Inc,Retail,South Africa,2025-01-08,0
+1113,"Alvarez, Johns and Lopez",Retail,South Africa,2023-09-22,0
+1114,Schroeder-Sanchez,Retail,South Africa,2022-09-15,0
+1115,Weaver PLC,Retail,Ghana,2022-09-22,0
+1116,"George, Kelly and Grant",Retail,Kenya,2022-01-12,0
+1117,"Macias, Brown and Scott",Retail,Nigeria,2023-04-16,1
+1118,"Porter, Patterson and Crawford",Wholesale,Nigeria,2023-06-17,0
+1119,Ross-Walker,Retail,Kenya,2022-05-09,0
+1120,"Jones, Young and Morgan",Retail,Kenya,2023-11-28,0
+1121,"Russell, Cisneros and Davidson",Wholesale,Kenya,2024-09-07,0
+1122,"Kennedy, Sanchez and Green",Wholesale,Ghana,2024-02-08,1
+1123,Bailey LLC,Wholesale,Nigeria,2023-05-19,0
+1124,Gonzalez-Ortiz,Wholesale,Kenya,2025-09-04,0
+1125,Gomez-Wood,Retail,Ghana,2023-06-20,0
+1126,Butler-Benjamin,Retail,Nigeria,2024-07-25,0
+1127,Rodriguez Ltd,Retail,South Africa,2023-05-16,0
+1128,Snyder LLC,Retail,Ghana,2024-11-18,0
+1129,"Bennett, King and Stevens",Retail,Nigeria,2022-06-11,0
+1130,"Carey, Chen and Williams",Retail,Ghana,2023-02-02,0
+1131,"Wright, Hill and Stevenson",Wholesale,Nigeria,2022-06-30,0
+1132,"Soto, Clark and Andrade",Retail,Nigeria,2024-06-14,0
+1133,Olson LLC,Retail,South Africa,2024-01-30,0
+1134,Hawkins-Shields,Retail,Ghana,2023-08-29,0
+1135,Guzman LLC,Retail,Kenya,2025-09-06,0
+1136,Davis Group,Retail,South Africa,2023-07-23,0
+1137,Murphy-Harrell,Wholesale,South Africa,2025-04-21,0
+1138,Newton-Brooks,Retail,Nigeria,2025-04-09,0
+1139,Peters-Martin,Retail,Kenya,2023-03-23,0
+1140,"Smith, Martinez and Nelson",Retail,Ghana,2023-02-21,0
+1141,Clark PLC,Wholesale,Kenya,2022-11-20,0
+1142,"Hoffman, Johnson and Pope",Retail,Kenya,2023-11-24,0
+1143,Hays LLC,Retail,Kenya,2025-01-02,0
+1144,Wells-Delgado,Retail,Kenya,2022-08-03,0
+1145,Anderson Inc,Retail,Kenya,2025-10-26,0
+1146,"Griffin, Harris and Mccullough",Wholesale,Nigeria,2024-06-11,0
+1147,Bailey-Oliver,Wholesale,Nigeria,2024-04-08,0
+1148,Wright PLC,Retail,South Africa,2023-04-25,0
+1149,Greene Ltd,Wholesale,Nigeria,2024-11-24,0
+1150,"Coleman, Quinn and Floyd",Wholesale,South Africa,2023-06-01,0
+1151,Gonzalez Inc,Wholesale,South Africa,2024-08-24,0
+1152,Best-Jordan,Wholesale,Ghana,2023-05-02,0
+1153,Bryant-Hammond,Retail,Kenya,2023-05-29,0
+1154,Walker Ltd,Retail,Nigeria,2022-01-13,0
+1155,"Reyes, Powell and Bell",Retail,Ghana,2024-07-13,0
+1156,Stanley Inc,Wholesale,Nigeria,2023-06-04,0
+1157,Williams Ltd,Retail,South Africa,2023-10-29,0
+1158,"Riddle, Myers and Strong",Wholesale,Nigeria,2025-10-13,1
+1159,Meyer-Bishop,Wholesale,Kenya,2023-12-05,1
+1160,Strong-Lewis,Retail,South Africa,2024-07-12,0
+1161,"Mitchell, Prince and Ramos",Wholesale,South Africa,2023-10-15,0
+1162,"Lynch, Bradshaw and Martinez",Retail,Ghana,2024-01-30,0
+1163,Taylor-Rojas,Retail,Kenya,2022-01-20,0
+1164,"Walker, Lynch and Holland",Wholesale,South Africa,2025-04-15,0
+1165,Kennedy-Watson,Retail,Kenya,2025-01-03,0
+1166,Rodriguez-Watson,Wholesale,Nigeria,2022-06-26,0
+1167,Rodriguez Inc,Wholesale,Kenya,2025-10-27,0
+1168,Lee-Prince,Retail,South Africa,2023-09-20,0
+1169,"Carr, Travis and Brown",Retail,Ghana,2023-10-20,0
+1170,Riley-Holmes,Retail,South Africa,2024-05-20,0
+1171,"Schwartz, Lowe and Lucero",Retail,Kenya,2022-09-06,1
+1172,Ramsey Group,Wholesale,Kenya,2022-06-09,0
+1173,Torres-Nelson,Retail,South Africa,2022-05-10,0
+1174,"Cox, Newman and Green",Retail,Kenya,2024-05-26,0
+1175,Williams-Ballard,Retail,Nigeria,2022-04-25,1
+1176,Price Group,Retail,South Africa,2023-09-01,0
+1177,Nelson-Herrera,Wholesale,Ghana,2025-05-07,0
+1178,Chen-Mitchell,Retail,South Africa,2025-05-06,0
+1179,Wilkinson-Baker,Wholesale,Nigeria,2025-09-05,0
+1180,Jenkins Inc,Retail,Nigeria,2025-01-27,0
+1181,Castro-Ayers,Wholesale,Nigeria,2023-02-14,0
+1182,Smith Inc,Retail,Nigeria,2022-04-10,0
+1183,"Love, Smith and Clark",Retail,Nigeria,2024-06-26,1
+1184,Jones-Lopez,Wholesale,Ghana,2024-01-03,0
+1185,Freeman LLC,Retail,Kenya,2022-05-16,0
+1186,Berg-Higgins,Wholesale,Nigeria,2022-03-22,0
+1187,Zamora-Gonzalez,Retail,Nigeria,2024-12-21,0
+1188,Norris-Jackson,Retail,South Africa,2024-05-14,1
+1189,Brooks-Manning,Retail,Ghana,2024-06-01,0
+1190,Thompson Inc,Wholesale,Ghana,2023-09-09,0
+1191,Williamson-Freeman,Retail,Kenya,2024-08-22,0
+1192,"James, Gonzalez and Morris",Retail,Ghana,2022-11-21,0
+1193,Sawyer-Hamilton,Retail,South Africa,2022-08-05,0
+1194,Mckee-Rodriguez,Retail,South Africa,2024-02-24,0
+1195,Bradley Group,Retail,Kenya,2023-09-04,0
+1196,"Tran, Graham and Hudson",Wholesale,South Africa,2025-03-17,0
+1197,Jones PLC,Wholesale,Nigeria,2025-03-02,0
+1198,Pacheco-Klein,Wholesale,Nigeria,2025-04-09,0
+1199,Long-Lambert,Wholesale,South Africa,2025-02-28,1
+1200,"Reyes, Romero and Boyd",Retail,Kenya,2024-06-28,0
+1201,Thomas and Sons,Wholesale,Ghana,2025-08-07,0
+1202,"Cook, Snyder and Martinez",Retail,Kenya,2022-03-16,0
+1203,Watkins and Sons,Retail,Ghana,2024-03-06,0
+1204,Patterson-Mitchell,Retail,South Africa,2023-11-08,0
+1205,Murphy-Paul,Retail,South Africa,2022-11-07,1
+1206,"Martin, Cruz and Pearson",Wholesale,Nigeria,2025-05-24,0
+1207,"Dunn, Wu and Andrews",Retail,Ghana,2022-12-14,1
+1208,Moss-Morgan,Retail,Kenya,2021-12-20,0
+1209,Braun-Hill,Retail,South Africa,2025-06-28,0
+1210,"Sanders, Hardin and Kelly",Wholesale,Kenya,2023-09-01,1
+1211,Sexton Group,Retail,Nigeria,2022-10-17,0
+1212,Johnson Group,Retail,Ghana,2025-03-16,1
+1213,"Gutierrez, Pitts and Williams",Retail,Ghana,2024-06-12,0
+1214,Hess PLC,Wholesale,South Africa,2025-03-14,1
+1215,Mccormick-Huff,Retail,Ghana,2024-11-11,0
+1216,"Smith, Ponce and Alexander",Retail,South Africa,2024-02-02,0
+1217,Conway Inc,Retail,Nigeria,2022-05-15,0
+1218,Roberson-Alvarado,Retail,Ghana,2024-03-26,0
+1219,Flores-Mcdowell,Retail,South Africa,2023-07-29,0
+1220,Silva Inc,Retail,Kenya,2022-12-25,0
+1221,Navarro Ltd,Wholesale,South Africa,2022-09-05,0
+1222,Williams-Morris,Retail,Ghana,2023-01-04,0
+1223,Webb-Beck,Retail,Nigeria,2023-02-02,0
+1224,Hill-Cole,Wholesale,Ghana,2023-12-30,0
+1225,"Bean, Smith and Levy",Retail,Ghana,2022-05-25,0
+1226,Garrett-Leblanc,Retail,South Africa,2023-09-21,0
+1227,"Hughes, Harris and Byrd",Retail,Kenya,2025-03-20,0
+1228,"Mann, Ward and Mason",Retail,Ghana,2025-02-25,0
+1229,"Pena, Acosta and Fisher",Wholesale,Kenya,2023-01-29,0
+1230,"Mendoza, Clark and Olson",Retail,South Africa,2022-07-24,1
+1231,Green-Mueller,Wholesale,Kenya,2025-08-17,0
+1232,Graves-Howard,Retail,South Africa,2024-05-07,0
+1233,"Gregory, Mahoney and Velazquez",Retail,Nigeria,2024-12-11,0
+1234,"Warren, Lang and Hodge",Retail,Kenya,2024-07-22,0
+1235,"Pope, Beltran and Allen",Retail,Kenya,2023-02-23,0
+1236,Estrada LLC,Retail,Nigeria,2024-09-12,0
+1237,Nelson LLC,Wholesale,Kenya,2023-06-01,0
+1238,Hansen Inc,Retail,Nigeria,2022-05-07,0
+1239,Evans LLC,Wholesale,Ghana,2022-07-03,0
+1240,Morrison-Dominguez,Retail,South Africa,2022-04-10,0
+1241,Moore LLC,Wholesale,Nigeria,2025-03-26,1
+1242,"Harvey, Mitchell and Pena",Wholesale,Kenya,2025-04-24,0
+1243,Walker Inc,Wholesale,Nigeria,2024-06-21,0
+1244,"Smith, Gardner and Andersen",Wholesale,Kenya,2025-07-31,1
+1245,"Powers, James and Burns",Wholesale,Ghana,2022-03-13,0
+1246,Stone-Phelps,Retail,Nigeria,2025-01-26,0
+1247,Bennett-Graves,Retail,Ghana,2025-04-24,0
+1248,"Jennings, Newman and Gomez",Retail,South Africa,2022-05-14,1
+1249,Jones-Rivera,Wholesale,Kenya,2022-01-01,1
+1250,"Vasquez, Hanna and Simpson",Retail,Kenya,2024-06-13,0
+1251,"Smith, Benjamin and Jackson",Wholesale,Ghana,2024-05-28,0
+1252,"Obrien, Hudson and Lee",Retail,South Africa,2023-03-28,0
+1253,Melendez LLC,Retail,Nigeria,2022-08-05,0
+1254,Le-Becker,Retail,Nigeria,2022-04-05,0
+1255,"Steele, Bullock and Stevens",Retail,Kenya,2025-03-31,1
+1256,Ramsey-Moore,Retail,Ghana,2022-10-13,0
+1257,Nunez Inc,Retail,Ghana,2024-02-18,0
+1258,Mitchell-Castaneda,Retail,Nigeria,2024-12-01,0
+1259,Jones-Carpenter,Retail,South Africa,2025-04-01,0
+1260,"Foster, Khan and Bernard",Retail,South Africa,2022-08-10,0
+1261,George-Reeves,Retail,Nigeria,2022-02-03,0
+1262,"Alvarez, Martinez and Hahn",Wholesale,Nigeria,2023-11-17,1
+1263,Morrow LLC,Retail,Ghana,2025-04-10,1
+1264,Brown-Mclaughlin,Retail,South Africa,2023-03-04,0
+1265,Allen-Davis,Retail,Nigeria,2022-08-26,1
+1266,"Schaefer, Nelson and Harris",Retail,Nigeria,2024-10-22,0
+1267,"Perry, Francis and Rowe",Retail,Kenya,2022-05-12,0
+1268,"Nelson, Armstrong and Salazar",Retail,Nigeria,2023-09-15,0
+1269,Johnson-Medina,Retail,Nigeria,2024-07-08,0
+1270,Bowers-Johnson,Retail,South Africa,2022-06-27,1
+1271,Huff Ltd,Retail,Ghana,2023-06-11,0
+1272,Bates-Robertson,Wholesale,South Africa,2023-04-08,0
+1273,Green-Johnson,Wholesale,Ghana,2024-04-18,0
+1274,Chaney Ltd,Retail,Kenya,2022-11-02,0
+1275,Matthews-Cole,Retail,Nigeria,2022-08-18,0
+1276,Cervantes Inc,Retail,Kenya,2024-11-20,0
+1277,Gonzalez Group,Retail,Ghana,2022-01-23,0
+1278,"Garcia, Dixon and Mckay",Wholesale,South Africa,2023-01-08,0
+1279,"Barton, Flores and Brown",Retail,South Africa,2023-03-11,0
+1280,Kennedy Group,Retail,Kenya,2022-04-08,0
+1281,"Cox, White and Peterson",Retail,Ghana,2023-03-07,0
+1282,"Valdez, Williams and Galvan",Wholesale,Kenya,2022-06-09,0
+1283,"Johnson, Skinner and Stout",Retail,Kenya,2024-10-12,0
+1284,"Levy, Massey and Dillon",Retail,Nigeria,2025-04-25,0
+1285,Reyes Ltd,Retail,Kenya,2024-12-05,0
+1286,Richmond-Martin,Retail,Nigeria,2023-12-11,1
+1287,"Palmer, Huber and Barry",Retail,Nigeria,2022-05-04,0
+1288,"Ramos, Anderson and Hooper",Retail,South Africa,2024-02-29,0
+1289,"Jones, Allen and Marsh",Retail,Nigeria,2022-07-22,1
+1290,"Taylor, Kane and Best",Retail,Nigeria,2024-09-08,0
+1291,Smith Inc,Retail,South Africa,2023-01-25,0
+1292,Campbell and Sons,Retail,Kenya,2025-05-16,0
+1293,Stewart-Smith,Retail,Ghana,2022-08-08,1
+1294,Terry-Nguyen,Retail,Ghana,2022-12-24,1
+1295,Hanson-Long,Wholesale,Ghana,2024-05-12,0
+1296,Douglas-Chambers,Retail,Kenya,2023-02-09,0
+1297,"Davis, Morris and Johns",Retail,Nigeria,2024-11-11,0
+1298,Martinez-Edwards,Retail,Ghana,2022-09-19,1
+1299,"Collins, Burke and Brown",Retail,Kenya,2025-04-27,1
+1300,"Nelson, Mitchell and Lopez",Wholesale,Nigeria,2023-03-24,0
+1301,Parker Inc,Retail,South Africa,2024-06-08,0
+1302,"Cooper, Moore and Keller",Wholesale,Ghana,2022-03-14,0
+1303,Jordan-Mckinney,Retail,Nigeria,2024-06-29,0
+1304,Marshall-Perkins,Retail,Ghana,2025-02-05,0
+1305,Francis and Sons,Wholesale,Ghana,2024-06-21,0
+1306,Davis-Perez,Wholesale,Ghana,2022-07-12,0
+1307,Villegas Group,Wholesale,Nigeria,2024-11-10,0
+1308,Miller Group,Wholesale,Kenya,2024-03-30,1
+1309,Davis-Lopez,Retail,Nigeria,2025-08-08,0
+1310,"George, Mueller and Short",Wholesale,Ghana,2022-01-27,0
+1311,Austin LLC,Retail,Nigeria,2024-06-08,0
+1312,Johnson-Sherman,Wholesale,South Africa,2022-04-06,1
+1313,"Smith, Holt and Compton",Retail,Kenya,2023-05-15,0
+1314,Murray PLC,Wholesale,Nigeria,2022-11-22,0
+1315,Hughes Inc,Retail,South Africa,2024-12-31,0
+1316,"Parker, Wilson and Morgan",Retail,Kenya,2023-02-02,0
+1317,Humphrey and Sons,Retail,South Africa,2025-07-21,0
+1318,"Johnson, Payne and Wood",Wholesale,Kenya,2023-03-26,0
+1319,Kim-Howard,Retail,Nigeria,2024-09-14,1
+1320,Cohen-Anthony,Retail,South Africa,2023-12-15,0
+1321,Perez and Sons,Retail,Ghana,2024-06-12,0
+1322,Farmer Ltd,Retail,South Africa,2024-08-16,0
+1323,"Ramos, Hunt and Wilkerson",Wholesale,Kenya,2024-11-14,0
+1324,"Dickerson, Garner and Cook",Retail,Nigeria,2022-08-05,0
+1325,Turner-Jackson,Wholesale,Kenya,2025-06-02,0
+1326,King Group,Retail,South Africa,2024-12-06,0
+1327,"Sullivan, Ewing and Allen",Retail,South Africa,2024-10-21,0
+1328,Hayes-Boyd,Wholesale,Ghana,2023-12-10,0
+1329,Ward Group,Retail,Nigeria,2023-06-22,0
+1330,Trujillo Inc,Retail,Nigeria,2023-03-05,0
+1331,"Winters, Lewis and Clark",Retail,South Africa,2025-06-18,1
+1332,"Campbell, Moore and Garcia",Wholesale,Nigeria,2025-09-21,0
+1333,James and Sons,Retail,Ghana,2024-02-18,0
+1334,George-Ramirez,Wholesale,Kenya,2022-09-09,0
+1335,"Thompson, Duffy and Weaver",Wholesale,Nigeria,2025-03-25,0
+1336,Scott LLC,Retail,South Africa,2022-11-25,0
+1337,Mann Inc,Retail,Kenya,2025-08-17,1
+1338,Collier Group,Retail,Kenya,2022-05-03,0
+1339,Rodriguez Ltd,Retail,Ghana,2023-12-26,0
+1340,"Stark, Miranda and Jones",Retail,South Africa,2025-11-12,0
+1341,"Flores, Hill and Lamb",Retail,Nigeria,2024-10-22,0
+1342,Miller PLC,Retail,South Africa,2022-01-08,0
+1343,Richard and Sons,Wholesale,Kenya,2023-02-17,0
+1344,Foster LLC,Wholesale,South Africa,2025-09-19,0
+1345,Oneal Ltd,Wholesale,Nigeria,2024-10-04,1
+1346,Bailey-Bond,Retail,Nigeria,2025-11-15,0
+1347,"Salazar, Hartman and Cook",Retail,Ghana,2023-09-27,0
+1348,"Dunn, Black and Rogers",Retail,Nigeria,2025-04-21,0
+1349,"Norris, Jones and Gutierrez",Wholesale,Nigeria,2022-04-06,0
+1350,"Garcia, Watson and Price",Retail,South Africa,2025-03-27,0
+1351,"Burns, Morris and Barton",Wholesale,South Africa,2022-01-03,0
+1352,Cooper-Simmons,Retail,Kenya,2022-02-23,1
+1353,Lawson-Joseph,Retail,Ghana,2022-11-01,1
+1354,Ross-Pierce,Wholesale,South Africa,2024-03-14,1
+1355,Brandt-York,Retail,Nigeria,2021-12-22,0
+1356,Noble LLC,Wholesale,Kenya,2024-12-03,0
+1357,Cooper-Griffin,Wholesale,South Africa,2023-08-20,0
+1358,Anderson-Walker,Retail,Ghana,2022-11-22,0
+1359,Walker-Edwards,Retail,Ghana,2023-12-08,0
+1360,Jackson-Friedman,Retail,Kenya,2022-08-30,0
+1361,Wright PLC,Wholesale,Kenya,2025-02-07,0
+1362,King PLC,Retail,Kenya,2023-05-17,0
+1363,Humphrey-Duncan,Retail,Kenya,2024-04-11,0
+1364,Ross Ltd,Retail,Kenya,2022-11-09,0
+1365,"Avery, Harvey and Ford",Wholesale,Nigeria,2025-03-02,0
+1366,Jensen Ltd,Retail,Nigeria,2025-10-31,0
+1367,Adams and Sons,Wholesale,South Africa,2023-09-01,0
+1368,Parker-Mclaughlin,Wholesale,Ghana,2022-11-24,0
+1369,Paul and Sons,Retail,Nigeria,2022-06-26,0
+1370,Thomas Inc,Retail,Nigeria,2025-01-19,0
+1371,Coleman-Lewis,Wholesale,Nigeria,2024-12-21,0
+1372,"Kelley, Atkins and Bennett",Retail,South Africa,2021-12-22,0
+1373,Allen-Wolf,Wholesale,Kenya,2023-04-19,0
+1374,Velasquez Ltd,Retail,South Africa,2024-03-24,0
+1375,Day Ltd,Retail,Ghana,2023-07-13,0
+1376,Dawson Group,Wholesale,Ghana,2024-10-25,0
+1377,Mclean-Martinez,Retail,Ghana,2023-10-04,1
+1378,"Martinez, Smith and Schwartz",Retail,Ghana,2025-10-08,0
+1379,"Holmes, Schmitt and Davidson",Retail,Nigeria,2023-09-26,0
+1380,Bowers Inc,Retail,Nigeria,2025-02-26,0
+1381,"Rodriguez, Martin and Green",Retail,South Africa,2023-12-29,0
+1382,"Reese, Thomas and Wood",Retail,Kenya,2025-07-18,0
+1383,Keller LLC,Wholesale,Ghana,2023-07-26,0
+1384,Edwards PLC,Retail,South Africa,2022-06-12,1
+1385,"Carson, Lee and Leonard",Retail,Nigeria,2022-07-28,0
+1386,Huffman-Simon,Retail,Nigeria,2024-12-01,0
+1387,Rose and Sons,Wholesale,Kenya,2023-11-21,0
+1388,"Simpson, Perez and Galloway",Retail,Kenya,2023-05-23,1
+1389,Hunter-Wagner,Wholesale,Kenya,2025-07-19,0
+1390,Reid PLC,Retail,South Africa,2025-04-16,0
+1391,"Nelson, Ortega and Johnson",Retail,Nigeria,2023-06-21,0
+1392,Davis and Sons,Retail,Nigeria,2024-11-03,0
+1393,"Vega, Cox and Diaz",Retail,Kenya,2023-04-09,0
+1394,Richmond-Nelson,Retail,Ghana,2022-03-17,0
+1395,Larson Inc,Retail,Kenya,2025-11-11,0
+1396,"Potter, Mcclure and Orr",Wholesale,South Africa,2024-07-12,0
+1397,Parks PLC,Retail,Kenya,2025-09-22,1
+1398,Griffith and Sons,Retail,Kenya,2023-07-06,0
+1399,"Allen, Leonard and Morris",Retail,South Africa,2023-09-25,1
+1400,"Hurley, Welch and Thomas",Wholesale,Kenya,2021-12-16,0
+1401,Hendricks-Smith,Retail,Nigeria,2023-06-04,0
+1402,"Anderson, Cole and Peterson",Retail,Ghana,2022-09-14,0
+1403,Ruiz-Marshall,Retail,Kenya,2024-06-21,0
+1404,Roberts Ltd,Wholesale,South Africa,2023-08-31,0
+1405,Lopez-Koch,Retail,Ghana,2022-04-24,0
+1406,"Rowe, Simpson and Hansen",Retail,South Africa,2022-05-20,0
+1407,"White, Terry and Hunter",Wholesale,Ghana,2022-04-18,0
+1408,"Rodriguez, Jennings and Mays",Wholesale,Ghana,2025-07-03,0
+1409,"Martinez, Brown and Moore",Retail,Kenya,2023-02-01,0
+1410,Davis Ltd,Wholesale,Nigeria,2022-04-17,0
+1411,"Michael, Casey and Edwards",Retail,Kenya,2023-10-09,0
+1412,Norris PLC,Retail,South Africa,2022-02-08,1
+1413,"Christensen, Hoffman and Ortiz",Retail,South Africa,2022-09-28,0
+1414,Baker-Hunt,Retail,Ghana,2025-05-30,0
+1415,"Castillo, Stone and Mckay",Retail,Ghana,2025-02-24,0
+1416,White-Norris,Wholesale,Nigeria,2024-09-04,0
+1417,"Escobar, Henderson and Hill",Retail,Kenya,2022-10-04,1
+1418,Johnson Ltd,Retail,South Africa,2024-07-09,0
+1419,Dixon-Blankenship,Retail,Ghana,2024-12-03,0
+1420,Johnson-Martin,Wholesale,Nigeria,2025-05-28,0
+1421,"Horton, Henry and Rose",Retail,South Africa,2025-01-10,0
+1422,"Kim, Edwards and Ross",Retail,Ghana,2022-01-27,1
+1423,Brown-Allen,Retail,South Africa,2022-01-08,0
+1424,"Gamble, Thompson and Robertson",Retail,Nigeria,2022-07-03,0
+1425,Pruitt-Riley,Wholesale,Nigeria,2023-03-10,0
+1426,Cole Inc,Wholesale,South Africa,2023-06-24,0
+1427,"Benson, Stewart and Harris",Retail,Kenya,2022-03-18,0
+1428,"Adams, Anderson and Arnold",Wholesale,South Africa,2024-07-05,0
+1429,Patrick Inc,Retail,Ghana,2024-08-03,0
+1430,Hinton Ltd,Wholesale,Kenya,2024-09-16,1
+1431,Smith LLC,Retail,Ghana,2023-02-14,0
+1432,"Roy, Reed and Park",Retail,South Africa,2024-05-18,0
+1433,Miller LLC,Retail,Kenya,2022-11-19,0
+1434,Smith PLC,Retail,Ghana,2025-10-23,1
+1435,Horton LLC,Retail,South Africa,2025-05-10,0
+1436,"Baker, Griffin and Lindsey",Retail,South Africa,2025-06-03,0
+1437,Parker PLC,Retail,Kenya,2024-01-18,0
+1438,Bradley Group,Wholesale,South Africa,2023-11-28,0
+1439,Hahn Group,Retail,Nigeria,2023-03-29,0
+1440,Jordan PLC,Retail,Ghana,2023-04-12,0
+1441,Nelson Inc,Wholesale,Ghana,2023-08-13,0
+1442,Jacobs-Davila,Retail,South Africa,2024-06-06,0
+1443,"Osborn, Smith and Rodriguez",Retail,South Africa,2025-08-14,0
+1444,"Jones, Moyer and Williamson",Retail,Nigeria,2022-06-14,1
+1445,Holland PLC,Wholesale,Kenya,2022-07-18,1
+1446,Beard-Reed,Retail,South Africa,2024-09-27,0
+1447,"Wilson, Mitchell and Mccall",Retail,South Africa,2023-12-31,0
+1448,Atkinson Group,Wholesale,South Africa,2025-09-18,0
+1449,Sellers Inc,Wholesale,South Africa,2025-01-28,0
+1450,Mann Inc,Retail,Ghana,2025-09-03,0
+1451,Diaz-Morrison,Retail,South Africa,2023-03-30,0
+1452,Wagner-Mcbride,Retail,Ghana,2025-01-30,0
+1453,Mcclain-Brady,Wholesale,South Africa,2021-12-25,0
+1454,"Lara, Johnson and Clayton",Retail,Kenya,2023-11-17,0
+1455,Murphy-Sullivan,Retail,Nigeria,2023-08-23,0
+1456,Tate-Williams,Wholesale,Kenya,2022-10-05,0
+1457,Norris Ltd,Retail,South Africa,2023-10-21,0
+1458,"Harrington, Greene and Zuniga",Retail,South Africa,2024-10-19,0
+1459,Bradley Ltd,Retail,South Africa,2024-11-03,0
+1460,Smith Group,Retail,Kenya,2022-06-30,0
+1461,"Morrow, Patterson and Harrison",Retail,South Africa,2022-01-12,0
+1462,"Bryant, Guerra and Li",Retail,Kenya,2024-06-08,1
+1463,Ramirez PLC,Retail,Ghana,2025-09-09,0
+1464,Jones-Hudson,Retail,Nigeria,2022-11-03,0
+1465,"Taylor, Robinson and Matthews",Wholesale,Nigeria,2024-05-29,0
+1466,"Anderson, Chang and Hayes",Retail,Kenya,2025-05-20,1
+1467,Russo Inc,Wholesale,Ghana,2022-10-31,1
+1468,Hall-Anderson,Retail,Kenya,2025-01-20,0
+1469,Martinez PLC,Wholesale,Ghana,2022-01-16,1
+1470,"Preston, Dalton and Wright",Wholesale,South Africa,2024-01-14,0
+1471,Williams Inc,Retail,Ghana,2025-08-28,0
+1472,"Baker, James and Nguyen",Wholesale,Ghana,2025-04-05,0
+1473,Francis-Elliott,Wholesale,Ghana,2022-10-12,0
+1474,"Caldwell, Sims and Wallace",Retail,Nigeria,2022-08-03,1
+1475,Garcia-Anderson,Retail,Ghana,2023-06-12,0
+1476,Mcclure Ltd,Retail,South Africa,2023-09-25,1
+1477,"Kelly, Jackson and Manning",Wholesale,South Africa,2022-08-28,0
+1478,"Freeman, Collier and Kennedy",Wholesale,South Africa,2025-05-31,0
+1479,"Gomez, Lynch and Long",Wholesale,Ghana,2022-07-24,0
+1480,Moore-Camacho,Retail,Kenya,2023-07-10,0
+1481,Lopez Ltd,Wholesale,Kenya,2024-04-27,0
+1482,Miller-Gonzalez,Retail,South Africa,2022-10-04,0
+1483,"Nguyen, Thomas and Curtis",Retail,Nigeria,2022-11-09,1
+1484,Benjamin Group,Retail,Kenya,2025-10-28,0
+1485,Smith Group,Retail,Ghana,2022-04-21,0
+1486,Middleton and Sons,Retail,Kenya,2021-12-18,0
+1487,"Brock, Mccarthy and Pacheco",Retail,South Africa,2022-01-12,0
+1488,Kim Inc,Retail,Nigeria,2025-01-27,1
+1489,"Hart, Turner and Sanchez",Retail,Kenya,2024-09-10,0
+1490,Cunningham PLC,Retail,Kenya,2025-02-09,0
+1491,"Maynard, Acosta and Cook",Retail,South Africa,2024-05-15,0
+1492,Petersen Inc,Retail,Nigeria,2025-01-04,0
+1493,Meza and Sons,Retail,Nigeria,2023-07-16,0
+1494,"Walker, Christensen and Peterson",Retail,South Africa,2025-01-11,0
+1495,Pierce Inc,Retail,Ghana,2023-01-21,0
+1496,Jones-Frazier,Retail,Kenya,2023-09-20,0
+1497,"Brown, Raymond and Mosley",Retail,Ghana,2023-06-26,0
+1498,"Thomas, French and Davis",Retail,Kenya,2024-06-15,0
+1499,"Solomon, Jimenez and White",Retail,Kenya,2022-06-03,0
+1500,Wright PLC,Wholesale,Ghana,2023-02-01,0
+1501,Kane and Sons,Retail,South Africa,2023-07-05,0
+1502,Hawkins-Ferguson,Retail,South Africa,2022-08-23,0
+1503,Smith Group,Retail,Kenya,2022-05-25,1
+1504,"Vaughn, Rogers and Le",Retail,South Africa,2023-02-02,0
+1505,Zuniga-Short,Retail,Kenya,2024-02-23,0
+1506,Fitzpatrick-Ho,Retail,South Africa,2025-03-06,1
+1507,Johnson Group,Retail,Kenya,2025-02-02,0
+1508,Moody-Phelps,Retail,South Africa,2022-02-28,0
+1509,"Ross, Moore and James",Retail,Nigeria,2024-08-09,0
+1510,Obrien PLC,Wholesale,Ghana,2023-03-06,0
+1511,"Miller, Lynch and Zimmerman",Wholesale,Nigeria,2023-05-23,0
+1512,Higgins Group,Wholesale,Ghana,2024-03-06,0
+1513,Adams-Barker,Wholesale,Ghana,2022-07-26,1
+1514,"Cooley, Mitchell and Walsh",Retail,Kenya,2023-08-19,0
+1515,Conley LLC,Retail,Ghana,2025-07-23,0
+1516,Phillips-Davis,Retail,Nigeria,2023-11-10,0
+1517,Lee Inc,Retail,Nigeria,2022-07-19,0
+1518,"Johnson, Collins and Beck",Wholesale,South Africa,2023-04-03,0
+1519,White-Santiago,Retail,Nigeria,2025-09-08,0
+1520,"Gonzalez, Stewart and Schroeder",Wholesale,South Africa,2025-06-26,0
+1521,Jackson Ltd,Retail,Ghana,2024-02-04,0
+1522,Smith Group,Wholesale,Nigeria,2023-02-01,1
+1523,Morrow LLC,Retail,Ghana,2022-07-09,1
+1524,Powell Group,Retail,Nigeria,2022-05-09,0
+1525,"Barker, Moore and Howard",Retail,Nigeria,2022-04-06,0
+1526,Bates-Carter,Retail,South Africa,2024-04-19,0
+1527,Wilson PLC,Retail,Ghana,2022-05-13,1
+1528,"Webb, Singleton and Thomas",Retail,Nigeria,2025-06-17,0
+1529,Moore LLC,Wholesale,Kenya,2022-11-20,0
+1530,Pratt-Lee,Retail,Ghana,2024-04-17,0
+1531,"Pena, Carey and Chavez",Retail,Ghana,2022-06-25,0
+1532,Schultz Group,Retail,Ghana,2023-10-17,0
+1533,Ortiz-Mcfarland,Wholesale,South Africa,2025-10-25,0
+1534,Davis-Moore,Retail,Kenya,2025-03-06,0
+1535,Brennan-Gomez,Retail,Ghana,2025-08-08,0
+1536,Brock-Ochoa,Retail,Nigeria,2022-10-30,0
+1537,"Lewis, Rivas and Carpenter",Retail,Nigeria,2025-10-10,0
+1538,"Tucker, Jones and Frazier",Retail,South Africa,2024-06-11,1
+1539,"West, Miller and Valdez",Retail,Nigeria,2025-04-27,0
+1540,"Scott, Cherry and Ruiz",Retail,Ghana,2025-08-17,1
+1541,Torres PLC,Wholesale,Nigeria,2022-04-24,0
+1542,Buchanan-Davis,Retail,Ghana,2025-09-19,0
+1543,Quinn LLC,Retail,Nigeria,2025-06-03,0
+1544,Mcbride-Warren,Retail,Kenya,2024-06-21,0
+1545,"Adkins, Cole and Carter",Wholesale,South Africa,2022-08-14,0
+1546,Miller PLC,Retail,South Africa,2022-04-03,0
+1547,"Cummings, Little and Foley",Wholesale,Kenya,2025-11-02,0
+1548,Stanley Ltd,Retail,Kenya,2022-04-21,0
+1549,"Gardner, Thomas and Malone",Retail,South Africa,2022-09-30,0
+1550,Collier-Cole,Retail,Kenya,2022-10-01,1
+1551,Wilson-Dodson,Wholesale,Ghana,2025-05-12,0
+1552,Reeves-Rich,Retail,Nigeria,2023-05-11,1
+1553,Fisher Inc,Wholesale,South Africa,2024-02-22,0
+1554,Miller Ltd,Wholesale,Kenya,2022-05-11,0
+1555,Palmer-Holland,Retail,Ghana,2023-02-16,0
+1556,Rosario and Sons,Retail,South Africa,2024-05-27,0
+1557,Rodriguez-Ware,Retail,Kenya,2022-06-29,0
+1558,Roberts-Burke,Retail,South Africa,2023-05-08,0
+1559,Morgan Ltd,Wholesale,Kenya,2025-09-15,0
+1560,Carlson-Peterson,Wholesale,South Africa,2023-02-27,0
+1561,Powell PLC,Retail,Ghana,2025-05-09,0
+1562,Ball PLC,Retail,Ghana,2022-04-20,0
+1563,Romero Ltd,Wholesale,Nigeria,2025-01-19,0
+1564,"Brewer, Lindsey and Hart",Retail,South Africa,2022-02-19,0
+1565,Wolfe-Phillips,Wholesale,Nigeria,2023-09-03,0
+1566,Grant-Robbins,Retail,South Africa,2025-01-26,0
+1567,"Morales, Russell and Alvarado",Retail,Kenya,2022-11-10,0
+1568,"Serrano, Jenkins and Nichols",Retail,Kenya,2024-06-01,0
+1569,"Nelson, Jones and Morrison",Retail,Nigeria,2025-04-16,0
+1570,Frazier-Roberts,Retail,South Africa,2023-10-09,0
+1571,Chapman LLC,Retail,Nigeria,2023-11-24,1
+1572,Johnson and Sons,Retail,Ghana,2025-10-06,0
+1573,Bailey-Simon,Wholesale,Nigeria,2025-08-22,0
+1574,Clark Inc,Wholesale,Nigeria,2022-09-29,0
+1575,Clay Inc,Retail,Kenya,2024-07-18,0
+1576,Martin-Hood,Retail,Nigeria,2022-01-01,0
+1577,Armstrong-Williams,Retail,South Africa,2023-02-23,0
+1578,"Dunn, Brown and Patel",Retail,Kenya,2022-04-05,0
+1579,Cox PLC,Retail,Nigeria,2022-05-29,0
+1580,"Meyers, Mason and Reyes",Retail,Ghana,2022-05-24,0
+1581,Jenkins Ltd,Retail,Nigeria,2023-11-27,0
+1582,Rollins-Jackson,Retail,Nigeria,2022-11-11,1
+1583,"Sawyer, Estrada and Harper",Retail,Nigeria,2024-07-22,0
+1584,"Jimenez, Harris and Myers",Retail,Kenya,2022-03-29,0
+1585,Thompson-Escobar,Wholesale,South Africa,2025-02-18,0
+1586,"Hill, Burton and Velez",Retail,Ghana,2021-12-19,0
+1587,Herrera LLC,Retail,Nigeria,2024-07-01,0
+1588,Fitzgerald Inc,Retail,South Africa,2023-11-09,0
+1589,Wilson-Tyler,Retail,South Africa,2024-09-26,0
+1590,Garcia-Underwood,Wholesale,Kenya,2022-04-16,0
+1591,Olsen-Wiggins,Retail,Ghana,2023-04-05,0
+1592,"Wilson, Park and Bryant",Wholesale,Kenya,2022-01-21,0
+1593,Perez-Santos,Retail,South Africa,2025-02-17,0
+1594,Lane Group,Retail,South Africa,2022-03-24,0
+1595,"Flowers, Burns and Davis",Wholesale,South Africa,2024-07-22,0
+1596,"Jennings, Burnett and Schneider",Retail,Kenya,2022-03-23,0
+1597,"Schmidt, Cunningham and Edwards",Retail,Ghana,2023-03-21,0
+1598,Howard-Zimmerman,Retail,Nigeria,2022-11-26,1
+1599,Johnson LLC,Retail,Kenya,2025-07-02,0
+1600,Morrison-Gomez,Wholesale,South Africa,2024-02-19,1
+1601,"Rice, Tyler and Chapman",Retail,Kenya,2023-10-11,0
+1602,"Alexander, Foley and Mcclain",Retail,South Africa,2022-01-15,0
+1603,Simpson-Drake,Retail,Nigeria,2023-03-06,0
+1604,Perez Ltd,Retail,Nigeria,2025-07-20,1
+1605,"Thomas, White and Adams",Retail,Ghana,2025-06-10,0
+1606,"Lowery, Schultz and Pearson",Retail,South Africa,2022-03-08,0
+1607,Wilson PLC,Retail,Ghana,2025-08-30,0
+1608,"Barnes, Harris and Olson",Wholesale,Ghana,2023-10-01,0
+1609,Stout Ltd,Retail,Nigeria,2022-04-12,0
+1610,Jackson-Robinson,Retail,Kenya,2024-08-27,1
+1611,"Holland, Ellis and Woods",Wholesale,Kenya,2025-10-27,1
+1612,"Mendez, Barnes and Taylor",Retail,Ghana,2025-06-16,0
+1613,Moreno PLC,Retail,Nigeria,2025-01-28,1
+1614,Burton PLC,Retail,South Africa,2024-10-17,0
+1615,Schneider PLC,Retail,Kenya,2023-12-04,0
+1616,Jones and Sons,Retail,Ghana,2023-03-10,0
+1617,Vazquez-Wright,Wholesale,Kenya,2025-02-19,0
+1618,Schmidt and Sons,Retail,Kenya,2025-10-30,1
+1619,Frazier-Andrews,Retail,South Africa,2023-03-06,0
+1620,Stewart-Gregory,Wholesale,Nigeria,2025-04-11,0
+1621,Erickson LLC,Retail,South Africa,2025-10-06,0
+1622,Serrano-Ortiz,Retail,Nigeria,2023-09-09,0
+1623,Brown-Jacobs,Retail,Kenya,2022-07-11,0
+1624,"King, Gonzalez and Sanders",Wholesale,Ghana,2025-07-31,1
+1625,Livingston Group,Retail,South Africa,2022-08-31,0
+1626,Smith and Sons,Retail,Nigeria,2023-05-19,0
+1627,Graham Group,Retail,Kenya,2023-11-16,0
+1628,Ingram Inc,Retail,Nigeria,2025-01-04,0
+1629,Nash Inc,Retail,Nigeria,2023-11-05,0
+1630,"Baxter, Lewis and Nichols",Retail,Nigeria,2023-03-19,0
+1631,Nguyen Inc,Wholesale,Kenya,2023-07-01,0
+1632,"Powell, Carson and Webb",Retail,Ghana,2024-06-06,0
+1633,Rodgers and Sons,Retail,Ghana,2023-05-26,0
+1634,Richards-Callahan,Wholesale,Ghana,2024-04-24,0
+1635,Mann Group,Wholesale,Nigeria,2024-05-22,0
+1636,Frazier-Barrett,Retail,Kenya,2023-04-17,0
+1637,"Johnson, Haney and Tyler",Retail,Nigeria,2025-10-19,0
+1638,"Padilla, Miller and Bradley",Retail,Ghana,2024-04-23,1
+1639,Herrera Group,Wholesale,Ghana,2024-11-29,0
+1640,Santana-Kirk,Wholesale,Kenya,2025-10-03,0
+1641,"Ortiz, Fry and Gonzalez",Retail,Nigeria,2025-03-31,0
+1642,Dunn LLC,Wholesale,South Africa,2024-01-30,0
+1643,Brown-Prince,Retail,South Africa,2022-07-07,0
+1644,"Moyer, Nguyen and Hernandez",Retail,Ghana,2025-05-26,1
+1645,Kelly-Mendez,Retail,Kenya,2024-02-17,0
+1646,"Hill, Woods and Miller",Wholesale,Nigeria,2024-04-08,0
+1647,"Gordon, Little and Boyd",Retail,Nigeria,2025-04-25,0
+1648,Smith-Brown,Wholesale,Ghana,2024-03-09,0
+1649,Wolf and Sons,Wholesale,Ghana,2024-02-28,0
+1650,Huang-Hart,Wholesale,Nigeria,2023-06-05,1
+1651,Chapman Group,Retail,Nigeria,2025-01-25,0
+1652,Rogers Inc,Retail,Ghana,2023-07-18,0
+1653,Burke LLC,Retail,Nigeria,2024-10-25,0
+1654,Vargas Inc,Retail,South Africa,2024-10-14,0
+1655,Parker Inc,Retail,Ghana,2024-01-16,0
+1656,"Walker, Walton and Todd",Wholesale,Nigeria,2025-01-10,0
+1657,"Smith, Murray and Fisher",Retail,Ghana,2022-09-08,0
+1658,Bennett LLC,Retail,Kenya,2023-10-30,0
+1659,Diaz-Mcintyre,Retail,Ghana,2024-07-13,0
+1660,Everett-Thompson,Retail,Ghana,2024-11-26,0
+1661,Fisher PLC,Retail,Kenya,2022-03-10,0
+1662,Jarvis PLC,Retail,South Africa,2024-08-31,0
+1663,Gray Group,Wholesale,Nigeria,2024-08-08,0
+1664,"Cross, Petersen and Cameron",Retail,Kenya,2025-08-05,0
+1665,Fernandez Inc,Wholesale,Ghana,2022-11-20,0
+1666,"Kim, Diaz and Thomas",Wholesale,Nigeria,2024-02-08,0
+1667,Montgomery LLC,Retail,Kenya,2023-09-02,0
+1668,Chavez-Porter,Wholesale,Nigeria,2023-05-03,1
+1669,Miller PLC,Retail,Nigeria,2025-04-02,0
+1670,Andrews-Hill,Wholesale,Kenya,2022-10-04,0
+1671,Hoffman PLC,Retail,Nigeria,2023-02-15,0
+1672,"Hansen, Jackson and Davidson",Wholesale,South Africa,2024-09-18,0
+1673,Armstrong-Johnson,Wholesale,Kenya,2024-04-26,0
+1674,Green-Richard,Wholesale,South Africa,2023-03-06,0
+1675,Martinez-Rivera,Wholesale,Ghana,2025-03-25,0
+1676,"Cochran, Yoder and Sanchez",Retail,Nigeria,2024-03-17,0
+1677,"Clayton, Cruz and Hoffman",Retail,Ghana,2022-08-03,0
+1678,"Davis, Clark and Hernandez",Retail,Ghana,2023-05-29,0
+1679,Myers-Martinez,Retail,Nigeria,2022-05-28,0
+1680,Mcneil and Sons,Retail,Kenya,2023-11-05,0
+1681,"Robinson, Garcia and Young",Retail,Nigeria,2022-08-23,0
+1682,"Bryant, Walker and Adams",Wholesale,Ghana,2022-02-01,0
+1683,Sanders-Webster,Retail,Ghana,2023-11-04,0
+1684,Ortiz LLC,Wholesale,Kenya,2024-05-16,1
+1685,Henderson-Waters,Retail,Nigeria,2023-07-31,0
+1686,Johnson LLC,Wholesale,Ghana,2024-05-02,0
+1687,Ramirez LLC,Wholesale,South Africa,2022-05-03,0
+1688,Wolf Group,Retail,Ghana,2023-05-15,0
+1689,Garrett-Lopez,Retail,Ghana,2024-09-27,0
+1690,Christian Group,Wholesale,Kenya,2025-04-30,0
+1691,"Swanson, Aguilar and Campbell",Retail,South Africa,2022-11-12,0
+1692,Livingston-Rodriguez,Retail,Ghana,2022-12-26,0
+1693,"Noble, Kramer and Pham",Retail,Ghana,2023-09-28,0
+1694,Collins-Hill,Retail,South Africa,2024-02-06,1
+1695,"Carey, Castro and Chambers",Retail,Nigeria,2025-11-08,0
+1696,Higgins-Figueroa,Retail,Nigeria,2024-01-23,0
+1697,"Koch, Fisher and Roy",Retail,Ghana,2024-12-09,0
+1698,Pierce and Sons,Retail,Ghana,2022-12-19,0
+1699,"Brooks, Shelton and Rodriguez",Wholesale,Nigeria,2023-12-08,0
+1700,Thomas Group,Retail,Kenya,2025-02-23,0
+1701,Mitchell-Rios,Wholesale,South Africa,2025-10-27,0
+1702,"Martin, Pena and Perez",Retail,South Africa,2024-03-16,0
+1703,"Fisher, Russell and Hart",Retail,Kenya,2025-01-11,1
+1704,Shah Ltd,Retail,Kenya,2024-10-29,0
+1705,Howell-Hardy,Retail,Kenya,2023-09-19,0
+1706,Martinez-Mendoza,Retail,Kenya,2025-01-16,1
+1707,King-Ramirez,Retail,Kenya,2023-05-21,0
+1708,"Callahan, Le and Hanson",Retail,Kenya,2023-08-31,0
+1709,"Mclaughlin, Brown and Berry",Retail,South Africa,2024-05-31,0
+1710,Lindsey-Daniel,Retail,Kenya,2022-03-27,0
+1711,"Cummings, Hendricks and Zimmerman",Retail,Nigeria,2024-01-30,0
+1712,Powell Inc,Retail,Kenya,2024-10-09,0
+1713,Powers-Fisher,Wholesale,Kenya,2025-07-22,0
+1714,Rivera-Travis,Retail,South Africa,2025-05-15,0
+1715,Contreras-Donovan,Retail,South Africa,2022-08-29,0
+1716,Mason and Sons,Wholesale,Kenya,2023-02-23,0
+1717,Ramirez Group,Retail,South Africa,2022-07-12,0
+1718,"Lee, Wilson and Davis",Retail,Ghana,2025-07-19,0
+1719,Ward-Hernandez,Wholesale,South Africa,2023-09-21,0
+1720,Miller Ltd,Retail,South Africa,2024-09-12,0
+1721,Ramirez-Johnson,Retail,South Africa,2024-04-22,0
+1722,Stewart-Barnes,Retail,South Africa,2023-05-26,0
+1723,Hill LLC,Retail,Nigeria,2025-02-27,0
+1724,Wilkerson-Burgess,Retail,Nigeria,2024-06-12,0
+1725,"Gilbert, Petersen and Wagner",Retail,Nigeria,2023-05-15,0
+1726,"Wright, Riley and Moore",Retail,Kenya,2024-04-21,0
+1727,Jones Group,Retail,Kenya,2023-05-24,0
+1728,Pugh-Carter,Wholesale,Ghana,2022-09-19,1
+1729,Zuniga-Sosa,Wholesale,Nigeria,2024-04-18,0
+1730,Haynes LLC,Retail,Kenya,2023-11-09,0
+1731,Flores-Johnson,Retail,South Africa,2025-01-09,0
+1732,Chandler Ltd,Retail,South Africa,2023-10-22,1
+1733,Blanchard Group,Retail,Nigeria,2025-10-23,0
+1734,"Barry, Jones and Hill",Retail,Ghana,2022-05-24,0
+1735,"Klein, Lopez and Peterson",Retail,Ghana,2025-03-02,0
+1736,"Porter, Thornton and Fields",Wholesale,South Africa,2025-03-27,0
+1737,"Hernandez, Grimes and Brown",Retail,Ghana,2023-05-04,0
+1738,"Washington, Duncan and Burns",Retail,Nigeria,2023-09-24,0
+1739,"Brown, Nunez and Huynh",Retail,South Africa,2025-07-04,1
+1740,"Hinton, Davis and Cardenas",Retail,Kenya,2025-01-23,1
+1741,Romero-Jackson,Wholesale,Kenya,2022-04-13,1
+1742,Murphy-Fletcher,Wholesale,Ghana,2024-10-26,0
+1743,"Lee, Price and Mclaughlin",Wholesale,South Africa,2022-08-19,0
+1744,Adkins PLC,Retail,South Africa,2023-06-29,0
+1745,Torres Group,Retail,Kenya,2022-06-01,0
+1746,Castro-Reed,Retail,South Africa,2022-06-25,0
+1747,Hansen PLC,Retail,South Africa,2025-05-10,0
+1748,Ortiz Inc,Retail,South Africa,2022-05-08,0
+1749,Gallegos-Jensen,Wholesale,Ghana,2023-11-25,0
+1750,Crawford Group,Retail,South Africa,2024-04-22,0
+1751,"Rivera, Lewis and Burke",Retail,Nigeria,2023-07-26,0
+1752,"Alexander, Bean and Carter",Retail,Ghana,2023-09-08,0
+1753,"Ramirez, Dean and Lee",Retail,South Africa,2023-09-25,0
+1754,"Wright, Ruiz and Nichols",Retail,South Africa,2022-02-27,0
+1755,Lewis-Salas,Wholesale,Nigeria,2024-05-15,0
+1756,Webb LLC,Wholesale,Ghana,2022-07-09,0
+1757,"Hart, Perez and Lynch",Wholesale,Kenya,2024-11-02,0
+1758,"Cline, Gray and Santos",Retail,Kenya,2022-05-31,0
+1759,"James, Harrington and Howard",Retail,Ghana,2024-12-29,0
+1760,Rosales PLC,Retail,South Africa,2022-11-14,0
+1761,Sanford-Mathews,Retail,South Africa,2025-08-16,0
+1762,Sanders Ltd,Wholesale,Kenya,2024-01-23,1
+1763,Liu-Brown,Retail,Kenya,2023-12-01,0
+1764,Gray Ltd,Retail,Kenya,2023-01-15,1
+1765,"Vargas, Williams and Watson",Retail,Nigeria,2023-11-09,0
+1766,"Williams, Walter and Davis",Retail,Kenya,2025-01-02,0
+1767,Williams-Moore,Wholesale,Nigeria,2024-12-01,1
+1768,Shaw-Sullivan,Retail,Ghana,2024-09-08,0
+1769,Navarro PLC,Retail,South Africa,2022-04-15,0
+1770,Perez Inc,Retail,Kenya,2025-02-25,0
+1771,White and Sons,Retail,South Africa,2024-06-01,0
+1772,Johnson LLC,Wholesale,South Africa,2024-12-26,1
+1773,Brown-Alexander,Wholesale,Kenya,2021-12-17,0
+1774,"Martin, Rogers and Kelley",Wholesale,Kenya,2025-09-29,0
+1775,Aguirre-Serrano,Wholesale,Ghana,2025-01-15,0
+1776,Hernandez LLC,Retail,Nigeria,2023-03-09,0
+1777,"Daniels, Thompson and Gonzalez",Retail,Nigeria,2024-05-01,0
+1778,"Mercado, Walker and Turner",Retail,South Africa,2024-04-30,0
+1779,Perez LLC,Retail,Kenya,2025-05-20,0
+1780,Anderson PLC,Wholesale,Ghana,2025-02-20,0
+1781,Schmidt-Griffith,Retail,Ghana,2023-05-26,0
+1782,"Anderson, Smith and Watson",Wholesale,Ghana,2025-08-04,0
+1783,Chavez-Frost,Retail,Ghana,2024-03-04,0
+1784,Mercer and Sons,Retail,Ghana,2022-11-17,0
+1785,Stone Group,Retail,Nigeria,2025-05-20,0
+1786,"Sims, Rogers and Stevens",Wholesale,Nigeria,2022-01-06,0
+1787,Knight LLC,Retail,Nigeria,2024-11-10,1
+1788,Compton Inc,Retail,Kenya,2024-02-16,0
+1789,"Krueger, Rodriguez and Dickerson",Retail,South Africa,2024-09-18,1
+1790,Short-Gordon,Retail,Ghana,2022-04-14,0
+1791,Braun Inc,Retail,Kenya,2025-03-15,0
+1792,Parker-Ross,Wholesale,Ghana,2025-08-03,0
+1793,"Williams, Patterson and Jones",Retail,Nigeria,2022-10-24,1
+1794,"Maldonado, Kramer and Richards",Retail,Kenya,2022-11-16,0
+1795,"Wolf, Williams and Ryan",Retail,Nigeria,2025-05-16,1
+1796,"Ochoa, Hall and Jones",Retail,Ghana,2024-07-09,1
+1797,Carter Inc,Wholesale,Ghana,2023-03-22,0
+1798,"Melton, Barnes and Spencer",Retail,South Africa,2023-03-29,0
+1799,Allen Ltd,Retail,Ghana,2022-04-28,0
+1800,Brown PLC,Retail,Nigeria,2025-06-05,0
+1801,Bolton Group,Wholesale,Ghana,2025-07-24,0
+1802,Cannon-Pena,Wholesale,South Africa,2022-07-11,0
+1803,"Chavez, Chen and Jimenez",Retail,South Africa,2024-09-24,0
+1804,Scott-Shepard,Retail,Nigeria,2023-01-31,0
+1805,Stone LLC,Retail,Kenya,2023-02-22,0
+1806,Herrera PLC,Wholesale,Ghana,2024-04-19,0
+1807,Alvarado-Webb,Retail,South Africa,2025-08-19,0
+1808,Price-Hall,Retail,Ghana,2025-02-01,0
+1809,"Parker, Boyer and Kirby",Retail,Ghana,2024-02-04,0
+1810,Gould-Salas,Retail,Kenya,2025-03-16,0
+1811,Mosley-Garrett,Retail,South Africa,2022-06-15,0
+1812,"Wilkerson, Allen and Shaw",Wholesale,Ghana,2024-12-30,0
+1813,Ramsey-Fowler,Retail,South Africa,2022-09-10,0
+1814,Gonzalez Group,Retail,Nigeria,2023-02-25,0
+1815,"Dalton, Rhodes and Spears",Retail,Nigeria,2023-06-23,0
+1816,"Gonzalez, Weeks and King",Wholesale,Ghana,2022-03-28,1
+1817,Miller-Brandt,Retail,South Africa,2023-11-01,0
+1818,"Harris, Green and Pitts",Wholesale,Ghana,2025-05-14,0
+1819,Gutierrez Inc,Retail,South Africa,2024-05-27,0
+1820,Morris-Mcgee,Retail,South Africa,2025-09-10,0
+1821,Duncan Inc,Retail,Kenya,2025-07-22,0
+1822,"Smith, Burch and Russo",Retail,Kenya,2024-11-24,0
+1823,Rich PLC,Retail,Kenya,2024-05-19,0
+1824,Santos-Norris,Wholesale,Ghana,2025-01-12,0
+1825,"Odonnell, Andrews and Price",Retail,Kenya,2024-01-14,0
+1826,Reid-Bailey,Retail,Kenya,2022-05-10,0
+1827,Humphrey-Mckee,Retail,Nigeria,2024-04-15,1
+1828,"Chan, Johnson and Anderson",Wholesale,South Africa,2024-01-23,0
+1829,"Logan, Burns and Snyder",Wholesale,South Africa,2025-05-28,0
+1830,"Aguirre, Medina and Vasquez",Retail,Kenya,2022-09-30,0
+1831,Marquez-Smith,Wholesale,South Africa,2024-11-05,0
+1832,Williams-Mercer,Retail,Nigeria,2023-08-06,0
+1833,Patton PLC,Retail,Nigeria,2025-03-20,0
+1834,"Walker, King and Davies",Wholesale,Kenya,2023-01-15,0
+1835,Williamson-Garner,Wholesale,Nigeria,2025-01-03,0
+1836,Beasley PLC,Retail,South Africa,2022-07-03,0
+1837,Thomas Group,Retail,Ghana,2023-06-29,0
+1838,Smith-Williams,Retail,South Africa,2023-12-20,0
+1839,"Cruz, Sims and Stephens",Wholesale,Ghana,2025-10-29,0
+1840,Thompson Group,Retail,Kenya,2025-07-17,0
+1841,"Diaz, Mitchell and Hensley",Retail,Ghana,2024-12-24,0
+1842,Solomon Inc,Retail,Nigeria,2022-06-22,0
+1843,"Marks, Combs and Flores",Retail,South Africa,2023-08-21,0
+1844,Jackson-Wright,Retail,Ghana,2025-02-21,0
+1845,"Odonnell, Boyer and Crawford",Wholesale,South Africa,2024-10-20,0
+1846,Shields-Turner,Retail,Kenya,2023-04-10,0
+1847,Mcbride Group,Retail,Kenya,2023-12-22,0
+1848,Bowman-Hernandez,Retail,Nigeria,2022-02-14,1
+1849,"Butler, Pierce and Alexander",Wholesale,Kenya,2023-05-01,0
+1850,"Johnson, Williams and Allen",Retail,Ghana,2025-03-20,0
+1851,Watts-Gallagher,Retail,Kenya,2022-10-27,0
+1852,"Allen, House and Dixon",Wholesale,Nigeria,2023-03-18,0
+1853,Knight and Sons,Wholesale,South Africa,2023-08-18,0
+1854,"Trevino, Anderson and Willis",Wholesale,South Africa,2025-09-24,0
+1855,Johnson LLC,Wholesale,Kenya,2024-08-11,1
+1856,Harrison-Sawyer,Retail,Ghana,2023-06-18,1
+1857,Hurst-Hoffman,Wholesale,Nigeria,2021-12-27,0
+1858,Mendez LLC,Retail,Ghana,2023-01-05,0
+1859,Bush LLC,Wholesale,Nigeria,2022-02-15,1
+1860,"Gamble, Carr and Pennington",Wholesale,Kenya,2024-06-16,0
+1861,Jenkins-Campbell,Wholesale,Nigeria,2023-04-06,0
+1862,"Hansen, Sanchez and Bailey",Retail,Nigeria,2025-08-21,0
+1863,Johnson Group,Retail,Kenya,2024-06-16,0
+1864,Stewart-Snyder,Retail,Ghana,2023-02-10,0
+1865,Lopez-Phillips,Wholesale,Kenya,2022-12-21,0
+1866,"Garcia, Logan and Parrish",Wholesale,Nigeria,2024-08-20,0
+1867,Mendoza-Bowman,Retail,Kenya,2023-07-11,0
+1868,Brown-Ray,Retail,Nigeria,2024-10-12,0
+1869,"Howard, Buckley and English",Retail,Kenya,2021-12-19,0
+1870,"Cooley, Bates and Mcguire",Wholesale,South Africa,2024-01-04,0
+1871,"Bryant, Mckenzie and Parker",Wholesale,South Africa,2024-02-07,0
+1872,Rodriguez Ltd,Retail,Kenya,2024-11-16,0
+1873,"Harris, Conley and Rivas",Retail,Ghana,2022-11-09,1
+1874,"Smith, Mcdonald and Sanchez",Wholesale,Nigeria,2024-01-22,1
+1875,Mendoza LLC,Wholesale,South Africa,2025-03-08,0
+1876,Vasquez and Sons,Retail,Ghana,2023-03-26,0
+1877,Mcclure-Curtis,Retail,Nigeria,2025-10-16,0
+1878,Gregory Group,Retail,South Africa,2022-02-05,0
+1879,Cook-White,Retail,South Africa,2021-12-25,1
+1880,Hopkins-Jones,Retail,Kenya,2023-06-26,1
+1881,Stein LLC,Retail,Nigeria,2023-11-08,0
+1882,Guerrero-Brown,Wholesale,Ghana,2024-01-23,0
+1883,Duncan-Jackson,Retail,Ghana,2022-05-02,0
+1884,Velez and Sons,Wholesale,Ghana,2023-06-28,0
+1885,"Yoder, Torres and Jordan",Retail,Nigeria,2023-01-31,0
+1886,Jackson-Brown,Retail,Ghana,2024-03-04,0
+1887,Warren Inc,Retail,Ghana,2024-01-28,0
+1888,Hogan-Vargas,Retail,Ghana,2023-11-15,0
+1889,Ward-White,Wholesale,Kenya,2022-09-17,0
+1890,Hammond-Gillespie,Wholesale,Kenya,2024-12-25,0
+1891,Butler LLC,Retail,Nigeria,2025-05-19,0
+1892,Anderson Group,Retail,Nigeria,2023-03-06,0
+1893,Smith Group,Wholesale,Ghana,2022-11-18,0
+1894,Jimenez-Yates,Retail,Kenya,2024-11-27,0
+1895,Webb-Carson,Retail,South Africa,2023-10-07,1
+1896,Martinez-Kim,Wholesale,South Africa,2024-06-30,0
+1897,Sullivan-Holt,Retail,Ghana,2025-02-08,0
+1898,Morris Ltd,Retail,Ghana,2024-12-28,0
+1899,Robinson Ltd,Retail,Kenya,2024-08-21,0
+1900,"Jimenez, Williams and Warner",Wholesale,Kenya,2023-11-04,1
+1901,Vaughn-Vincent,Retail,Kenya,2024-04-22,0
+1902,"Schultz, Vargas and Stephenson",Retail,Nigeria,2025-01-09,1
+1903,"Pitts, Suarez and Trujillo",Wholesale,Nigeria,2025-08-03,0
+1904,"Mueller, Coleman and Washington",Retail,Ghana,2024-02-18,1
+1905,Welch PLC,Wholesale,Nigeria,2023-02-28,0
+1906,Smith LLC,Retail,Kenya,2025-02-07,1
+1907,Johnson-Brown,Wholesale,Kenya,2025-05-23,0
+1908,Kelly-Peterson,Retail,Nigeria,2024-03-31,0
+1909,Davis-Johnson,Retail,South Africa,2024-04-08,0
+1910,Dodson PLC,Retail,Ghana,2025-07-27,1
+1911,"Alvarado, Washington and Mejia",Retail,South Africa,2021-12-24,0
+1912,Montgomery Group,Wholesale,Ghana,2025-06-06,0
+1913,Gibbs-Wagner,Wholesale,South Africa,2025-01-06,1
+1914,Greene-Edwards,Retail,Nigeria,2025-02-19,0
+1915,Robbins-Garcia,Retail,Ghana,2024-04-09,0
+1916,"Sparks, Rodgers and Petersen",Wholesale,Ghana,2024-03-22,0
+1917,"Krueger, Brown and Hunt",Wholesale,Ghana,2022-02-17,0
+1918,"Smith, Higgins and Miller",Retail,Kenya,2024-05-17,1
+1919,Adams-Bryant,Retail,Kenya,2023-03-25,0
+1920,White Inc,Retail,South Africa,2024-04-08,0
+1921,Palmer Group,Retail,Nigeria,2023-09-18,1
+1922,"Robinson, Stewart and Macdonald",Retail,Kenya,2022-06-21,0
+1923,Martin PLC,Retail,Ghana,2023-07-06,0
+1924,Williamson-Scott,Retail,Kenya,2023-08-30,0
+1925,"Adams, Evans and Stephenson",Wholesale,Nigeria,2023-12-07,0
+1926,Smith Ltd,Retail,Kenya,2025-07-22,0
+1927,Salinas Ltd,Retail,Ghana,2024-05-29,1
+1928,"Dawson, Ruiz and Howard",Retail,South Africa,2023-11-13,0
+1929,Martin-Lambert,Retail,Ghana,2025-05-16,0
+1930,Clark-Walters,Retail,Nigeria,2025-07-30,0
+1931,Adams and Sons,Retail,South Africa,2021-12-30,0
+1932,"Morris, Moran and Mays",Retail,Kenya,2023-07-06,1
+1933,"Stokes, Durham and Ruiz",Retail,Kenya,2023-01-23,1
+1934,"Dean, Gomez and Potter",Retail,Kenya,2025-01-19,0
+1935,Bowman-Washington,Retail,South Africa,2024-01-27,0
+1936,Barnes-Ramirez,Wholesale,Ghana,2024-08-16,0
+1937,"Adams, Garcia and Shannon",Retail,South Africa,2024-10-13,0
+1938,"Brown, Collins and Klein",Wholesale,South Africa,2022-09-26,0
+1939,Mcclure-Davis,Retail,Nigeria,2024-10-06,0
+1940,Cervantes-Meyer,Retail,South Africa,2024-02-13,0
+1941,"Hood, Walker and Patel",Retail,Kenya,2022-01-20,0
+1942,Butler-Johnson,Retail,Ghana,2025-03-21,0
+1943,Ramirez-Williams,Wholesale,Ghana,2023-03-16,0
+1944,Phelps-Jones,Wholesale,Ghana,2023-09-17,0
+1945,"Padilla, Hammond and Curry",Wholesale,Kenya,2024-03-03,0
+1946,Bell LLC,Retail,Kenya,2025-04-15,0
+1947,Lutz-Costa,Retail,Kenya,2024-01-22,1
+1948,Sharp Inc,Retail,Kenya,2023-01-17,0
+1949,"Turner, Boyd and Brown",Retail,Kenya,2022-03-03,0
+1950,"Williams, Smith and Wright",Retail,South Africa,2025-10-14,0
+1951,Richardson-Mcpherson,Retail,Kenya,2025-07-04,0
+1952,"Rice, Miranda and Owens",Retail,Kenya,2025-04-14,1
+1953,May Group,Retail,Kenya,2024-08-01,0
+1954,Gallagher Ltd,Wholesale,Kenya,2023-03-20,0
+1955,Wilson-Nichols,Wholesale,Ghana,2024-12-23,1
+1956,Meyer-Everett,Wholesale,Kenya,2022-02-20,0
+1957,"Rivera, Smith and Burton",Retail,South Africa,2022-09-17,0
+1958,Levine Ltd,Retail,South Africa,2025-07-10,0
+1959,Perez and Sons,Retail,South Africa,2024-05-05,0
+1960,"White, Hernandez and Mitchell",Wholesale,Nigeria,2022-02-04,0
+1961,Garcia-Hicks,Retail,Ghana,2025-01-27,0
+1962,"Haney, Porter and Mejia",Retail,Kenya,2023-05-26,0
+1963,Barron LLC,Wholesale,Nigeria,2024-01-03,1
+1964,"Baker, Johnston and Cooper",Retail,Kenya,2023-12-13,0
+1965,"Williams, Riley and Schneider",Retail,Nigeria,2022-03-25,0
+1966,"Figueroa, Phillips and Kramer",Retail,Nigeria,2022-04-28,0
+1967,"Martinez, Miller and Harmon",Retail,South Africa,2024-04-07,0
+1968,Carr Ltd,Retail,South Africa,2024-02-26,0
+1969,"Gonzalez, Kent and Gray",Retail,Nigeria,2025-06-30,1
+1970,"Ramirez, Hughes and Martin",Retail,South Africa,2025-09-12,0
+1971,Brown Group,Retail,Nigeria,2022-03-15,0
+1972,Cole Ltd,Wholesale,Ghana,2023-06-14,0
+1973,Roberts-Thompson,Retail,South Africa,2024-12-07,0
+1974,Smith Inc,Retail,South Africa,2025-11-05,1
+1975,"Benjamin, Cantu and Green",Retail,South Africa,2025-01-26,0
+1976,Russo-Ingram,Wholesale,Ghana,2025-05-16,1
+1977,Nelson-Henderson,Retail,Nigeria,2023-09-26,0
+1978,Morris Group,Retail,Kenya,2023-06-12,0
+1979,"Shepard, Thomas and Scott",Wholesale,South Africa,2022-08-20,0
+1980,Hernandez LLC,Wholesale,Nigeria,2025-07-07,0
+1981,"Carter, Murray and Smith",Retail,Ghana,2023-09-11,0
+1982,"Moss, Moore and Jimenez",Wholesale,Kenya,2024-06-02,0
+1983,"Anderson, Porter and Small",Retail,South Africa,2023-11-04,0
+1984,"Johnson, Heath and Ayers",Retail,Ghana,2024-10-02,0
+1985,"Williams, Romero and Alexander",Retail,Ghana,2023-06-15,0
+1986,Austin Group,Retail,Kenya,2023-12-03,0
+1987,Haynes PLC,Wholesale,Nigeria,2024-09-28,1
+1988,Dawson-Cooper,Retail,South Africa,2024-07-07,0
+1989,Meadows LLC,Retail,South Africa,2023-12-07,0
+1990,"Johnson, Fuentes and Myers",Wholesale,Nigeria,2022-08-05,0
+1991,Peterson and Sons,Wholesale,Nigeria,2023-09-26,0
+1992,Malone Group,Retail,Nigeria,2024-08-18,0
+1993,Jordan LLC,Retail,Kenya,2025-03-12,0
+1994,Harper-Gibson,Retail,Kenya,2023-06-12,0
+1995,"Greer, Rodgers and Watson",Wholesale,South Africa,2023-07-26,1
+1996,Watson Ltd,Retail,Kenya,2022-03-20,0
+1997,Jefferson Inc,Wholesale,Ghana,2023-04-16,0
+1998,"Warren, Newman and Garcia",Retail,South Africa,2025-07-21,0
+1999,"Garcia, Dennis and Campbell",Retail,Kenya,2024-12-17,0
+2000,"Lewis, Giles and Carr",Retail,Nigeria,2024-02-02,0
+2001,"Anderson, Smith and Smith",Retail,Ghana,2025-06-05,0
+2002,Thomas Ltd,Retail,Nigeria,2022-02-05,0
+2003,Moore Ltd,Wholesale,South Africa,2022-09-18,0
+2004,Garcia-Butler,Retail,Nigeria,2025-02-23,0
+2005,Jackson-Pratt,Retail,Kenya,2024-11-09,0
+2006,"Powell, Allen and Pollard",Wholesale,Kenya,2022-03-01,0
+2007,Watson-Weaver,Retail,South Africa,2023-09-23,0
+2008,"Mitchell, Jones and Fisher",Wholesale,Nigeria,2023-08-01,1
+2009,"Flores, Hudson and Mendez",Retail,South Africa,2023-10-09,1
+2010,"Ramirez, Cisneros and Perez",Retail,Nigeria,2022-03-26,0
+2011,Vasquez and Sons,Retail,Ghana,2024-09-05,0
+2012,Nolan-Smith,Retail,Kenya,2025-04-24,0
+2013,Wilcox and Sons,Wholesale,South Africa,2023-10-10,0
+2014,Nelson and Sons,Retail,Ghana,2024-08-30,0
+2015,"Mitchell, Palmer and Cunningham",Retail,Ghana,2022-10-25,0
+2016,Shaw-Carter,Retail,South Africa,2025-03-22,0
+2017,Chaney Inc,Retail,South Africa,2023-10-23,0
+2018,"Pierce, Horton and Lopez",Wholesale,Ghana,2024-05-05,0
+2019,"Johnson, Brown and Norman",Retail,Nigeria,2023-06-20,1
+2020,"Velasquez, Fry and Sellers",Retail,Ghana,2022-09-21,0
+2021,Graham Ltd,Wholesale,South Africa,2022-08-04,0
+2022,Martinez Group,Retail,Ghana,2024-12-30,0
+2023,Huang Ltd,Wholesale,Nigeria,2023-07-10,0
+2024,"Mcpherson, Frazier and Banks",Retail,Kenya,2022-09-12,0
+2025,"Brewer, Thornton and Wilson",Retail,Kenya,2023-12-21,0
+2026,"Woods, Kim and Townsend",Retail,Ghana,2024-03-28,1
+2027,"Parrish, Patrick and Taylor",Wholesale,Nigeria,2025-01-12,0
+2028,Christian-Hoffman,Wholesale,Kenya,2025-10-17,0
+2029,Spencer and Sons,Retail,Ghana,2024-02-06,0
+2030,Mullins LLC,Retail,Ghana,2025-09-20,0
+2031,"Yu, Poole and Bender",Retail,Nigeria,2023-10-19,0
+2032,Arias LLC,Retail,South Africa,2022-03-07,1
+2033,Jenkins-Cortez,Retail,Ghana,2022-01-19,1
+2034,"Monroe, Fischer and Lewis",Wholesale,South Africa,2025-02-20,0
+2035,Wheeler-Richards,Retail,South Africa,2022-03-26,0
+2036,Tran-Mcfarland,Retail,Kenya,2024-10-25,0
+2037,Harris-Adkins,Retail,South Africa,2022-11-17,0
+2038,Lewis-Johnston,Retail,Nigeria,2024-10-24,1
+2039,Hughes Ltd,Retail,Kenya,2022-05-14,0
+2040,"Henderson, Gardner and Cooper",Retail,Kenya,2025-03-09,0
+2041,"Cook, Taylor and Kim",Wholesale,Kenya,2025-04-19,0
+2042,Baldwin LLC,Retail,Ghana,2022-01-30,0
+2043,"Hughes, Sparks and Goodwin",Retail,Ghana,2022-05-18,1
+2044,"Baxter, Perry and Stanley",Retail,South Africa,2024-01-07,0
+2045,Brown-Nguyen,Wholesale,Kenya,2022-11-15,0
+2046,Dawson LLC,Wholesale,Kenya,2022-05-16,0
+2047,Smith-Richmond,Retail,Nigeria,2024-08-08,0
+2048,"Turner, Wagner and Bennett",Wholesale,South Africa,2025-02-20,0
+2049,Norton PLC,Retail,Nigeria,2022-08-03,0
+2050,"Duffy, Sutton and Daniel",Retail,South Africa,2025-10-18,0
+2051,"Tanner, Austin and Reeves",Retail,South Africa,2025-01-11,0
+2052,"Carter, Stevens and Duffy",Retail,Ghana,2022-12-24,0
+2053,Dillon Group,Retail,Ghana,2025-06-10,0
+2054,Patrick-Peters,Wholesale,Nigeria,2023-08-04,0
+2055,Jordan-Cameron,Wholesale,South Africa,2024-12-09,0
+2056,Frost-Lam,Retail,Kenya,2023-02-27,0
+2057,Webb-Underwood,Retail,Ghana,2025-01-22,0
+2058,Wells-Simmons,Retail,Kenya,2022-06-28,0
+2059,Parker and Sons,Retail,Nigeria,2022-05-01,0
+2060,Harrison and Sons,Retail,Ghana,2022-09-05,1
+2061,Jones and Sons,Retail,Ghana,2023-08-22,0
+2062,Thompson Inc,Retail,South Africa,2024-08-02,0
+2063,Bradley-Scott,Wholesale,Nigeria,2022-11-19,0
+2064,"Rodriguez, Williams and Brooks",Retail,South Africa,2022-09-28,0
+2065,Perez-Stone,Retail,Ghana,2023-06-14,0
+2066,"Mendoza, Mathis and Russo",Wholesale,Nigeria,2024-03-11,0
+2067,"Spencer, Davidson and Rice",Retail,Ghana,2023-12-16,0
+2068,"Martin, Arroyo and Smith",Retail,Nigeria,2024-09-05,0
+2069,Moore-Robbins,Retail,Ghana,2022-04-27,0
+2070,Gray LLC,Retail,Kenya,2025-04-05,0
+2071,Floyd-Henderson,Wholesale,Kenya,2025-01-09,0
+2072,Smith and Sons,Retail,South Africa,2024-01-26,0
+2073,Perez-Wolf,Retail,Kenya,2025-03-01,0
+2074,Liu-Hardy,Wholesale,Ghana,2022-07-12,1
+2075,Cervantes-Harrison,Wholesale,Ghana,2023-07-06,0
+2076,Simmons Group,Wholesale,Kenya,2022-06-04,0
+2077,"Maynard, Smith and Clements",Retail,South Africa,2024-09-15,1
+2078,"Jackson, Harris and Smith",Retail,Kenya,2023-11-08,0
+2079,Peters Group,Wholesale,Nigeria,2022-07-09,0
+2080,Moore PLC,Wholesale,Nigeria,2025-09-06,0
+2081,Davis Group,Retail,Nigeria,2024-12-10,1
+2082,Briggs-Flores,Retail,Kenya,2024-03-24,1
+2083,Goodwin and Sons,Retail,Kenya,2025-01-17,0
+2084,"Hill, Lopez and Ortiz",Wholesale,Kenya,2022-02-22,0
+2085,Hampton Group,Retail,Nigeria,2022-06-25,0
+2086,"Thompson, Gilbert and Fletcher",Retail,South Africa,2025-04-27,0
+2087,"Villegas, Vaughn and Davis",Retail,Ghana,2022-06-22,0
+2088,Torres-Duran,Retail,Kenya,2022-05-14,0
+2089,Clark and Sons,Wholesale,South Africa,2023-10-03,0
+2090,"Myers, Perez and Stevenson",Retail,Ghana,2022-11-06,0
+2091,Pham Ltd,Wholesale,Ghana,2025-04-15,0
+2092,Hall and Sons,Wholesale,Ghana,2024-03-08,0
+2093,Avery Inc,Retail,South Africa,2023-04-09,0
+2094,Acevedo Group,Retail,South Africa,2022-12-16,1
+2095,Jones PLC,Retail,Nigeria,2024-02-12,0
+2096,Castillo-Howell,Wholesale,South Africa,2025-07-27,0
+2097,Stevens Ltd,Retail,South Africa,2022-01-24,0
+2098,Duran Inc,Retail,South Africa,2023-02-25,0
+2099,Vasquez Ltd,Wholesale,Ghana,2024-10-22,1
+2100,Robinson Inc,Retail,Kenya,2025-08-28,0
+2101,"Harris, Newton and Rodriguez",Wholesale,Nigeria,2025-04-19,0
+2102,Taylor-Mills,Retail,Kenya,2024-08-21,0
+2103,Harris Group,Retail,Kenya,2022-03-02,0
+2104,Russell Ltd,Retail,South Africa,2022-12-26,0
+2105,Bates-Porter,Wholesale,Nigeria,2024-09-04,0
+2106,"Collier, Ryan and Guzman",Retail,Kenya,2024-01-31,0
+2107,Herrera-Becker,Wholesale,Kenya,2025-03-24,0
+2108,"Wells, Clay and Church",Wholesale,Nigeria,2024-12-29,0
+2109,Villegas PLC,Retail,South Africa,2022-11-16,1
+2110,Frazier-Jones,Wholesale,Kenya,2025-09-12,0
+2111,Paul PLC,Retail,Ghana,2025-01-15,1
+2112,Brown PLC,Retail,Kenya,2022-03-25,0
+2113,Edwards-Arnold,Retail,Ghana,2022-03-17,0
+2114,Gonzales-Cox,Wholesale,South Africa,2025-03-05,0
+2115,"Taylor, Rosario and Mcintosh",Retail,Kenya,2022-08-16,0
+2116,Delgado-Duke,Retail,Nigeria,2022-09-19,0
+2117,"Jensen, Kelley and Hernandez",Retail,Nigeria,2022-05-09,0
+2118,"Perez, Kramer and Juarez",Retail,Kenya,2024-10-31,0
+2119,Obrien Ltd,Retail,South Africa,2024-05-02,0
+2120,"Tanner, Anderson and Hunt",Wholesale,South Africa,2025-02-10,0
+2121,"Cunningham, Zimmerman and Ramirez",Wholesale,Nigeria,2023-05-19,0
+2122,"Gonzalez, Maldonado and Floyd",Retail,Kenya,2023-08-19,0
+2123,White PLC,Wholesale,South Africa,2024-10-21,0
+2124,"Arnold, Pruitt and Parks",Retail,Nigeria,2024-09-24,0
+2125,Santiago-Foster,Wholesale,Ghana,2025-10-24,0
+2126,"Lopez, Coleman and Moreno",Retail,Kenya,2025-06-02,0
+2127,Griffith-Mendoza,Retail,Ghana,2022-11-07,0
+2128,"Jones, Taylor and Andrade",Retail,Ghana,2023-03-30,0
+2129,Dawson-Mcclain,Wholesale,South Africa,2022-07-01,0
+2130,Edwards-Davis,Retail,South Africa,2022-08-07,0
+2131,Powers PLC,Retail,South Africa,2023-03-12,0
+2132,"Wong, Dyer and Valencia",Retail,Kenya,2025-10-18,0
+2133,Martin-Sanchez,Retail,Ghana,2022-09-02,0
+2134,"Miller, Lopez and Potter",Retail,Kenya,2025-02-17,0
+2135,"Sexton, Kelly and Williams",Wholesale,South Africa,2022-07-24,0
+2136,Cunningham-Walker,Wholesale,Ghana,2022-08-30,0
+2137,Butler PLC,Retail,Kenya,2024-05-04,1
+2138,Thompson PLC,Wholesale,Kenya,2024-09-20,0
+2139,White-Evans,Retail,Nigeria,2025-06-29,0
+2140,"Jones, Daniel and Bradford",Wholesale,Kenya,2024-01-27,0
+2141,"Fuentes, Hobbs and Johnston",Wholesale,South Africa,2025-10-19,0
+2142,Powell-Banks,Retail,Kenya,2025-04-03,0
+2143,Wilson-Davis,Wholesale,Ghana,2022-03-08,0
+2144,Shaw PLC,Retail,Kenya,2023-08-27,1
+2145,"Harris, Nelson and King",Retail,Nigeria,2025-03-01,0
+2146,Smith PLC,Wholesale,Ghana,2024-08-09,0
+2147,Turner-Webster,Retail,Ghana,2025-02-20,1
+2148,Turner-Vazquez,Retail,Nigeria,2025-09-15,1
+2149,Palmer and Sons,Retail,South Africa,2023-02-23,0
+2150,"Harris, Edwards and Vazquez",Wholesale,Ghana,2024-12-29,1
+2151,Joyce Ltd,Retail,South Africa,2022-12-23,0
+2152,"Johnson, Velasquez and Howard",Retail,Ghana,2022-08-24,1
+2153,Thompson-Johnston,Wholesale,Ghana,2025-03-01,0
+2154,"Mcintyre, Morrison and Moore",Wholesale,South Africa,2025-10-19,0
+2155,Martinez PLC,Retail,Ghana,2025-02-18,0
+2156,"Jennings, Morris and Harris",Retail,South Africa,2023-05-20,0
+2157,Ferguson-George,Retail,Nigeria,2025-04-15,0
+2158,Price-Wilson,Retail,South Africa,2025-02-20,0
+2159,"Patrick, Stokes and Gonzalez",Retail,Nigeria,2022-07-17,0
+2160,"Nguyen, Wells and Campbell",Wholesale,Ghana,2025-03-17,0
+2161,Stephens Inc,Retail,South Africa,2022-09-19,0
+2162,"Cortez, Waller and Sullivan",Retail,Ghana,2024-02-18,0
+2163,Meyer Inc,Retail,South Africa,2024-12-15,0
+2164,Martinez Group,Wholesale,Nigeria,2023-06-13,0
+2165,Carey-Humphrey,Retail,Nigeria,2023-03-05,1
+2166,"Chavez, George and Evans",Wholesale,South Africa,2024-09-20,0
+2167,Mcdonald and Sons,Retail,Nigeria,2025-07-20,0
+2168,Clay-Cummings,Retail,Ghana,2025-04-21,0
+2169,Kelley-Davis,Retail,Ghana,2023-07-22,0
+2170,Wilkerson Ltd,Retail,Kenya,2024-11-21,0
+2171,Bean-Thompson,Retail,Nigeria,2023-06-10,0
+2172,West-Martin,Retail,Ghana,2022-05-30,0
+2173,Morales Inc,Retail,South Africa,2025-05-08,0
+2174,"Johnson, Serrano and Mann",Wholesale,Nigeria,2025-10-14,0
+2175,Riley-Weiss,Retail,Ghana,2024-11-18,0
+2176,Hart Group,Wholesale,Nigeria,2022-05-30,1
+2177,Ward Ltd,Retail,South Africa,2022-09-22,0
+2178,Lowe and Sons,Retail,Ghana,2023-03-16,0
+2179,Garcia and Sons,Retail,Kenya,2024-06-25,0
+2180,Lopez-Lucas,Retail,Kenya,2025-05-13,0
+2181,Hernandez Ltd,Retail,Nigeria,2024-06-23,0
+2182,Collins-Pena,Retail,South Africa,2024-11-05,0
+2183,Hale Group,Retail,Ghana,2023-09-17,1
+2184,"Hoffman, Jones and Cooley",Retail,South Africa,2025-03-13,0
+2185,"Peterson, Clark and Lopez",Retail,Ghana,2022-02-20,0
+2186,"Browning, Hernandez and Drake",Wholesale,Nigeria,2024-05-01,0
+2187,Massey-Whitaker,Wholesale,Ghana,2025-05-14,0
+2188,"Soto, Cooper and Taylor",Wholesale,South Africa,2023-01-27,0
+2189,"Sanford, Williams and Reyes",Wholesale,South Africa,2023-01-08,0
+2190,"Hawkins, Taylor and Martin",Retail,Nigeria,2024-03-08,0
+2191,"Duncan, Garcia and Graham",Retail,South Africa,2022-07-06,0
+2192,Lewis LLC,Wholesale,Ghana,2023-05-07,0
+2193,Williams-Brown,Retail,Nigeria,2022-05-21,0
+2194,Chapman and Sons,Retail,Ghana,2022-05-13,0
+2195,Nelson-White,Retail,South Africa,2023-04-05,0
+2196,Stephens-Cox,Retail,Nigeria,2022-08-31,0
+2197,Ramos Group,Retail,Ghana,2022-05-12,0
+2198,Stein-Schmidt,Wholesale,South Africa,2025-02-23,0
+2199,"Clarke, Williams and Hunt",Retail,South Africa,2022-05-13,0
+2200,Miller PLC,Retail,Kenya,2023-03-01,0
+2201,Mcbride-Harding,Wholesale,South Africa,2025-07-21,0
+2202,"Robinson, Turner and Salinas",Retail,Ghana,2023-11-26,0
+2203,Chavez PLC,Retail,Nigeria,2023-05-30,0
+2204,"Davenport, Williams and Williams",Retail,Kenya,2024-10-02,0
+2205,Bryan LLC,Wholesale,South Africa,2025-04-22,0
+2206,Sullivan PLC,Wholesale,South Africa,2021-12-21,0
+2207,"Reed, Thomas and Huff",Retail,South Africa,2024-01-23,1
+2208,Obrien-Bell,Wholesale,Ghana,2023-11-10,0
+2209,Jones-Bright,Retail,Kenya,2025-04-05,0
+2210,Webb and Sons,Wholesale,Ghana,2024-06-27,1
+2211,Johnson Ltd,Wholesale,Kenya,2023-01-06,0
+2212,White-Lozano,Wholesale,Nigeria,2022-02-12,0
+2213,Williams-Schneider,Retail,Ghana,2022-03-29,0
+2214,Burton-Meadows,Wholesale,Ghana,2022-03-22,0
+2215,"Cruz, Petersen and Powell",Wholesale,Nigeria,2024-04-06,1
+2216,Terry Ltd,Retail,Kenya,2025-08-10,0
+2217,Peterson-Jackson,Wholesale,South Africa,2023-09-09,0
+2218,"Kelly, Marquez and Reynolds",Retail,Nigeria,2022-09-29,0
+2219,Porter and Sons,Wholesale,South Africa,2022-09-23,0
+2220,Moore and Sons,Retail,South Africa,2024-04-16,0
+2221,Harris-Romero,Wholesale,Nigeria,2022-07-20,0
+2222,Blevins-Collins,Retail,Kenya,2025-06-01,0
+2223,Johnson-Garcia,Retail,South Africa,2023-07-04,0
+2224,Phelps-Smith,Retail,Nigeria,2024-02-07,0
+2225,Kim and Sons,Retail,Ghana,2025-03-02,0
+2226,"Sandoval, Warner and Lawrence",Retail,Ghana,2022-05-07,0
+2227,Patton LLC,Retail,Ghana,2023-10-10,0
+2228,Heath PLC,Retail,Nigeria,2025-01-08,0
+2229,"Sanders, Brown and Bartlett",Retail,Ghana,2024-06-26,1
+2230,Grant Inc,Retail,South Africa,2022-10-05,0
+2231,"Perry, Stanley and Gould",Wholesale,Ghana,2025-03-18,0
+2232,Warren-Tate,Retail,Ghana,2022-09-22,0
+2233,Jackson and Sons,Wholesale,South Africa,2023-12-07,1
+2234,Campbell-Reed,Wholesale,Ghana,2024-03-13,0
+2235,Mcfarland-Benjamin,Retail,South Africa,2022-12-08,0
+2236,Santos LLC,Retail,Ghana,2025-03-30,0
+2237,"Evans, Keith and Warren",Wholesale,South Africa,2024-03-15,1
+2238,Cisneros Inc,Retail,Ghana,2024-12-05,0
+2239,Wiggins Group,Retail,South Africa,2024-12-02,0
+2240,"Richardson, Baker and Mckee",Retail,Nigeria,2024-02-18,1
+2241,"Smith, Raymond and Johnson",Wholesale,South Africa,2022-12-07,0
+2242,Ortiz Inc,Retail,Ghana,2022-01-08,0
+2243,"Howell, Ho and Rivera",Retail,Ghana,2023-12-25,0
+2244,Gallagher-Thompson,Wholesale,Kenya,2022-11-03,1
+2245,Horton-Steele,Wholesale,South Africa,2025-02-01,0
+2246,"Fuentes, Kelley and Anderson",Retail,Nigeria,2022-06-22,1
+2247,"Bennett, Johnson and Peterson",Retail,South Africa,2022-05-18,0
+2248,Sanchez-Edwards,Wholesale,South Africa,2024-11-29,0
+2249,Moreno Inc,Retail,Nigeria,2022-08-12,1
+2250,Gilmore-Leon,Retail,South Africa,2022-10-29,0
+2251,Hicks PLC,Retail,Nigeria,2025-03-11,0
+2252,Silva-Ruiz,Wholesale,Nigeria,2022-12-01,0
+2253,"Patterson, Cohen and Mitchell",Retail,South Africa,2024-10-15,0
+2254,Hunter LLC,Wholesale,South Africa,2024-10-12,0
+2255,Perkins-Harvey,Wholesale,Ghana,2022-01-07,0
+2256,Adams-Powers,Retail,Ghana,2025-08-27,0
+2257,Mckenzie Group,Retail,Kenya,2024-04-14,0
+2258,"Brown, Ayers and Harrington",Retail,Kenya,2023-11-11,0
+2259,"Murphy, Hernandez and Adams",Retail,South Africa,2024-07-03,1
+2260,Allison Ltd,Retail,Nigeria,2022-04-16,0
+2261,"Frank, Villanueva and Green",Wholesale,Kenya,2023-12-24,0
+2262,Stout Inc,Retail,South Africa,2022-07-05,0
+2263,"Schroeder, Long and Collins",Wholesale,Kenya,2023-01-05,0
+2264,Jordan LLC,Retail,Nigeria,2023-06-05,0
+2265,Mcguire-Lewis,Retail,South Africa,2024-08-18,0
+2266,Garcia and Sons,Retail,Nigeria,2024-07-16,1
+2267,"Dunn, Sanchez and Peters",Retail,South Africa,2024-08-13,1
+2268,Williams LLC,Wholesale,Kenya,2022-05-14,0
+2269,Mckinney-Cooper,Retail,Ghana,2023-01-18,1
+2270,"Robinson, Anderson and Salazar",Retail,Kenya,2023-09-27,0
+2271,Ryan-Jenkins,Retail,Kenya,2023-04-16,0
+2272,Meyer-Moss,Retail,Ghana,2025-06-12,1
+2273,"Short, Oneill and Morgan",Retail,Ghana,2025-06-22,0
+2274,Duncan and Sons,Retail,South Africa,2024-10-21,0
+2275,Alvarez-Gonzalez,Wholesale,South Africa,2025-08-05,0
+2276,"Franklin, Jackson and Barrera",Retail,Nigeria,2021-12-25,0
+2277,Davis Ltd,Wholesale,Nigeria,2024-12-03,0
+2278,"Clark, Estes and Marquez",Retail,Kenya,2022-07-24,0
+2279,"Huffman, Davis and Myers",Retail,Ghana,2022-02-28,1
+2280,"Miller, Ellison and Wyatt",Retail,Nigeria,2023-09-12,0
+2281,George-Walker,Retail,Kenya,2023-09-11,0
+2282,Scott-Mejia,Retail,Ghana,2024-05-09,0
+2283,"Garcia, Cherry and Miller",Retail,South Africa,2023-06-06,0
+2284,Brown-Hurst,Retail,Kenya,2024-11-12,0
+2285,"Bowers, Watts and Brewer",Retail,South Africa,2023-05-07,0
+2286,Parker-Smith,Retail,Nigeria,2023-01-11,1
+2287,"Zuniga, Harris and Acosta",Wholesale,Nigeria,2022-03-19,1
+2288,Brown-Jenkins,Retail,Ghana,2022-11-15,0
+2289,"Blackburn, Forbes and Morrison",Retail,Kenya,2024-06-02,1
+2290,West Ltd,Retail,South Africa,2025-01-21,0
+2291,"Brown, Cunningham and Reese",Retail,Ghana,2023-06-29,0
+2292,Douglas-Lee,Retail,Nigeria,2025-04-30,0
+2293,"Flores, Russell and Johnson",Retail,Nigeria,2025-08-07,0
+2294,Cameron Inc,Retail,Kenya,2025-04-24,0
+2295,"Buckley, Wright and Saunders",Retail,South Africa,2024-08-11,0
+2296,"Palmer, Gardner and Molina",Retail,Kenya,2022-08-27,0
+2297,Elliott Group,Retail,South Africa,2023-02-18,1
+2298,Atkinson-Mcbride,Retail,South Africa,2024-11-29,0
+2299,Price Group,Retail,Kenya,2021-12-29,0
+2300,"Solomon, Wilkerson and White",Retail,Ghana,2024-08-16,0
+2301,"Campbell, Jordan and Lucas",Wholesale,Kenya,2023-09-07,0
+2302,"Baker, Young and Mills",Retail,Kenya,2022-01-01,0
+2303,Brown Inc,Retail,Nigeria,2022-12-16,0
+2304,Joseph Ltd,Retail,Nigeria,2024-03-04,0
+2305,"Hill, Goodwin and Kramer",Wholesale,Kenya,2023-04-07,0
+2306,Walker PLC,Retail,Kenya,2025-02-01,0
+2307,"Hutchinson, Miller and Beck",Retail,Nigeria,2022-12-29,0
+2308,"Dodson, Olson and Vargas",Retail,South Africa,2022-11-27,0
+2309,Evans-Hardin,Retail,Kenya,2023-01-29,0
+2310,Williams Group,Retail,Ghana,2023-03-25,0
+2311,Campbell LLC,Retail,Ghana,2024-02-11,0
+2312,Howell-Collins,Wholesale,Ghana,2023-01-16,0
+2313,Rich PLC,Retail,Kenya,2022-03-01,0
+2314,Olson-Allen,Wholesale,South Africa,2022-05-25,0
+2315,Cook LLC,Wholesale,South Africa,2025-04-13,0
+2316,"Blackburn, Villa and Parker",Retail,Nigeria,2024-04-07,0
+2317,"Adams, Dunn and Foster",Retail,Kenya,2022-06-02,0
+2318,Brewer-Garcia,Retail,South Africa,2025-06-26,1
+2319,Choi-Sanchez,Retail,Kenya,2025-01-16,1
+2320,"Greer, Garcia and Kirby",Retail,Nigeria,2024-07-16,0
+2321,Welch Inc,Wholesale,Nigeria,2022-01-25,0
+2322,Ryan-Moran,Wholesale,Nigeria,2025-02-12,0
+2323,Jimenez-Ford,Retail,Ghana,2024-01-11,1
+2324,Martin-Harris,Retail,Kenya,2024-03-19,1
+2325,"Martinez, Clark and Murphy",Wholesale,Nigeria,2025-08-16,0
+2326,Olson Group,Wholesale,Kenya,2025-10-19,0
+2327,"Cruz, Brooks and Lewis",Wholesale,Ghana,2024-08-25,0
+2328,"Anderson, Wilkins and Wright",Retail,Ghana,2023-06-22,0
+2329,Campbell Group,Retail,Nigeria,2022-10-19,0
+2330,Knight and Sons,Retail,Nigeria,2024-02-14,0
+2331,Randall-Taylor,Retail,South Africa,2025-03-23,1
+2332,Long Inc,Retail,Kenya,2022-02-10,0
+2333,"Garza, Rios and Hunt",Retail,Nigeria,2022-05-30,0
+2334,"Newton, Ingram and Curtis",Retail,South Africa,2025-10-14,1
+2335,"Lee, Carter and Mercer",Retail,Kenya,2023-05-12,1
+2336,Henderson-Wolfe,Retail,Nigeria,2025-03-21,0
+2337,Thompson-Lewis,Retail,South Africa,2022-03-30,0
+2338,"Wolfe, Jones and Frey",Retail,South Africa,2023-06-29,0
+2339,"Ortega, Benitez and King",Retail,Kenya,2025-09-11,0
+2340,Cross-Miller,Retail,South Africa,2024-08-17,1
+2341,Summers Ltd,Wholesale,Kenya,2024-05-09,1
+2342,Cisneros-Lucas,Retail,Kenya,2024-04-26,0
+2343,"Clark, York and Carlson",Retail,Kenya,2025-07-29,0
+2344,"Williamson, Thompson and Burnett",Retail,Ghana,2025-01-09,0
+2345,Craig Group,Wholesale,South Africa,2022-05-20,1
+2346,Bray Ltd,Retail,Kenya,2022-04-01,0
+2347,"Webb, James and Rios",Retail,Nigeria,2023-05-11,0
+2348,Allison Group,Retail,Ghana,2023-10-23,0
+2349,Palmer PLC,Retail,Ghana,2024-05-29,0
+2350,Patel-Hardy,Retail,South Africa,2022-02-12,0
+2351,Walker LLC,Retail,Kenya,2025-03-27,0
+2352,"Morrow, Cantu and Allen",Wholesale,South Africa,2022-11-28,1
+2353,Kelley Group,Retail,Ghana,2025-04-06,1
+2354,Ramirez and Sons,Wholesale,Kenya,2022-07-05,0
+2355,Bennett-Johnson,Wholesale,Nigeria,2025-10-04,0
+2356,Foster-Todd,Retail,Kenya,2023-04-20,0
+2357,Martin and Sons,Wholesale,Ghana,2025-01-02,0
+2358,"Lopez, Case and Cox",Retail,Nigeria,2023-01-24,0
+2359,Jones-Evans,Retail,Kenya,2023-01-30,1
+2360,"Simmons, Oneill and Garcia",Retail,Nigeria,2024-12-04,0
+2361,Garcia-Hill,Retail,Nigeria,2025-10-06,0
+2362,Johnson-Brown,Retail,Ghana,2025-03-07,1
+2363,Hayes Inc,Retail,Nigeria,2025-03-18,1
+2364,Ho-Alexander,Retail,South Africa,2025-01-05,0
+2365,Palmer Group,Retail,Ghana,2023-09-27,0
+2366,Mason-Cooley,Retail,South Africa,2024-12-10,0
+2367,Garcia LLC,Retail,Nigeria,2023-02-08,0
+2368,"Green, Campbell and Harper",Retail,South Africa,2022-12-07,0
+2369,Reyes and Sons,Retail,Kenya,2025-11-06,0
+2370,Jones Ltd,Wholesale,Nigeria,2024-02-25,1
+2371,Kim Group,Retail,Kenya,2024-01-06,0
+2372,"Lane, Estrada and Adams",Wholesale,South Africa,2025-01-18,0
+2373,Smith-Navarro,Retail,Kenya,2025-09-08,0
+2374,Martinez and Sons,Retail,Nigeria,2022-04-25,0
+2375,"Reynolds, Collins and Richardson",Retail,Kenya,2023-09-26,1
+2376,Morgan LLC,Retail,South Africa,2025-08-15,0
+2377,"Wolfe, Trujillo and Ramos",Retail,South Africa,2025-10-01,0
+2378,Stewart and Sons,Wholesale,South Africa,2022-04-22,0
+2379,Acosta Inc,Retail,Nigeria,2023-03-11,0
+2380,Stevens-Davis,Wholesale,South Africa,2025-04-08,0
+2381,"Peterson, Murray and Steele",Wholesale,Nigeria,2023-06-14,0
+2382,"Mcdonald, Mata and Espinoza",Wholesale,Kenya,2023-03-04,0
+2383,"Decker, Cunningham and Garcia",Wholesale,South Africa,2022-06-07,0
+2384,Ballard PLC,Retail,Kenya,2025-02-11,0
+2385,"Allen, Green and Taylor",Retail,Ghana,2023-05-17,1
+2386,"Carter, Snow and Coleman",Retail,Kenya,2025-04-02,1
+2387,Richards Group,Retail,Ghana,2023-03-27,0
+2388,"Turner, Hopkins and Barry",Retail,Kenya,2025-05-11,0
+2389,"Logan, Castro and Randolph",Wholesale,Nigeria,2025-05-20,0
+2390,"Ballard, Hatfield and Johnson",Retail,Kenya,2024-09-18,0
+2391,Mooney-Hicks,Retail,Nigeria,2022-09-17,0
+2392,Cox Group,Retail,Nigeria,2025-08-17,1
+2393,Davis Group,Retail,South Africa,2025-02-04,1
+2394,"Thomas, Smith and Davis",Retail,Nigeria,2022-06-28,0
+2395,Washington PLC,Wholesale,Ghana,2024-06-14,0
+2396,Collins PLC,Retail,South Africa,2025-09-10,1
+2397,"Gentry, Montoya and Parrish",Retail,South Africa,2022-09-22,0
+2398,Horn-Robinson,Retail,Kenya,2023-04-06,0
+2399,"Rodriguez, Miller and Mendez",Retail,Nigeria,2025-01-29,0
+2400,Ramos-Long,Retail,Nigeria,2023-04-09,0
+2401,Bishop-Boyd,Retail,Ghana,2023-05-03,0
+2402,Johnson Inc,Retail,Kenya,2024-12-16,0
+2403,Ellis-Liu,Retail,Kenya,2022-12-15,0
+2404,Sanchez and Sons,Retail,South Africa,2022-08-31,0
+2405,Cannon-Lopez,Retail,South Africa,2024-05-07,0
+2406,"Reid, West and Ortega",Retail,South Africa,2025-03-28,0
+2407,Donaldson-Lawson,Retail,Ghana,2022-07-20,0
+2408,Hall-Miller,Retail,Ghana,2022-12-28,0
+2409,Martinez Group,Wholesale,South Africa,2023-07-10,1
+2410,"Johnson, Martinez and Wong",Retail,Kenya,2023-07-12,0
+2411,Campbell-Phillips,Retail,Ghana,2025-03-26,0
+2412,Silva-Thompson,Retail,Kenya,2023-04-08,1
+2413,Williams-Wyatt,Retail,Kenya,2023-09-11,0
+2414,"Sandoval, Gardner and Mack",Retail,Nigeria,2025-09-20,0
+2415,Wallace and Sons,Retail,South Africa,2023-05-14,0
+2416,Santana-Harrison,Wholesale,Nigeria,2025-06-18,0
+2417,Smith Ltd,Retail,South Africa,2023-10-05,0
+2418,"Cortez, Love and Rodriguez",Retail,South Africa,2025-10-28,1
+2419,"Wilson, Gonzalez and Mullen",Retail,Kenya,2023-07-29,0
+2420,Shaw PLC,Retail,South Africa,2022-09-17,0
+2421,Hughes and Sons,Retail,Kenya,2023-06-05,1
+2422,"Johnston, Graham and Davis",Retail,Kenya,2022-07-27,0
+2423,Salazar-Nguyen,Wholesale,South Africa,2022-04-17,0
+2424,"Rhodes, Munoz and Carroll",Retail,Kenya,2024-09-13,0
+2425,"Gutierrez, Moreno and Ashley",Retail,Kenya,2025-01-20,0
+2426,Keller-Young,Wholesale,Kenya,2024-02-20,0
+2427,"Thompson, Jones and Cross",Retail,Ghana,2024-08-06,0
+2428,Robinson LLC,Wholesale,Kenya,2023-02-20,0
+2429,"Lee, Warren and Wright",Retail,Ghana,2022-10-24,0
+2430,"Brown, Glass and Frank",Wholesale,Ghana,2025-04-12,0
+2431,"Monroe, Harrington and Reese",Retail,Kenya,2023-09-02,0
+2432,"Bell, Schmitt and Rivera",Wholesale,Kenya,2025-05-27,0
+2433,"Williams, Edwards and Thomas",Wholesale,Ghana,2023-07-12,0
+2434,Jones-Richard,Retail,Ghana,2025-04-15,0
+2435,Sanchez-Jackson,Wholesale,Kenya,2024-10-20,1
+2436,Parks-Rose,Retail,Kenya,2024-04-23,0
+2437,Horne-Moyer,Retail,South Africa,2025-11-12,0
+2438,Pineda-Bell,Retail,Ghana,2022-02-23,0
+2439,"Robinson, Miller and Rivera",Retail,Ghana,2025-08-18,0
+2440,Thompson-Hernandez,Retail,South Africa,2023-07-11,0
+2441,"Wilson, Bates and Lopez",Retail,Ghana,2023-11-06,0
+2442,Hale-Price,Retail,Nigeria,2025-04-27,1
+2443,Small-Gordon,Wholesale,Ghana,2022-05-21,0
+2444,"Hernandez, Jones and Best",Wholesale,South Africa,2024-05-03,0
+2445,Donovan PLC,Retail,Nigeria,2025-07-06,0
+2446,"Rodriguez, Jones and Perkins",Retail,Kenya,2023-02-07,0
+2447,Vargas and Sons,Retail,South Africa,2022-08-22,0
+2448,Salas Ltd,Retail,South Africa,2025-01-18,0
+2449,"Rodriguez, Morris and Baker",Retail,Kenya,2025-07-16,1
+2450,"Fisher, Williams and Pena",Retail,South Africa,2023-02-19,0
+2451,Koch Inc,Retail,Ghana,2022-12-19,0
+2452,"Dixon, Stark and Smith",Wholesale,Kenya,2025-04-10,0
+2453,"Taylor, Richards and Russell",Retail,South Africa,2023-08-11,0
+2454,"Garcia, Haynes and Martin",Retail,Kenya,2022-06-21,0
+2455,Thompson Ltd,Retail,Kenya,2023-01-23,0
+2456,Lane Group,Retail,Kenya,2024-03-08,0
+2457,"Anderson, Garza and Lee",Retail,Nigeria,2023-06-21,0
+2458,"Rodriguez, Woods and Jenkins",Retail,South Africa,2023-12-12,0
+2459,"Clayton, Gomez and Campbell",Retail,Nigeria,2022-11-10,0
+2460,"Murillo, Roman and Garcia",Retail,South Africa,2022-11-22,1
+2461,"Moss, Gonzalez and Sutton",Wholesale,Ghana,2025-06-11,0
+2462,Smith and Sons,Wholesale,Ghana,2023-03-21,0
+2463,Lee-Villanueva,Retail,Ghana,2023-09-12,1
+2464,Johnson and Sons,Retail,South Africa,2022-05-26,0
+2465,Perry and Sons,Retail,Kenya,2024-01-01,0
+2466,Sweeney Inc,Retail,Kenya,2022-06-04,0
+2467,Clark Inc,Retail,Nigeria,2024-01-06,0
+2468,"Johnson, Ramirez and Bell",Retail,Nigeria,2025-03-28,0
+2469,Andrews-Brock,Retail,Ghana,2025-01-13,0
+2470,"Craig, Willis and Davis",Retail,Nigeria,2025-11-11,0
+2471,Taylor Group,Retail,South Africa,2024-09-04,0
+2472,Christensen-Cruz,Wholesale,South Africa,2023-06-07,0
+2473,Wood LLC,Wholesale,Nigeria,2025-08-20,0
+2474,"Hood, Wilson and Torres",Wholesale,Nigeria,2022-05-31,0
+2475,"Williamson, Bradley and Allen",Retail,Nigeria,2023-06-04,0
+2476,Harper LLC,Wholesale,Nigeria,2024-10-02,0
+2477,Gonzalez Inc,Retail,Ghana,2024-10-11,0
+2478,"Lutz, Richard and Moore",Wholesale,Ghana,2025-05-23,0
+2479,"Terry, Parks and Lee",Retail,Nigeria,2025-08-07,0
+2480,Stein Ltd,Wholesale,South Africa,2023-04-16,0
+2481,Levy PLC,Retail,Ghana,2023-05-21,0
+2482,Baker Group,Wholesale,South Africa,2023-12-24,0
+2483,"Nguyen, Jones and Johnson",Wholesale,Kenya,2022-12-20,1
+2484,"Lee, Prince and Johnson",Retail,South Africa,2024-02-09,0
+2485,Maynard-Francis,Retail,Nigeria,2022-05-22,0
+2486,"Webb, Kennedy and Hodges",Wholesale,Kenya,2025-06-05,0
+2487,Spencer and Sons,Retail,Ghana,2022-06-12,0
+2488,Byrd-Cooper,Wholesale,Ghana,2025-01-01,0
+2489,Peterson LLC,Retail,Kenya,2025-04-08,0
+2490,Garcia-James,Retail,South Africa,2025-09-14,0
+2491,"Cook, Wood and Schaefer",Retail,Ghana,2025-05-19,1
+2492,Mcmillan-Travis,Retail,Nigeria,2025-06-06,0
+2493,"Lewis, Edwards and Miller",Wholesale,Kenya,2025-05-18,0
+2494,Moore-Wu,Retail,Nigeria,2024-10-08,0
+2495,Fisher Group,Retail,Kenya,2024-02-14,1
+2496,Harris and Sons,Retail,Ghana,2022-10-10,0
+2497,"Hunter, Parsons and Blankenship",Retail,South Africa,2024-06-18,0
+2498,Freeman-Maldonado,Wholesale,Kenya,2023-11-29,1
+2499,Henry-Dunn,Wholesale,Kenya,2022-08-20,0
+2500,Casey-Chung,Retail,Nigeria,2024-02-15,0
+2501,Smith LLC,Wholesale,Ghana,2025-07-20,0
+2502,Carroll-Gray,Wholesale,Nigeria,2022-06-23,0
+2503,"Morgan, Prince and Proctor",Retail,Ghana,2025-09-30,0
+2504,"Thompson, Fuller and Davis",Wholesale,Nigeria,2022-10-16,0
+2505,Thomas PLC,Retail,Kenya,2025-09-24,0
+2506,Lambert-Olson,Retail,Nigeria,2024-06-12,0
+2507,Davis-Mclaughlin,Wholesale,South Africa,2025-11-06,0
+2508,Decker-Phillips,Retail,Ghana,2025-09-03,0
+2509,"Garcia, Larsen and Preston",Wholesale,Ghana,2025-06-01,0
+2510,Montoya Group,Wholesale,Kenya,2023-09-27,0
+2511,"Holder, Eaton and Landry",Retail,Ghana,2023-12-02,0
+2512,Horn Inc,Wholesale,South Africa,2022-06-03,0
+2513,Benson LLC,Retail,Nigeria,2025-03-03,0
+2514,"Newman, Sanchez and Key",Retail,Kenya,2022-02-20,0
+2515,Bell PLC,Retail,South Africa,2022-02-06,0
+2516,Grimes-Alexander,Wholesale,Ghana,2021-12-28,1
+2517,Stevens and Sons,Retail,Ghana,2023-12-06,0
+2518,Solomon-Coleman,Retail,South Africa,2023-03-02,0
+2519,Webb PLC,Retail,Nigeria,2023-07-03,0
+2520,"Garcia, Mcintosh and Young",Wholesale,Nigeria,2024-09-25,0
+2521,Reilly Inc,Retail,Kenya,2024-05-06,0
+2522,Ward Inc,Retail,Ghana,2025-01-11,0
+2523,Yoder-Mayo,Retail,South Africa,2023-07-06,1
+2524,"Black, Alexander and Craig",Retail,Nigeria,2024-07-13,0
+2525,Francis Group,Wholesale,Kenya,2022-12-22,0
+2526,Gonzales LLC,Retail,Ghana,2025-07-21,0
+2527,Walker-Whitehead,Retail,Ghana,2022-01-31,0
+2528,"Martin, Nelson and Fischer",Wholesale,Kenya,2025-06-28,1
+2529,Leach-Pineda,Retail,Kenya,2024-02-09,0
+2530,Cohen LLC,Wholesale,Nigeria,2022-07-24,0
+2531,Nash and Sons,Retail,South Africa,2023-10-18,0
+2532,Long-Bernard,Wholesale,Ghana,2024-05-29,0
+2533,Phillips-Thompson,Retail,South Africa,2025-05-23,0
+2534,Nelson LLC,Retail,Ghana,2025-11-04,0
+2535,Jimenez-Lee,Wholesale,Ghana,2025-06-09,0
+2536,Bean and Sons,Wholesale,South Africa,2022-10-02,0
+2537,Peterson Ltd,Wholesale,Kenya,2023-01-28,0
+2538,"Butler, Santana and Todd",Retail,Nigeria,2023-08-02,0
+2539,"Jimenez, Hicks and Smith",Wholesale,Ghana,2025-09-06,0
+2540,Harris Group,Wholesale,Kenya,2025-06-04,0
+2541,"Bruce, Schmitt and Reed",Retail,Ghana,2024-04-22,0
+2542,"Williams, Cook and Wilkerson",Wholesale,Nigeria,2023-01-12,0
+2543,Montgomery PLC,Wholesale,Ghana,2024-08-09,0
+2544,"Clark, Wilkinson and Carter",Retail,Nigeria,2025-08-11,0
+2545,Wright Ltd,Retail,Nigeria,2025-09-10,1
+2546,"Gardner, Smith and Davis",Retail,Ghana,2022-02-23,0
+2547,Stokes PLC,Retail,Ghana,2024-09-24,0
+2548,"Riley, Thompson and Green",Retail,Nigeria,2025-03-13,0
+2549,Barber-Clark,Retail,Kenya,2022-09-14,0
+2550,Escobar-Lee,Retail,South Africa,2024-11-19,0
+2551,"Larson, Hahn and Bennett",Retail,Nigeria,2023-10-26,1
+2552,White-Camacho,Retail,Ghana,2025-01-03,0
+2553,Hester PLC,Wholesale,Ghana,2022-03-25,1
+2554,"Doyle, Bennett and Rivera",Wholesale,Kenya,2023-07-25,0
+2555,Meyers Group,Retail,South Africa,2023-01-29,0
+2556,Martin-Ibarra,Wholesale,Nigeria,2025-08-17,0
+2557,Lewis Ltd,Retail,Nigeria,2023-02-13,0
+2558,Leblanc LLC,Retail,South Africa,2023-09-09,0
+2559,Mckinney-Moore,Retail,Nigeria,2024-02-28,1
+2560,Oconnell Inc,Retail,South Africa,2025-09-09,1
+2561,Carney Inc,Wholesale,Ghana,2023-09-16,1
+2562,Sims-Perez,Wholesale,South Africa,2024-04-01,0
+2563,"Martinez, Higgins and Norton",Retail,Nigeria,2022-12-25,0
+2564,Henry LLC,Retail,South Africa,2023-07-24,0
+2565,Jenkins PLC,Retail,Kenya,2025-03-03,0
+2566,"Ochoa, Hill and Hogan",Retail,Ghana,2024-09-29,0
+2567,Rodriguez LLC,Retail,Ghana,2024-07-13,0
+2568,Atkinson-Hess,Retail,South Africa,2023-01-02,0
+2569,Hale Ltd,Wholesale,Nigeria,2025-03-12,0
+2570,"Rowland, Rubio and Burns",Wholesale,Kenya,2025-01-04,0
+2571,"Mitchell, Mccoy and Nguyen",Retail,Ghana,2024-09-19,0
+2572,Macias-Chavez,Wholesale,Ghana,2025-11-13,0
+2573,Brewer-Reilly,Retail,Nigeria,2023-06-22,0
+2574,Hernandez and Sons,Retail,Nigeria,2023-08-13,0
+2575,Mitchell-Adams,Retail,Kenya,2022-12-17,0
+2576,Sullivan-Mckinney,Retail,South Africa,2025-09-03,0
+2577,Castillo PLC,Wholesale,Nigeria,2023-03-17,0
+2578,Allen Inc,Retail,South Africa,2024-10-18,0
+2579,"Fowler, Estes and Jimenez",Retail,Kenya,2023-11-08,0
+2580,"Singh, Garcia and Harmon",Retail,South Africa,2023-08-18,0
+2581,"Fisher, Fritz and Raymond",Retail,Ghana,2022-12-13,0
+2582,Valdez-Hill,Wholesale,South Africa,2023-07-28,0
+2583,"Leonard, Hughes and Morris",Retail,Kenya,2024-12-03,0
+2584,"Atkins, Weiss and Raymond",Retail,Kenya,2023-10-14,0
+2585,Andrews-Morgan,Retail,Kenya,2025-02-07,0
+2586,Evans Inc,Retail,South Africa,2023-01-07,0
+2587,"King, Robinson and Brown",Retail,Ghana,2022-05-25,0
+2588,Thompson-Stokes,Retail,Nigeria,2022-03-02,0
+2589,Hernandez Group,Retail,Ghana,2023-07-17,0
+2590,Martinez-Bryant,Wholesale,South Africa,2022-10-26,0
+2591,Roberts-Owens,Wholesale,South Africa,2023-11-08,0
+2592,"Cohen, Rivera and Jackson",Wholesale,Nigeria,2024-08-09,1
+2593,Craig-Pollard,Retail,South Africa,2024-09-13,0
+2594,Martinez-Davis,Retail,Kenya,2025-10-07,0
+2595,Rodriguez-Davila,Retail,Kenya,2024-02-27,0
+2596,Salinas and Sons,Wholesale,Kenya,2024-07-21,0
+2597,Daniels Ltd,Retail,Kenya,2025-08-21,0
+2598,Fisher-Lee,Retail,Kenya,2025-07-03,0
+2599,Sandoval-Anderson,Retail,South Africa,2022-09-04,0
+2600,Evans-Wilson,Retail,Nigeria,2025-09-12,1
+2601,Singleton Ltd,Retail,Nigeria,2024-02-21,0
+2602,Smith-Johnson,Retail,Kenya,2025-11-12,0
+2603,Steele-Holt,Wholesale,South Africa,2024-04-27,1
+2604,"George, Lewis and Mitchell",Retail,Ghana,2024-02-29,0
+2605,Walls PLC,Retail,Ghana,2025-09-09,0
+2606,"Bauer, Moran and Mcbride",Retail,South Africa,2025-10-27,0
+2607,Morgan Ltd,Retail,Kenya,2022-11-09,0
+2608,Moss Group,Retail,Nigeria,2023-01-18,0
+2609,"Scott, Bates and May",Wholesale,South Africa,2024-04-02,1
+2610,"Cortez, Waller and Weaver",Retail,Ghana,2022-10-16,0
+2611,Reynolds PLC,Wholesale,Ghana,2025-07-26,0
+2612,"Mann, Werner and Williams",Retail,Ghana,2021-12-17,1
+2613,"Brown, Olsen and Bowen",Retail,Kenya,2024-07-09,0
+2614,Bowman Group,Wholesale,Ghana,2024-07-06,0
+2615,Nelson Ltd,Retail,South Africa,2022-05-24,0
+2616,Cabrera Inc,Retail,South Africa,2022-08-17,1
+2617,"Mckee, Thompson and Martinez",Retail,Ghana,2022-10-25,0
+2618,"Evans, Andrews and Phillips",Retail,South Africa,2025-09-21,0
+2619,Rodgers Ltd,Wholesale,Ghana,2024-11-14,0
+2620,"Parker, Park and Moore",Retail,Ghana,2022-05-21,0
+2621,Newman Inc,Wholesale,Nigeria,2024-06-20,1
+2622,"Shepherd, Alvarez and Myers",Wholesale,Kenya,2022-08-14,0
+2623,Cunningham Group,Retail,Kenya,2022-01-27,0
+2624,Schroeder-Green,Wholesale,Nigeria,2025-11-05,1
+2625,"Ruiz, Owens and Snow",Retail,Nigeria,2025-04-03,0
+2626,Hughes Inc,Wholesale,Kenya,2022-03-19,0
+2627,Brown-Williams,Retail,Ghana,2025-11-04,0
+2628,Dillon Inc,Retail,Ghana,2022-04-10,0
+2629,"Dalton, Dyer and Davies",Retail,Kenya,2023-12-08,0
+2630,Miller PLC,Retail,Ghana,2025-03-14,1
+2631,Taylor-Hayes,Retail,Nigeria,2022-09-07,0
+2632,Houston-Mann,Wholesale,Ghana,2022-04-23,0
+2633,Sampson PLC,Retail,Ghana,2024-03-30,0
+2634,Donovan-Nielsen,Retail,South Africa,2025-09-28,0
+2635,Barnett-Landry,Wholesale,South Africa,2025-02-01,0
+2636,"Bartlett, Rangel and Rivera",Retail,South Africa,2025-01-01,0
+2637,Hammond LLC,Wholesale,Ghana,2023-06-29,1
+2638,Williams-Rowe,Wholesale,Kenya,2022-06-29,0
+2639,Gillespie and Sons,Wholesale,Nigeria,2022-04-15,0
+2640,"Mahoney, Clark and Brown",Wholesale,Ghana,2025-02-22,0
+2641,Harris-Morgan,Retail,Kenya,2025-10-24,1
+2642,Barrera LLC,Retail,Ghana,2022-06-18,0
+2643,Casey Group,Wholesale,Nigeria,2022-08-08,0
+2644,Stone-Harris,Retail,Ghana,2024-03-01,0
+2645,Hopkins Group,Retail,Nigeria,2023-10-05,1
+2646,Flores-Edwards,Retail,Ghana,2025-04-24,0
+2647,Graves Group,Wholesale,Nigeria,2024-04-07,0
+2648,"Perkins, Webb and Wolf",Retail,Ghana,2022-10-07,0
+2649,Townsend-Stuart,Retail,Nigeria,2025-06-27,0
+2650,Patton and Sons,Retail,South Africa,2025-03-27,0
+2651,Lane-Dunn,Retail,Ghana,2022-05-30,0
+2652,Rodriguez-Simpson,Retail,Ghana,2024-11-19,0
+2653,Vaughan-Powers,Retail,Kenya,2025-02-17,1
+2654,"Cox, Anderson and Ramos",Retail,Kenya,2023-07-05,1
+2655,Green-Charles,Wholesale,Nigeria,2024-04-05,0
+2656,Chan Group,Retail,Ghana,2023-03-20,0
+2657,"Garcia, Trevino and Wright",Wholesale,Nigeria,2022-02-02,0
+2658,"Hahn, Russell and Martinez",Wholesale,South Africa,2024-01-02,0
+2659,"Franco, Hurst and Smith",Retail,Kenya,2022-10-24,0
+2660,"Tran, Sawyer and Morrow",Retail,Nigeria,2022-06-15,0
+2661,"Stein, Ortega and Moss",Retail,Nigeria,2024-11-12,0
+2662,"Bryant, Brown and Rodriguez",Wholesale,Kenya,2022-06-06,0
+2663,Rodriguez Group,Retail,Ghana,2024-05-27,0
+2664,Moore Ltd,Retail,Nigeria,2023-05-12,0
+2665,"Farrell, Campbell and Welch",Retail,Kenya,2024-11-22,0
+2666,Craig LLC,Retail,Ghana,2023-10-19,0
+2667,Gardner-Barron,Retail,South Africa,2025-01-24,1
+2668,"Montoya, Hester and Friedman",Retail,Kenya,2023-06-24,0
+2669,Salazar-Thompson,Wholesale,Nigeria,2024-08-02,0
+2670,Jones-Kemp,Retail,South Africa,2025-03-05,0
+2671,Flowers Ltd,Retail,Ghana,2024-05-04,0
+2672,Rodriguez Ltd,Retail,Ghana,2023-11-07,1
+2673,Pope Group,Wholesale,Kenya,2023-11-22,0
+2674,Thomas Ltd,Retail,Kenya,2022-01-21,0
+2675,Jones-Clay,Wholesale,Kenya,2022-01-23,0
+2676,"Pierce, Ellis and Griffith",Retail,Ghana,2022-09-09,0
+2677,Richardson Inc,Retail,South Africa,2025-11-04,1
+2678,Austin Inc,Retail,Ghana,2022-03-01,0
+2679,"Johnson, Torres and Ferguson",Retail,Nigeria,2023-01-20,0
+2680,"Ortiz, Smith and Smith",Retail,Ghana,2024-08-31,0
+2681,Kelly-Jones,Retail,Nigeria,2022-04-10,0
+2682,Smith Ltd,Wholesale,South Africa,2023-06-10,0
+2683,Smith Ltd,Retail,Kenya,2022-08-18,0
+2684,Zamora-Harris,Retail,Kenya,2022-04-28,0
+2685,"Buchanan, Collins and Hansen",Retail,Ghana,2023-08-19,0
+2686,"Bell, Watkins and Hall",Retail,Kenya,2022-03-09,1
+2687,Wilson-Garcia,Retail,South Africa,2023-11-14,0
+2688,Cardenas Ltd,Retail,Kenya,2024-08-12,0
+2689,Nelson PLC,Retail,Ghana,2025-04-22,0
+2690,Steele Ltd,Retail,South Africa,2025-07-07,0
+2691,Wilson-Farmer,Retail,Nigeria,2025-07-18,0
+2692,Kline Ltd,Retail,Ghana,2023-07-14,0
+2693,Key PLC,Retail,Nigeria,2024-07-04,0
+2694,Fernandez-Durham,Retail,South Africa,2025-03-27,0
+2695,Flores PLC,Wholesale,Ghana,2022-01-22,0
+2696,Short Group,Retail,Ghana,2022-04-16,0
+2697,"Howell, Conner and Rhodes",Retail,South Africa,2023-09-15,0
+2698,Johnson-Kim,Retail,Kenya,2025-02-18,0
+2699,Wyatt Inc,Wholesale,Ghana,2024-08-01,1
+2700,"Baird, Griffin and Morrison",Wholesale,Ghana,2023-11-05,1
+2701,Peterson-Vaughn,Retail,Nigeria,2022-05-26,0
+2702,"Steele, Tate and Gibson",Wholesale,Kenya,2022-06-09,0
+2703,Sanchez PLC,Retail,Nigeria,2023-08-15,0
+2704,Rodriguez and Sons,Retail,Nigeria,2024-05-13,0
+2705,Johnson PLC,Wholesale,Kenya,2023-06-16,1
+2706,"Baker, Walker and Lee",Wholesale,Kenya,2024-09-22,0
+2707,Delacruz Group,Retail,South Africa,2022-01-28,0
+2708,Casey-Miller,Retail,Kenya,2022-07-29,0
+2709,Benjamin-Chan,Retail,Ghana,2023-04-03,0
+2710,Jensen Ltd,Retail,Kenya,2023-01-14,0
+2711,Martinez-Perez,Wholesale,South Africa,2024-01-18,0
+2712,Hayes-Lane,Retail,South Africa,2022-09-16,0
+2713,"Green, Jones and Reed",Retail,South Africa,2023-05-16,0
+2714,Gibson Group,Retail,Kenya,2022-05-23,0
+2715,"Ray, Woodard and Cobb",Retail,Kenya,2024-03-25,0
+2716,Logan-Walsh,Retail,Nigeria,2022-05-01,0
+2717,Fernandez-Rangel,Retail,Nigeria,2022-03-26,0
+2718,Lewis LLC,Wholesale,Ghana,2022-09-09,0
+2719,"Reynolds, Reed and Hampton",Wholesale,Nigeria,2023-11-04,1
+2720,Strong-Zavala,Retail,Ghana,2023-09-29,1
+2721,"Turner, Stewart and Hale",Wholesale,South Africa,2023-03-06,1
+2722,Williams-Blackburn,Wholesale,Nigeria,2023-06-03,0
+2723,"George, Williams and Robinson",Wholesale,Kenya,2022-10-12,0
+2724,Walker-Bennett,Retail,Nigeria,2023-01-25,0
+2725,"Newton, Armstrong and Leonard",Retail,Ghana,2023-11-18,1
+2726,"Martin, Quinn and Jackson",Retail,Nigeria,2025-04-04,1
+2727,"Kline, Stewart and Mitchell",Retail,South Africa,2023-06-29,1
+2728,"Moore, Campbell and Griffin",Retail,Kenya,2022-06-18,0
+2729,"Goodman, Garcia and Carroll",Retail,Ghana,2023-03-18,1
+2730,"Lewis, Nixon and Rodriguez",Retail,Kenya,2022-02-28,0
+2731,Hodges Ltd,Wholesale,Kenya,2023-12-13,0
+2732,Stevenson PLC,Retail,Ghana,2023-02-08,0
+2733,Davis PLC,Retail,Kenya,2025-07-15,0
+2734,Page-Christensen,Wholesale,Kenya,2025-01-05,0
+2735,"Mitchell, Sims and David",Wholesale,Nigeria,2023-03-31,0
+2736,Reed Ltd,Wholesale,Kenya,2025-07-16,0
+2737,Ortiz PLC,Wholesale,Kenya,2025-07-07,0
+2738,Gregory Inc,Retail,Kenya,2022-08-13,1
+2739,Avery-Evans,Wholesale,Kenya,2024-03-13,0
+2740,Simpson Group,Retail,Ghana,2023-01-04,0
+2741,Martin Group,Retail,South Africa,2023-04-27,0
+2742,Bernard-Shaw,Retail,Nigeria,2023-10-07,1
+2743,"Flores, Schmidt and Wilson",Retail,Kenya,2025-03-10,0
+2744,Romero PLC,Retail,Kenya,2024-03-18,0
+2745,Acevedo Ltd,Retail,Ghana,2025-11-11,0
+2746,Moore PLC,Wholesale,South Africa,2023-01-19,0
+2747,Vance-Reynolds,Retail,Kenya,2023-08-29,0
+2748,Miles-Becker,Retail,Ghana,2025-08-23,1
+2749,Ellis PLC,Wholesale,Nigeria,2024-06-18,0
+2750,Porter-Acosta,Retail,Nigeria,2023-01-10,0
+2751,White-Hill,Retail,Kenya,2022-01-02,1
+2752,"Rosario, Adams and Mason",Retail,Kenya,2022-01-27,1
+2753,Ingram LLC,Retail,South Africa,2024-11-24,0
+2754,"Sims, Salas and Mitchell",Retail,South Africa,2023-07-21,1
+2755,Lewis-Turner,Wholesale,Kenya,2023-10-27,0
+2756,Gibson-Bauer,Retail,Ghana,2023-03-06,0
+2757,Patel Ltd,Retail,South Africa,2022-10-22,0
+2758,Matthews-Williams,Wholesale,Kenya,2023-12-31,0
+2759,"Lopez, Myers and Fernandez",Wholesale,South Africa,2022-01-01,0
+2760,"Thompson, Colon and York",Retail,Kenya,2024-06-19,0
+2761,Scott-Ballard,Retail,Nigeria,2023-04-17,0
+2762,"Johnson, Chapman and Gonzales",Retail,Kenya,2024-12-16,0
+2763,Hernandez and Sons,Retail,Nigeria,2022-06-07,0
+2764,"Ward, Cortez and White",Retail,South Africa,2023-01-16,0
+2765,"Norris, Smith and Howard",Retail,Kenya,2022-01-25,0
+2766,"Sanders, Page and Romero",Wholesale,South Africa,2023-04-12,0
+2767,Alvarez-Weaver,Retail,Nigeria,2022-07-11,0
+2768,"Pham, Willis and Delgado",Retail,Kenya,2023-05-18,0
+2769,"Petersen, Huang and Cardenas",Retail,South Africa,2025-07-07,0
+2770,Harris-Allen,Retail,Nigeria,2023-03-31,0
+2771,"Rodriguez, Smith and Jones",Retail,South Africa,2022-08-03,0
+2772,"Booker, Powell and Braun",Retail,Ghana,2025-10-02,1
+2773,"Watson, Clark and Jordan",Wholesale,Nigeria,2025-02-10,0
+2774,Kelly Group,Retail,Nigeria,2023-03-24,0
+2775,"Robinson, Green and Conley",Retail,Nigeria,2022-12-25,0
+2776,Paul-Parks,Retail,Kenya,2025-08-17,1
+2777,Rivera Group,Retail,Kenya,2022-09-19,0
+2778,"Gonzalez, Nguyen and Garcia",Retail,Kenya,2023-09-16,0
+2779,"Smith, Stewart and White",Retail,Ghana,2022-05-03,0
+2780,"Adkins, Garcia and Hall",Retail,Ghana,2024-01-24,0
+2781,"Hopkins, Watson and Jones",Retail,Nigeria,2022-11-16,0
+2782,Alexander Group,Wholesale,Ghana,2021-12-31,0
+2783,Carter-Turner,Wholesale,South Africa,2023-07-24,0
+2784,Watts LLC,Wholesale,Nigeria,2023-10-31,0
+2785,Knapp-Baker,Wholesale,Nigeria,2022-05-12,0
+2786,Perez Ltd,Retail,South Africa,2023-05-28,0
+2787,"Pope, Chan and Reyes",Wholesale,Nigeria,2024-02-09,0
+2788,Harper-Case,Retail,Ghana,2023-12-03,0
+2789,Moore PLC,Wholesale,Kenya,2024-01-27,1
+2790,"Perez, May and Garcia",Wholesale,South Africa,2022-05-01,0
+2791,"Young, Zimmerman and Smith",Wholesale,Ghana,2023-12-29,0
+2792,"Phelps, Goodwin and Simon",Wholesale,South Africa,2025-02-19,0
+2793,"Mays, Howell and Roberts",Retail,South Africa,2023-01-06,0
+2794,Moss LLC,Retail,Nigeria,2025-10-11,0
+2795,"Whitaker, Camacho and Robinson",Retail,Nigeria,2022-06-08,0
+2796,Reeves-Cox,Retail,Ghana,2024-03-28,1
+2797,Jones Ltd,Retail,South Africa,2025-05-04,0
+2798,Wagner Inc,Retail,Nigeria,2025-11-07,0
+2799,Wade-Anderson,Wholesale,Nigeria,2023-11-22,0
+2800,"Nelson, Washington and Martinez",Retail,South Africa,2025-11-03,0
+2801,Wood and Sons,Wholesale,Ghana,2023-12-03,0
+2802,"Shelton, Hopkins and Wilson",Wholesale,Ghana,2022-01-27,0
+2803,"Allen, Cherry and Gardner",Wholesale,South Africa,2024-02-11,0
+2804,Ramirez-Cooper,Wholesale,Ghana,2024-02-01,1
+2805,"Johnson, Nichols and Williams",Retail,Nigeria,2022-06-21,0
+2806,Hernandez-Nelson,Wholesale,South Africa,2023-03-24,1
+2807,Benjamin-Shannon,Wholesale,Nigeria,2023-01-24,0
+2808,Frazier Ltd,Retail,Kenya,2024-07-13,0
+2809,Moyer LLC,Retail,Kenya,2025-07-18,0
+2810,"Martinez, Jackson and King",Wholesale,Ghana,2022-05-21,0
+2811,"Flowers, Thomas and Padilla",Retail,Kenya,2024-03-26,1
+2812,King Inc,Retail,Nigeria,2024-10-18,0
+2813,"Morales, Reyes and Williams",Retail,Kenya,2023-08-26,0
+2814,"Wright, Simpson and Alexander",Retail,Nigeria,2025-02-15,0
+2815,"Martin, Bailey and Simpson",Retail,Ghana,2023-07-09,0
+2816,"Sanchez, Kemp and Moore",Wholesale,Ghana,2022-08-03,1
+2817,Barry-Fields,Retail,Nigeria,2022-09-29,0
+2818,Harris-Hill,Retail,Kenya,2023-03-22,0
+2819,Johnson-Boyd,Retail,Ghana,2022-09-23,0
+2820,"Flores, Bush and Brown",Retail,South Africa,2024-03-28,1
+2821,"Ortiz, Roberts and Robertson",Wholesale,Ghana,2022-01-28,0
+2822,Wells-Morris,Retail,Kenya,2025-03-03,0
+2823,Lucas PLC,Retail,South Africa,2023-05-21,0
+2824,"Krueger, French and Gibson",Retail,Kenya,2023-03-28,0
+2825,Bean-Finley,Retail,Nigeria,2022-07-30,0
+2826,Blackwell PLC,Wholesale,South Africa,2025-05-17,0
+2827,Stafford-Orozco,Wholesale,Kenya,2022-10-18,0
+2828,Foster-Martinez,Retail,South Africa,2023-03-22,0
+2829,Flores Ltd,Retail,Kenya,2023-04-21,0
+2830,"Murray, Kline and Coleman",Retail,South Africa,2022-11-27,0
+2831,"Smith, Booker and Strong",Retail,Kenya,2022-08-21,0
+2832,Harris-Dixon,Retail,Nigeria,2024-11-30,1
+2833,Gross Ltd,Retail,South Africa,2024-06-28,1
+2834,"Roberts, Brown and Andrews",Retail,South Africa,2024-06-04,0
+2835,"Ingram, Jones and Davis",Retail,South Africa,2025-03-25,0
+2836,Hardin Inc,Wholesale,South Africa,2024-01-15,0
+2837,"Knapp, Hall and Castillo",Wholesale,Nigeria,2024-07-08,0
+2838,"Johnson, Harris and Davidson",Retail,South Africa,2022-01-29,0
+2839,Cochran Ltd,Wholesale,Ghana,2022-01-30,0
+2840,Martinez Inc,Retail,Nigeria,2024-01-21,0
+2841,"Franklin, Eaton and Phillips",Retail,Ghana,2024-11-09,1
+2842,Thomas Inc,Wholesale,South Africa,2022-12-22,0
+2843,"Steele, Spears and Green",Wholesale,Kenya,2024-07-08,0
+2844,Lewis-Myers,Wholesale,Ghana,2022-03-25,0
+2845,Smith Inc,Retail,South Africa,2022-07-10,0
+2846,Snyder-Green,Retail,Ghana,2022-07-18,0
+2847,Blair-Collins,Wholesale,South Africa,2023-05-31,0
+2848,"Jacobs, Boyd and White",Retail,South Africa,2025-03-19,0
+2849,Peterson and Sons,Retail,South Africa,2025-04-28,0
+2850,"Parker, Frederick and Oconnor",Retail,Kenya,2025-10-03,1
+2851,"Wang, Martin and Clark",Retail,Ghana,2025-06-05,0
+2852,"Burton, Stanton and Cook",Retail,Nigeria,2023-06-02,0
+2853,Jenkins-Dyer,Retail,Nigeria,2024-01-23,0
+2854,"Jones, Trujillo and Gibson",Wholesale,Nigeria,2025-03-07,0
+2855,"Jackson, Thomas and Stevens",Retail,Nigeria,2025-11-07,0
+2856,Hancock LLC,Retail,South Africa,2025-01-04,0
+2857,"Figueroa, Fields and Holder",Retail,Ghana,2022-06-07,1
+2858,Flores-Wang,Retail,Ghana,2023-03-31,1
+2859,"Smith, Jackson and Alvarez",Retail,Kenya,2024-08-13,0
+2860,"White, Garcia and Christensen",Retail,Ghana,2022-05-22,1
+2861,Villegas-Mason,Wholesale,Ghana,2021-12-18,0
+2862,Jenkins-Ball,Retail,Ghana,2024-05-09,0
+2863,"Miller, Ward and Aguilar",Wholesale,Kenya,2024-01-20,0
+2864,Greer and Sons,Retail,Nigeria,2025-09-18,0
+2865,Young-Rose,Retail,Ghana,2025-05-02,0
+2866,"Fox, Clark and Sullivan",Retail,Kenya,2022-03-05,0
+2867,"Mathis, Brown and Howard",Retail,Kenya,2024-01-09,0
+2868,Weber PLC,Wholesale,South Africa,2024-08-20,0
+2869,Hodges-Black,Retail,Kenya,2024-01-16,0
+2870,"Knight, Johnson and Russell",Retail,Nigeria,2023-11-01,1
+2871,Morris-Lutz,Wholesale,Ghana,2022-11-29,0
+2872,"Ayala, Russell and Bullock",Wholesale,Kenya,2023-07-24,0
+2873,Yoder Group,Wholesale,Nigeria,2023-08-21,0
+2874,Jones Inc,Retail,Kenya,2022-01-22,0
+2875,Lawson-Farmer,Wholesale,Kenya,2024-03-22,0
+2876,Robertson LLC,Retail,Kenya,2025-03-13,0
+2877,Allen Inc,Retail,Kenya,2024-04-23,0
+2878,"Tucker, Taylor and Chandler",Retail,Kenya,2025-01-16,0
+2879,Perry-Hansen,Retail,Nigeria,2024-09-26,0
+2880,Richardson-Burch,Retail,Ghana,2023-11-15,0
+2881,Smith-Jones,Retail,Ghana,2023-04-18,0
+2882,King-Murphy,Wholesale,Ghana,2023-04-18,0
+2883,"Garcia, Roberts and Griffin",Retail,Ghana,2024-06-29,1
+2884,"West, Summers and Wilson",Retail,Nigeria,2022-02-04,0
+2885,Sutton and Sons,Retail,South Africa,2025-08-16,0
+2886,Alvarado Ltd,Wholesale,South Africa,2022-01-12,0
+2887,"Garza, Price and Ortiz",Retail,Nigeria,2022-10-10,0
+2888,Galvan-Morales,Retail,Nigeria,2023-04-20,1
+2889,"Wilkins, Kent and Warner",Wholesale,Kenya,2023-10-10,0
+2890,Huang LLC,Wholesale,Kenya,2022-02-04,0
+2891,Reilly Inc,Retail,Kenya,2024-05-15,0
+2892,"Wilkerson, Kane and Morris",Retail,Ghana,2025-06-24,0
+2893,"Miranda, Kelley and Armstrong",Wholesale,Kenya,2025-11-04,0
+2894,Edwards-Burke,Retail,South Africa,2022-03-21,0
+2895,Martinez Group,Retail,Ghana,2024-06-21,0
+2896,Green LLC,Wholesale,Kenya,2022-05-02,0
+2897,Kelley LLC,Retail,Ghana,2023-11-12,0
+2898,Johnson Inc,Retail,South Africa,2022-10-16,1
+2899,Allen LLC,Retail,Kenya,2024-05-31,0
+2900,Jones PLC,Retail,South Africa,2022-11-02,0
+2901,Lin PLC,Retail,South Africa,2025-04-30,0
+2902,Atkins-Peters,Wholesale,South Africa,2024-03-13,0
+2903,Scott-Alvarado,Retail,Kenya,2022-10-12,0
+2904,Foley-Owen,Retail,Nigeria,2023-04-14,0
+2905,"Stephenson, Zamora and Wells",Retail,Kenya,2023-10-20,0
+2906,Jones LLC,Retail,South Africa,2023-07-05,0
+2907,"Johnson, Williams and Schmidt",Wholesale,Kenya,2024-08-25,0
+2908,Peterson-Scott,Retail,South Africa,2022-07-13,1
+2909,Williams-Marshall,Retail,Nigeria,2024-06-12,0
+2910,Stanton Group,Retail,Ghana,2025-03-03,0
+2911,Garcia LLC,Retail,Nigeria,2023-09-29,0
+2912,Hernandez-Jackson,Retail,Nigeria,2025-11-06,0
+2913,Smith LLC,Wholesale,Ghana,2025-09-07,0
+2914,Williams PLC,Wholesale,Kenya,2022-03-17,0
+2915,Thomas-Harper,Retail,Ghana,2023-12-31,0
+2916,"Simon, Moore and Burns",Retail,Kenya,2023-09-14,0
+2917,George-Gonzales,Wholesale,Kenya,2022-09-22,0
+2918,Pena LLC,Wholesale,South Africa,2023-04-07,0
+2919,"Nelson, Bowman and Rose",Retail,South Africa,2025-03-13,0
+2920,"Harris, Jones and Cline",Retail,Ghana,2023-07-19,0
+2921,Jones-Hebert,Retail,Nigeria,2022-04-01,0
+2922,Sanchez-Roberts,Wholesale,Ghana,2023-08-18,0
+2923,"Dalton, Davis and Cole",Wholesale,Kenya,2024-12-01,0
+2924,"Allen, Johnson and Davis",Retail,South Africa,2025-02-22,0
+2925,Davis LLC,Retail,Ghana,2025-01-21,0
+2926,"Mcintosh, Bruce and Dunn",Wholesale,Ghana,2025-09-17,0
+2927,Castaneda PLC,Wholesale,South Africa,2025-07-04,0
+2928,Mckinney-Flores,Wholesale,South Africa,2024-02-10,0
+2929,"Singh, Porter and Taylor",Wholesale,South Africa,2024-10-19,0
+2930,Rivas-Mercado,Retail,Kenya,2023-05-22,0
+2931,Burns Group,Retail,South Africa,2024-07-23,0
+2932,"Jones, Brown and Johnson",Retail,Nigeria,2022-05-11,0
+2933,"Turner, Alvarez and Hanson",Retail,Ghana,2025-09-16,0
+2934,Garcia Group,Retail,South Africa,2022-03-19,0
+2935,Brooks-Johnson,Wholesale,South Africa,2024-10-07,0
+2936,"Richard, Simpson and Jones",Retail,Kenya,2024-01-22,1
+2937,"Lopez, Martin and Rodriguez",Wholesale,Kenya,2022-04-26,0
+2938,"Ward, Figueroa and King",Retail,Ghana,2023-03-08,0
+2939,Edwards PLC,Wholesale,Nigeria,2022-05-06,0
+2940,"Miller, Ramsey and Armstrong",Retail,Ghana,2024-12-17,0
+2941,Mcguire and Sons,Retail,South Africa,2024-07-12,0
+2942,"Wilson, Smith and Ward",Retail,Nigeria,2023-07-18,0
+2943,"Robinson, Moody and Higgins",Retail,Nigeria,2023-03-08,0
+2944,"Patton, Stephens and Liu",Wholesale,Nigeria,2023-01-24,0
+2945,"Sanchez, Williams and Thompson",Wholesale,Nigeria,2023-09-05,0
+2946,"Patterson, Mcdaniel and King",Retail,Ghana,2022-11-30,0
+2947,Harris Ltd,Retail,Kenya,2022-04-11,0
+2948,"Solis, Wallace and Sampson",Retail,Kenya,2025-11-09,0
+2949,Smith-Davidson,Retail,South Africa,2025-06-16,0
+2950,Smith-Bruce,Wholesale,Kenya,2025-09-27,0
+2951,Maxwell-Hill,Wholesale,Kenya,2023-06-03,0
+2952,Moreno Inc,Retail,Kenya,2024-03-17,0
+2953,Mccarthy PLC,Wholesale,Kenya,2023-11-26,0
+2954,Sloan-Powers,Retail,South Africa,2023-01-13,0
+2955,Warren-Keller,Wholesale,Ghana,2024-09-06,1
+2956,"Zimmerman, Sanders and Martin",Retail,Nigeria,2023-03-01,1
+2957,"Morris, Reilly and Cunningham",Wholesale,Kenya,2022-05-24,0
+2958,Silva PLC,Wholesale,Ghana,2024-09-24,0
+2959,Allen-Edwards,Retail,Kenya,2024-10-09,0
+2960,"Hayes, Flores and Manning",Wholesale,Kenya,2024-05-25,0
+2961,"Brown, Watts and Miller",Retail,Nigeria,2021-12-23,0
+2962,Harris-Doyle,Retail,Nigeria,2025-02-16,0
+2963,"Bond, Walton and Deleon",Retail,Nigeria,2025-01-22,1
+2964,Gray-Aguirre,Wholesale,Kenya,2024-04-06,0
+2965,"Spencer, Henson and Jones",Wholesale,Kenya,2024-08-27,0
+2966,Thompson and Sons,Wholesale,Kenya,2022-01-30,0
+2967,Hart LLC,Wholesale,Nigeria,2022-04-19,0
+2968,Webb-Webb,Retail,South Africa,2024-02-08,0
+2969,"Green, Barber and Williams",Wholesale,Ghana,2024-05-20,0
+2970,Wang PLC,Retail,South Africa,2023-12-13,0
+2971,"Macdonald, Jones and Sanchez",Retail,Kenya,2024-11-13,0
+2972,Dawson-Lopez,Retail,Kenya,2023-08-06,0
+2973,"Wallace, Christensen and Austin",Wholesale,South Africa,2024-08-09,1
+2974,Reid-Ware,Wholesale,Kenya,2024-09-16,0
+2975,Carpenter-Nguyen,Retail,Ghana,2024-07-11,0
+2976,Mullins-Chapman,Retail,Kenya,2023-10-26,0
+2977,"Nunez, Johnson and Spears",Wholesale,Ghana,2025-01-12,0
+2978,"Fuller, Stevens and Rogers",Retail,South Africa,2023-10-20,0
+2979,Cisneros-Oconnor,Wholesale,South Africa,2025-10-21,1
+2980,"Harper, Smith and French",Wholesale,Kenya,2023-07-13,0
+2981,Williams-Blair,Retail,Ghana,2024-09-02,0
+2982,Juarez-Sanchez,Retail,Kenya,2023-01-30,0
+2983,"Turner, Allen and Williams",Wholesale,Nigeria,2023-06-08,0
+2984,"Reynolds, Brock and Mitchell",Wholesale,Nigeria,2025-08-15,0
+2985,Price and Sons,Retail,Nigeria,2022-05-03,0
+2986,"Ward, Young and Peters",Wholesale,Nigeria,2023-03-21,0
+2987,Simpson PLC,Retail,Kenya,2022-04-20,0
+2988,Coleman-Cook,Retail,Nigeria,2024-08-27,1
+2989,Cunningham PLC,Wholesale,Ghana,2024-06-21,0
+2990,Hicks Ltd,Wholesale,South Africa,2022-12-21,0
+2991,"Warren, Evans and Young",Retail,South Africa,2023-07-29,0
+2992,Matthews-Mcbride,Wholesale,Nigeria,2022-06-07,0
+2993,Cummings Group,Retail,Nigeria,2024-10-28,0
+2994,"Duncan, Mitchell and Watson",Retail,Nigeria,2022-05-26,0
+2995,"Vega, Miller and Prince",Retail,Kenya,2022-10-14,1
+2996,Martinez-Thompson,Wholesale,South Africa,2025-01-24,0
+2997,Jones LLC,Retail,Nigeria,2022-07-15,0
+2998,Howell Ltd,Retail,Ghana,2024-08-29,1
+2999,Jones Inc,Retail,Nigeria,2024-04-26,0
+3000,Williams Ltd,Wholesale,South Africa,2023-08-22,0
